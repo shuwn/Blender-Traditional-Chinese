@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6c6f527b5ffb')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-23 08:41+0000\n"
-"PO-Revision-Date: 2026-11-28 03:20+0000\n"
+"PO-Revision-Date: 2026-11-28 12:21+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -11966,7 +11966,7 @@ msgstr "畏懼係數"
 
 #. :src: bpy.types.BoidRuleAvoid.fear_factor
 msgid "Avoid object if danger from it is above this threshold"
-msgstr "如果超過當前閾值則躲避物體"
+msgstr "如果超過當前閾值則避開物體"
 
 #. :src: bpy.types.BoidRuleAvoid.object
 msgid "Object to avoid"
@@ -89219,7 +89219,7 @@ msgstr "使用已重建軌跡的座標建立頂點雲"
 #. :src: bpy.types.CLIP_OT_bundles_to_mesh
 msgctxt "Operator"
 msgid "3D Markers to Mesh"
-msgstr "網格 3D 標記"
+msgstr "3D標記轉為網格"
 
 #. :src: bpy.types.CLIP_OT_camera_preset_add
 msgid "Add or remove a Tracking Camera Intrinsics Preset"
@@ -90695,7 +90695,7 @@ msgstr "映象 Rigify 引數"
 
 #. :src: bpy.types.POSE_OT_rigify_upgrade_face
 msgid "Upgrade the legacy super_face rig type to new modular face"
-msgstr "將舊版的 super_face 繫結型別升級為新的模組化 face (臉)"
+msgstr "將舊版的 super_face 繫結型別升級為新的模組化面部"
 
 #. :src: bpy.types.POSE_OT_rigify_upgrade_face
 msgctxt "Operator"
