@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6c6f527b5ffb')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-23 08:41+0000\n"
-"PO-Revision-Date: 2026-11-28 12:21+0000\n"
+"PO-Revision-Date: 2026-11-29 03:17+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -26327,7 +26327,7 @@ msgstr "黑階"
 
 #. :src: bpy.types.CurveMapping.black_level
 msgid "For RGB curves, the color that black is mapped to"
-msgstr "RGB 曲線, 色彩的黑色對映"
+msgstr "RGB曲線中被對映為黑色的輸入顏色"
 
 #. :src: bpy.types.CurveMapping.clip_max_x
 msgid "Clip Max X"
@@ -26425,7 +26425,7 @@ msgstr "白階"
 
 #. :src: bpy.types.CurveMapping.white_level
 msgid "For RGB curves, the color that white is mapped to"
-msgstr "RGB 曲線的白色對映"
+msgstr "RGB曲線中被對映為白色的輸入顏色"
 
 #. :src: bpy.types.CurvePaintSettings
 #. :src: bpy.types.ToolSettings.curve_paint_settings
@@ -32861,11 +32861,11 @@ msgstr "外力被碰撞物體吸收"
 
 #. :src: bpy.types.FieldSettings.use_global_coords
 msgid "Use Global Coordinates"
-msgstr "使用全域性座標系"
+msgstr "使用全域性座標"
 
 #. :src: bpy.types.FieldSettings.use_global_coords
 msgid "Use effector/global coordinates for turbulence"
-msgstr "為紊流使用效果器/全域性座標系"
+msgstr "為紊流使用效果器/全域性座標"
 
 #. :src: bpy.types.FieldSettings.use_gravity_falloff
 msgid "Gravity Falloff"
@@ -32927,7 +32927,7 @@ msgstr "每一個點均受多重彈力的作用"
 
 #. :src: bpy.types.FieldSettings.use_object_coords
 msgid "Use Coordinates"
-msgstr "使用座標系"
+msgstr "使用座標"
 
 #. :src: bpy.types.FieldSettings.use_object_coords
 msgid "Use object/global coordinates for texture"
@@ -32943,7 +32943,7 @@ msgstr "為場的衰減使用最小徑向距離"
 
 #. :src: bpy.types.FieldSettings.use_root_coords
 msgid "Root Texture Coordinates"
-msgstr "紋理根座標系"
+msgstr "根部紋理座標"
 
 #. :src: bpy.types.FieldSettings.use_root_coords
 msgid "Texture coordinates from root particle locations"
@@ -86142,11 +86142,11 @@ msgstr "計算到沃羅諾伊單元邊緣的距離"
 
 #. :src: bpy.types.ShaderNodeTexVoronoi.feature:'N_SPHERE_RADIUS'
 msgid "N-Sphere Radius"
-msgstr "N 球體半徑"
+msgstr "N 維球面半徑"
 
 #. :src: bpy.types.ShaderNodeTexVoronoi.feature:'N_SPHERE_RADIUS'
 msgid "Computes the radius of the n-sphere inscribed in the voronoi cell"
-msgstr "計算在沃羅諾伊單元中刻入的 n 球體的半徑"
+msgstr "計算內接於沃羅諾伊單元的 n 維球體的半徑"
 
 #. :src: bpy.types.ShaderNodeTexVoronoi.normalize
 msgid "Normalize output Distance to 0.0 to 1.0 range"
@@ -148194,7 +148194,7 @@ msgstr "最小資訊"
 msgid ""
 "Most compact representation, uses '+' as separator for sub-second frame "
 "numbers, with left and right truncation of the timecode as necessary"
-msgstr "最緊湊的表示方法, 使用 '+' 符號, 在時間碼的左右方來間隔表示臨近幀數"
+msgstr "最緊湊的表示方法, 將 '+' 用作秒以下幀號的分隔符, 並在必要時對時間碼進行左右截斷"
 
 #. :src: bpy.types.PreferencesView.timecode_style:'SMPTE'
 msgid "SMPTE (Full)"
@@ -206591,7 +206591,7 @@ msgid ""
 "The matte gets remapped such matte values higher than the white level become"
 " white. Pixels at the identified edges are excluded from the remapping to "
 "preserve details"
-msgstr "蒙版將重新對映，例如高於白色級別的蒙版值將變為白色。從重新對映中排除已識別邊緣處的畫素以保留細節"
+msgstr "蒙版將重新對映，使高於白階的蒙版值變為白色。為保留細節，已識別邊緣處的畫素不參與重新對映"
 
 #: source/blender/nodes/composite/nodes/node_composite_keying.cc:92
 msgid ""
