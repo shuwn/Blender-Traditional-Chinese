@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6c6f527b5ffb')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-23 08:41+0000\n"
-"PO-Revision-Date: 2026-11-29 03:17+0000\n"
+"PO-Revision-Date: 2026-11-29 12:42+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -28842,7 +28842,7 @@ msgstr "資料路徑"
 
 #. :src: bpy.types.DriverTarget.data_path
 msgid "RNA Path (from ID-block) to property used"
-msgstr "屬性使用的 RNA 路徑 (來自ID塊)"
+msgstr "屬性使用的 RNA 路徑 (從 ID 塊出發)"
 
 #. :src: bpy.types.DriverTarget.fallback_value
 msgid "Fallback"
@@ -56619,7 +56619,7 @@ msgstr "RNA 路徑"
 
 #. :src: bpy.types.IDOverrideLibraryProperty.rna_path
 msgid "RNA path leading to that property, from owning ID"
-msgstr "通往該屬性的 RNA 路徑，來自自身 ID"
+msgstr "從所屬 ID 出發、指向該屬性的 RNA 路徑"
 
 #. :src: bpy.types.IDOverrideLibraryPropertyOperation
 msgid "ID Library Override Property Operation"
@@ -69456,7 +69456,7 @@ msgstr "紋理座標骨骼"
 #. :src: bpy.types.WarpModifier.texture_coords_bone
 #. :src: bpy.types.WaveModifier.texture_coords_bone
 msgid "Bone to set the texture coordinates"
-msgstr "用於設定紋理座標系的骨骼"
+msgstr "用於設定紋理座標的骨骼"
 
 #. :src: bpy.types.DisplaceModifier.texture_coords_object
 #. :src: bpy.types.VertexWeightEditModifier.mask_tex_map_object
@@ -69465,13 +69465,13 @@ msgstr "用於設定紋理座標系的骨骼"
 #. :src: bpy.types.WarpModifier.texture_coords_object
 #. :src: bpy.types.WaveModifier.texture_coords_object
 msgid "Texture Coordinate Object"
-msgstr "紋理座標系物體"
+msgstr "紋理座標物體"
 
 #. :src: bpy.types.DisplaceModifier.texture_coords_object
 #. :src: bpy.types.WarpModifier.texture_coords_object
 #. :src: bpy.types.WaveModifier.texture_coords_object
 msgid "Object to set the texture coordinates"
-msgstr "用於設定紋理座標系的物體"
+msgstr "用於設定紋理座標的物體"
 
 #. :src: bpy.types.DynamicPaintModifier
 msgid "Dynamic Paint Modifier"
@@ -144146,7 +144146,7 @@ msgstr "使用萬用字元"
 
 #. :src: bpy.types.PathCompare.use_glob
 msgid "Enable wildcard globbing"
-msgstr "啟用全域性萬用字元"
+msgstr "啟用萬用字元匹配"
 
 #. :src: bpy.types.PathCompareCollection
 msgid "Paths Compare"
@@ -153836,7 +153836,7 @@ msgstr "重寫場景設定"
 msgid ""
 "Use Workbench render and world settings from the sequencer scene, instead of"
 " each strip's scene"
-msgstr "使用序列場景中的工作臺算繪和全域性設定，而非每個片段的場景設定"
+msgstr "使用序列場景中的工作臺算繪和世界環境設定，而非每個片段的場景設定"
 
 #. :src: bpy.types.RenderSettings.use_simplify
 msgid "Use Simplify"
@@ -162744,7 +162744,7 @@ msgstr "紋理座標"
 #. :src: bpy.types.LineStyleTextureSlot.texture_coords
 #. :src: bpy.types.ParticleSettingsTextureSlot.texture_coords
 msgid "Texture coordinates used to map the texture onto the background"
-msgstr "用於向背景中對映紋理的紋理座標系"
+msgstr "用於向背景中對映紋理的紋理座標"
 
 #. :src: bpy.types.LineStyleTextureSlot.texture_coords:'WINDOW'
 msgctxt "Texture"
@@ -162764,7 +162764,7 @@ msgstr "全域性"
 #. :src: bpy.types.LineStyleTextureSlot.texture_coords:'GLOBAL'
 #. :src: bpy.types.ParticleSettingsTextureSlot.texture_coords:'GLOBAL'
 msgid "Use global coordinates for the texture coordinates"
-msgstr "將全域性座標系用作紋理的座標系"
+msgstr "將全域性座標用作紋理的座標"
 
 #. :src: bpy.types.LineStyleTextureSlot.texture_coords:'ALONG_STROKE'
 msgctxt "Texture"
@@ -162898,11 +162898,11 @@ msgstr "物件"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.texture_coords:'OBJECT'
 msgid "Use linked object's coordinates for texture coordinates"
-msgstr "將物體座標系用作紋理的座標系"
+msgstr "將關聯物體的座標用作紋理的座標"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.texture_coords:'UV'
 msgid "Use UV coordinates for texture coordinates"
-msgstr "將 UV 座標系用作紋理的座標系"
+msgstr "將 UV 座標用作紋理的座標"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.texture_coords:'STRAND'
 msgctxt "Texture"
@@ -178807,7 +178807,7 @@ msgstr "父級粒子"
 #: scripts/startup/bl_ui/properties_particle.py:1525
 #: scripts/startup/bl_ui/properties_particle.py:1558
 msgid "Global Coordinates"
-msgstr "全域性座標系"
+msgstr "全域性座標"
 
 #: scripts/startup/bl_ui/properties_particle.py:1526
 #: scripts/startup/bl_ui/properties_particle.py:1559
