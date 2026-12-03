@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'62e45a516c66')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-30 08:37+0000\n"
-"PO-Revision-Date: 2026-11-29 12:42+0000\n"
+"PO-Revision-Date: 2026-12-02 16:51+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -31104,32 +31104,31 @@ msgstr "恆定速率係數 (CRF) 值越小, 影片畫質越好, 但檔案體積�
 
 #. :src: bpy.types.FFmpegSettings.encoder
 msgid "Encoder"
-msgstr ""
+msgstr "編碼器"
 
 #. :src: bpy.types.FFmpegSettings.encoder
-#, fuzzy
 msgid "Video encoding device"
-msgstr "影片解碼裝置"
+msgstr "影片編碼裝置"
 
 #. :src: bpy.types.FFmpegSettings.encoder:'SOFTWARE'
 msgid "Software"
-msgstr ""
+msgstr "軟體"
 
 #. :src: bpy.types.FFmpegSettings.encoder:'SOFTWARE'
 msgid ""
 "Encode video on the CPU. This is usually slowest, but can be better quality "
 "or smaller file size"
-msgstr ""
+msgstr "在 CPU 上編碼影片。通常最慢，但質量可能更好或檔案更小"
 
 #. :src: bpy.types.FFmpegSettings.encoder:'HARDWARE'
 msgid "Hardware"
-msgstr ""
+msgstr "硬體"
 
 #. :src: bpy.types.FFmpegSettings.encoder:'HARDWARE'
 msgid ""
 "Encode video using hardware acceleration when available. This is usually "
 "faster, but can result in lower quality or larger file size"
-msgstr ""
+msgstr "可用時使用硬體加速編碼影片。通常更快，但可能導致質量降低或檔案更大"
 
 #. :src: bpy.types.FFmpegSettings.ffmpeg_preset
 msgid "Encoding Speed"
@@ -31257,13 +31256,13 @@ msgstr "關鍵影格間的距離, 也稱為 GOP 尺寸, 影響檔案尺寸和可
 
 #. :src: bpy.types.FFmpegSettings.hardware_encoder_available
 msgid "Hardware Encoder Available"
-msgstr ""
+msgstr "硬體編碼器可用"
 
 #. :src: bpy.types.FFmpegSettings.hardware_encoder_available
 msgid ""
 "Whether hardware video encoding is likely to be available for the current "
 "codec, bit depth, quality and resolution settings"
-msgstr ""
+msgstr "當前編解碼器、位深、質量與解析度設定下是否可能支援硬體影片編碼"
 
 #. :src: bpy.types.FFmpegSettings.max_b_frames
 msgid "Max B-Frames"
@@ -54370,10 +54369,9 @@ msgid "Track Index"
 msgstr "軌道編號"
 
 #. :src: bpy.types.Sound.track_index
-#, fuzzy
 msgid ""
 "For files with several audio tracks, use the track with the given index"
-msgstr "對於包含多條影片流的檔案, 使用指定的流編號"
+msgstr "對於含多條音軌的檔案，使用指定編號的音軌"
 
 #. :src: bpy.types.Sound.use_memory_cache
 msgid "Caching"
@@ -84195,12 +84193,12 @@ msgstr "基於垂直和近掠射角（約82°）顏色的菲涅爾導體曲線�
 
 #. :src: bpy.types.ShaderNodeBsdfOpenPBR
 msgid "OpenPBR BSDF"
-msgstr ""
+msgstr "OpenPBR BSDF"
 
 #. :src: bpy.types.ShaderNodeBsdfOpenPBR
 msgid ""
 "OpenPBR Surface ueber-shader for general-purpose CG materials (spec v1.1.2)."
-msgstr ""
+msgstr "面向通用 CG 材質的 OpenPBR 表面超級著色器（規範 v1.1.2）。"
 
 #. :src: bpy.types.ShaderNodeBsdfPrincipled
 msgid "Principled BSDF"
@@ -104163,13 +104161,12 @@ msgid ""
 msgstr "如果可能，保留原始紋理檔案。警告：如果使用了多個紋理，而 pbr 標準僅需要一個，則只會使用其中一個紋理。這可能會導致意外的結果"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_khr_node_visibility
-#, fuzzy
 msgid "KHR Node Visibility"
-msgstr "骨骼可見性"
+msgstr "KHR 節點可見性"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_khr_node_visibility
 msgid "Export node visibility using KHR_node_visibility extension"
-msgstr ""
+msgstr "使用 KHR_node_visibility 擴充套件匯出節點可見性"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_ktx_zstd_level
 msgid "Zstandard Compression Level"
@@ -111847,21 +111844,20 @@ msgid "Flatten the circle, instead of projecting it on the mesh"
 msgstr "將圓壓平，而不是將其投影到網格上"
 
 #. :src: bpy.types.MESH_OT_circularize.inner_falloff
-#, fuzzy
 msgid "Inner Falloff"
-msgstr "反轉衰減"
+msgstr "內側衰減"
 
 #. :src: bpy.types.MESH_OT_circularize.inner_falloff
 msgid "Falloff curve for inner edge loops based on distance to the center"
-msgstr ""
+msgstr "基於到中心距離的內側迴圈邊衰減曲線"
 
 #. :src: bpy.types.MESH_OT_circularize.inner_strength
 msgid "Inner Strength"
-msgstr ""
+msgstr "內側強度"
 
 #. :src: bpy.types.MESH_OT_circularize.inner_strength
 msgid "Circularization factor for inner edge loops"
-msgstr ""
+msgstr "內側迴圈邊的圓形化係數"
 
 #. :src: bpy.types.MESH_OT_circularize.lock
 #. :src: bpy.types.MESH_OT_curve_edge_loops_between_selected.lock
@@ -122476,7 +122472,7 @@ msgstr "新建集合"
 
 #. :src: bpy.types.OUTLINER_OT_collection_new
 msgid "Add a new collection as a child of the active collection"
-msgstr ""
+msgstr "新增新集合作為活動集合的子級"
 
 #. :src: bpy.types.OUTLINER_OT_collection_new.nested
 #: source/blender/editors/interface/buttons/interface_label_markdown.cc:1889
@@ -122484,9 +122480,8 @@ msgid "Nested"
 msgstr "巢狀"
 
 #. :src: bpy.types.OUTLINER_OT_collection_new.nested
-#, fuzzy
 msgid "Add as child of the active collection"
-msgstr "新增為所選集合的子級"
+msgstr "新增為活動集合的子級"
 
 #. :src: bpy.types.OUTLINER_OT_collection_new.rename
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'RENAME'
@@ -122498,7 +122493,7 @@ msgstr "重新命名"
 
 #. :src: bpy.types.OUTLINER_OT_collection_new.rename
 msgid "Rename collection on creation"
-msgstr ""
+msgstr "建立時重新命名集合"
 
 #. :src: bpy.types.OUTLINER_OT_collection_objects_deselect
 #: scripts/startup/bl_ui/space_outliner.py:277
@@ -130122,39 +130117,36 @@ msgid "Play at normal speed regardless of scene FPS"
 msgstr "以正常速度播放，無視場景FPS"
 
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.audio_track_index
-#, fuzzy
 msgid "Audio Track Index"
-msgstr "啟用軌跡編號"
+msgstr "音軌編號"
 
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.audio_track_index
 msgid "Index of the audio track to add"
-msgstr ""
+msgstr "要新增的音軌編號"
 
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.audio_tracks
-#, fuzzy
 msgid "Audio Tracks"
-msgstr "新增軌道"
+msgstr "音軌"
 
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.audio_tracks
 msgid "Which audio tracks to add from the movie"
-msgstr ""
+msgstr "從影片中新增哪些音軌"
 
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.audio_tracks:'ALL'
-#, fuzzy
 msgid "All Tracks"
-msgstr "新增軌道"
+msgstr "所有音軌"
 
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.audio_tracks:'ALL'
 msgid "Add a sound strip for every audio track"
-msgstr ""
+msgstr "為每條音軌新增聲音片段"
 
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.audio_tracks:'SINGLE'
 msgid "Single Track"
-msgstr ""
+msgstr "單條音軌"
 
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.audio_tracks:'SINGLE'
 msgid "Only add the audio track with the given index"
-msgstr ""
+msgstr "僅新增指定編號的音軌"
 
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.sound
 msgid "Load sound with the movie"
@@ -136993,14 +136985,12 @@ msgid "Offset to apply to animation timestamps, in frames"
 msgstr "應用於動畫時間戳的偏移量（以幀為單位）"
 
 #. :src: bpy.types.WM_OT_fbx_import.auto_bone_orientation
-#, fuzzy
 msgid "Auto Bone Orientation"
 msgstr "自動骨骼座標系"
 
 #. :src: bpy.types.WM_OT_fbx_import.auto_bone_orientation
-#, fuzzy
 msgid "Align major bone axis with the bone children"
-msgstr "嘗試將主要骨骼軸向與骨骼子級對齊"
+msgstr "將主要骨骼軸向與骨骼子級對齊"
 
 #. :src: bpy.types.WM_OT_fbx_import.import_colors:'SRGB'
 #. :src: bpy.types.WM_OT_ply_export.export_colors:'SRGB'
@@ -138971,7 +138961,7 @@ msgstr "最佳匹配"
 msgid ""
 "Scheme = Catmull-Clark or Bilinear, matching the subdivision type, when "
 "possible"
-msgstr ""
+msgstr "方案 = Catmull-Clark 或雙線性，儘可能與細分型別匹配"
 
 #. :src: bpy.types.WM_OT_usd_export.export_textures_mode
 msgid "Export Textures"
@@ -145582,13 +145572,13 @@ msgstr "為新曲線資料塊啟用其他功能"
 
 #. :src: bpy.types.PreferencesExperimental.use_new_datablock_id_selector
 msgid "Use New Data-Block ID Selector"
-msgstr ""
+msgstr "使用新的資料塊 ID 選擇器"
 
 #. :src: bpy.types.PreferencesExperimental.use_new_datablock_id_selector
 msgid ""
 "Uses the new data-block ID selector that has a drop-down menu with extended "
 "options, but removes quick access buttons"
-msgstr ""
+msgstr "使用帶下拉選單與更多選項的新資料塊 ID 選擇器，但會移除快捷訪問按鈕"
 
 #. :src: bpy.types.PreferencesExperimental.use_paint_debug
 msgid "Paint Debug"
@@ -147654,9 +147644,8 @@ msgid "English (UK)"
 msgstr "英語 (英國) - English (UK)"
 
 #. :src: bpy.types.PreferencesView.language:'en_GB'
-#, fuzzy
 msgid "Locale code: en_GB. Translation progress: 91%"
-msgstr "區域程式碼: en_GB. 翻譯進度: 92%"
+msgstr "區域程式碼: en_GB. 翻譯進度: 91%"
 
 #. :src: bpy.types.PreferencesView.language:'en_US'
 #. :src: Languages’ labels from _bl_i18n_utils/settings.py
@@ -147683,9 +147672,8 @@ msgid "Finnish - Suomi"
 msgstr "芬蘭語 - Suomi"
 
 #. :src: bpy.types.PreferencesView.language:'fi_FI'
-#, fuzzy
 msgid "Locale code: fi_FI. Translation progress: 12%"
-msgstr "區域程式碼: fi_FI. 翻譯進度: 10%"
+msgstr "區域程式碼: fi_FI. 翻譯進度: 12%"
 
 # Please use the original name between parentheses, like 法文 (Français)
 #. :src: bpy.types.PreferencesView.language:'fr_FR'
@@ -147831,9 +147819,8 @@ msgid "Persian - ﯽﺳﺭﺎﻓ"
 msgstr "波斯語 - ﯽﺳﺭﺎﻓ"
 
 #. :src: bpy.types.PreferencesView.language:'fa_IR'
-#, fuzzy
 msgid "Locale code: fa_IR. Translation progress: 100%"
-msgstr "區域程式碼: fr_FR. 翻譯進度: 100%"
+msgstr "區域程式碼: fa_IR. 翻譯進度: 100%"
 
 #. :src: bpy.types.PreferencesView.language:'pl_PL'
 #. :src: Languages’ labels from _bl_i18n_utils/settings.py
@@ -147859,9 +147846,8 @@ msgid "Portuguese (Portugal) - Português europeu"
 msgstr "葡萄牙語 (葡萄牙) - Português europeu"
 
 #. :src: bpy.types.PreferencesView.language:'pt_PT'
-#, fuzzy
 msgid "Locale code: pt_PT. Translation progress: 83%"
-msgstr "區域程式碼: pt_PT. 翻譯進度: 82%"
+msgstr "區域程式碼: pt_PT. 翻譯進度: 83%"
 
 #. :src: bpy.types.PreferencesView.language:'ro_RO'
 #. :src: Languages’ labels from _bl_i18n_utils/settings.py
@@ -149092,10 +149078,9 @@ msgstr "頻率"
 
 #. :src: bpy.types.Property.subtype:'WAVELENGTH_UM'
 #. :src: bpy.types.Property.unit:'WAVELENGTH_UM'
-#, fuzzy
 msgctxt "Unit"
 msgid "Wavelength (um)"
-msgstr "波長"
+msgstr "波長（um）"
 
 #. :src: bpy.types.Property.subtype:'COLOR'
 #: scripts/startup/bl_operators/wm.py:1432
@@ -149265,10 +149250,9 @@ msgid "Camera"
 msgstr "攝像機"
 
 #. :src: bpy.types.Property.unit:'AUDIO_LEVEL'
-#, fuzzy
 msgctxt "Unit"
 msgid "Audio Level"
-msgstr "音訊裝置"
+msgstr "音訊電平"
 
 #. :src: bpy.types.PropertyGroup
 msgid "ID Property Group"
@@ -160875,7 +160859,7 @@ msgstr "內容持續時間"
 msgid ""
 "Number of timeline frames spanned by the underlying strip source, after "
 "adjusting for frame rate differences and retiming, excluding handles"
-msgstr ""
+msgstr "底層片段源跨越的時間軸幀數，已按影格率差異與重定時調整，不含控制柄"
 
 #. :src: bpy.types.Strip.content_end
 msgid "Content End"
@@ -174484,9 +174468,8 @@ msgid "Scene Graph"
 msgstr "場景結構"
 
 #: scripts/addons_core/io_scene_gltf2/__init__.py:1588
-#, fuzzy
 msgid "Scene Graph Extensions"
-msgstr "搜尋擴充套件"
+msgstr "場景結構擴充套件"
 
 #: scripts/addons_core/io_scene_gltf2/__init__.py:1753
 msgid "Draco Compression"
@@ -180753,10 +180736,9 @@ msgid "Folders"
 msgstr "資料夾"
 
 #: scripts/startup/bl_ui/space_filebrowser.py:280
-#, fuzzy
 msgctxt "Operator"
 msgid "Delete Invalid Bookmarks"
-msgstr "刪除全部無效書籤"
+msgstr "刪除無效書籤"
 
 #: scripts/startup/bl_ui/space_filebrowser.py:330
 msgctxt "Operator"
@@ -181110,7 +181092,7 @@ msgstr "沿活動四邊面展開..."
 #. :src: scripts/startup/bl_ui/space_image.py:456
 msgctxt "Operator"
 msgid "Rip UVs and Move"
-msgstr ""
+msgstr "斷離 UV 並移動"
 
 #: scripts/startup/bl_ui/space_image.py:552
 msgid "Island"
@@ -181148,10 +181130,9 @@ msgid "Save As..."
 msgstr "另存為..."
 
 #: scripts/startup/bl_ui/space_image.py:253
-#, fuzzy
 msgctxt "Operator"
 msgid "Resize..."
-msgstr "縮放"
+msgstr "縮放..."
 
 #: scripts/startup/bl_ui/space_image.py:266
 msgctxt "Operator"
@@ -182048,10 +182029,9 @@ msgid "Interactive Mirror"
 msgstr "互動映象"
 
 #: scripts/startup/bl_ui/space_sequencer.py:994
-#, fuzzy
 msgctxt "Operator"
 msgid "Change Path/Files..."
-msgstr "改變路徑 / 檔案"
+msgstr "更改路徑/檔案..."
 
 #: scripts/startup/bl_ui/space_sequencer.py:995
 msgctxt "Operator"
@@ -183802,25 +183782,22 @@ msgstr "選中項的邊界"
 #. :src: scripts/startup/bl_ui/space_view3d.py:2010
 msgctxt "Operator"
 msgid "Bridge"
-msgstr ""
+msgstr "橋接"
 
 #: scripts/startup/bl_ui/space_view3d.py:2012
-#, fuzzy
 msgctxt "Operator"
 msgid "Curve Between Selected"
-msgstr "在選中項間曲線分佈邊迴圈"
+msgstr "在選中項間曲線化"
 
 #: scripts/startup/bl_ui/space_view3d.py:2015
-#, fuzzy
 msgctxt "Operator"
 msgid "Space Evenly"
 msgstr "均勻間隔"
 
 #: scripts/startup/bl_ui/space_view3d.py:2016
-#, fuzzy
 msgctxt "Operator"
 msgid "Fit to Annotation"
-msgstr "顯示標註"
+msgstr "擬合到標註"
 
 #: scripts/startup/bl_ui/space_view3d.py:2055
 #: scripts/startup/bl_ui/space_view3d.py:5278
@@ -184726,10 +184703,9 @@ msgid "Flat Faces"
 msgstr "平直面"
 
 #: scripts/startup/bl_ui/space_view3d.py:5804
-#, fuzzy
 msgctxt "Operator"
 msgid "Duplicate and Rename..."
-msgstr "複製並重新命名"
+msgstr "複製並重新命名..."
 
 #: scripts/startup/bl_ui/space_view3d.py:5827
 msgctxt "Operator"
@@ -185319,13 +185295,11 @@ msgid "Only Fills"
 msgstr "僅填充"
 
 #: scripts/startup/bl_ui/space_view3d.py:5569
-#, fuzzy
 msgctxt "Operator"
 msgid "Delete Segments"
 msgstr "刪除片段"
 
 #: scripts/startup/bl_ui/space_view3d.py:5570
-#, fuzzy
 msgctxt "Operator"
 msgid "Delete Points"
 msgstr "刪除點"
@@ -185824,7 +185798,7 @@ msgstr "攝像機焦距: %.1f°"
 #. :src: scripts/startup/bl_ui/space_view3d.py:3176
 msgctxt "Operator"
 msgid "Pick DOF Distance"
-msgstr ""
+msgstr "拾取景深距離"
 
 #: scripts/startup/bl_ui/space_view3d.py:3178
 msgctxt "Operator"
@@ -186588,7 +186562,7 @@ msgstr "追加的資料"
 
 #. :src: source/blender/blenkernel/intern/blendfile_link_append.cc:1585
 msgid "ID '%s' from library '%s' usage of the local ID '%s' has been cleared"
-msgstr ""
+msgstr "ID '%s'（來自庫 '%s'）對本地 ID '%s' 的使用已清除"
 
 #: source/blender/blenkernel/intern/blendfile_link_append.cc:1968
 msgid ""
@@ -187129,7 +187103,7 @@ msgstr "資料損壞: 資料塊 '%s' 正在將自身用作庫重寫引用, 移�
 msgid ""
 "Library override '%s' referencing data in current Blendfile, removing all "
 "override data"
-msgstr ""
+msgstr "庫重寫 '%s' 引用了當前 Blend 檔案中的資料，正在移除全部重寫資料"
 
 #: source/blender/blenkernel/intern/lib_override.cc:4771
 msgid ""
@@ -187884,9 +187858,8 @@ msgid "Kilohertz"
 msgstr "千赫"
 
 #: source/blender/blenkernel/intern/unit.cc:1573
-#, fuzzy
 msgid "Decibels"
-msgstr "位數"
+msgstr "分貝"
 
 #: source/blender/blenkernel/intern/vfont.cc:173
 msgid "fonts"
@@ -187998,9 +187971,8 @@ msgid "Unable to open"
 msgstr "無法開啟"
 
 #: source/blender/blenloader/intern/readfile.cc:2256
-#, fuzzy
 msgid "Data-block '%s' had an invalid embedded %s, which has not been read"
-msgstr "資料塊 '%s' 包含無效的嵌入式節點組，該節點組未被讀取"
+msgstr "資料塊 '%s' 含無效的嵌入式 %s，未被讀取"
 
 #: source/blender/blenloader/intern/readfile.cc:2749
 msgid "Library '%s', '%s' had multiple instances, save and reload!"
@@ -188016,7 +187988,7 @@ msgstr "庫 '%s' ('%s') 是打包資料的歸檔儲存，但沒有實際的父�
 msgid ""
 "LIB: Data referring to main .blend file was not found in current Main: '%s' "
 "from %s"
-msgstr ""
+msgstr "庫：當前 Main 中未找到指向主 .blend 檔案的資料：'%s'，來自 %s"
 
 #: source/blender/blenloader/intern/readfile.cc:5509
 #: source/blender/blenloader/intern/readfile.cc:5553
@@ -191096,14 +191068,12 @@ msgid "Autocomplete"
 msgstr "自動補全"
 
 #: source/blender/editors/interface/interface_handlers.cc:8177
-#, fuzzy
 msgid "Edit Color"
-msgstr "命中顏色"
+msgstr "編輯顏色"
 
 #: source/blender/editors/interface/interface_handlers.cc:8178
-#, fuzzy
 msgid "Add Stop"
-msgstr "新增片段"
+msgstr "新增斷點"
 
 #: source/blender/editors/interface/interface_handlers.cc:2693
 msgid "Expected an array of numbers: [n, n, ...]"
@@ -191821,7 +191791,7 @@ msgstr "刪除蠟筆組"
 #. :src:
 #. source/blender/editors/interface/templates/interface_template_id.cc:1152
 msgid "Unlink All Users"
-msgstr ""
+msgstr "取消關聯所有使用者"
 
 #: source/blender/editors/interface/templates/interface_template_id.cc:2008
 msgid "ID-Block:"
@@ -191830,10 +191800,9 @@ msgstr "ID 塊:"
 #. :src:
 #. source/blender/editors/interface/templates/interface_template_id.cc:1096
 msgid "Make a copy of the Data-block"
-msgstr ""
+msgstr "製作資料塊副本"
 
 #: source/blender/editors/interface/templates/interface_template_id.cc:1125
-#, fuzzy
 msgid "Unlink data-block"
 msgstr "取消關聯資料塊"
 
@@ -192018,43 +191987,43 @@ msgstr "瀏覽要關聯的 ID 資料"
 #. :src:
 #. source/blender/editors/interface/templates/interface_template_id.cc:1156
 msgid "This property is not editable"
-msgstr ""
+msgstr "此屬性不可編輯"
 
 #. :src:
 #. source/blender/editors/interface/templates/interface_template_id.cc:1103
 msgid "Data-block already has a single user"
-msgstr ""
+msgstr "資料塊已是單使用者"
 
 #. :src:
 #. source/blender/editors/interface/templates/interface_template_id.cc:1104
 msgid ""
 "Data-block has zero users. Purge unused data or save and reload the file to "
 "remove it completely"
-msgstr ""
+msgstr "資料塊無使用者。清理未使用資料或儲存並過載檔案以徹底移除"
 
 #. :src:
 #. source/blender/editors/interface/templates/interface_template_id.cc:1133
 msgid "This property can't be unset"
-msgstr ""
+msgstr "此屬性無法取消設定"
 
 #. :src:
 #. source/blender/editors/interface/templates/interface_template_id.cc:1136
 #. :src:
 #. source/blender/editors/interface/templates/interface_template_id.cc:1157
 msgid "Data-block has zero users"
-msgstr ""
+msgstr "資料塊無使用者"
 
 #. :src:
 #. source/blender/editors/interface/templates/interface_template_id.cc:1139
 #. :src:
 #. source/blender/editors/interface/templates/interface_template_id.cc:1161
 msgid "This ID can't be unlinked"
-msgstr ""
+msgstr "此 ID 無法取消關聯"
 
 #. :src:
 #. source/blender/editors/interface/templates/interface_template_id.cc:1170
 msgid "ID menu"
-msgstr ""
+msgstr "ID 選單"
 
 #: source/blender/editors/interface/templates/interface_template_id.cc:1345
 msgid ""
@@ -192089,7 +192058,7 @@ msgstr "資料塊 %s 無法重寫"
 #. :src:
 #. source/blender/editors/interface/templates/interface_template_id.cc:1106
 msgid "template_id_unlinkop"
-msgstr ""
+msgstr "template_id_unlinkop"
 
 #: source/blender/editors/interface/templates/interface_template_id.cc:974
 msgctxt "Action"
@@ -195558,9 +195527,8 @@ msgid "Cannot paste without a material"
 msgstr "無材質的情況下無法貼上"
 
 #: source/blender/editors/render/render_shading.cc:2854
-#, fuzzy
 msgid "Cannot paste into a library linked or non-editable override material"
-msgstr "無法編輯已關聯庫或不可編輯的重寫物體"
+msgstr "無法貼上到已關聯庫或不可編輯的重寫材質"
 
 #: source/blender/editors/render/render_shading.cc:2899
 msgid "Internal clipboard is not from a material"
@@ -198611,7 +198579,7 @@ msgstr "新增組輸入"
 
 #. :src: source/blender/editors/space_outliner/outliner_collections.cc:326
 msgid "Add a new collection as a child of the scene collection"
-msgstr ""
+msgstr "新增新集合作為場景集合的子級"
 
 #: source/blender/editors/space_outliner/outliner_collections.cc:1716
 #: source/blender/editors/space_sequencer/sequencer_edit.cc:4761
@@ -199750,7 +199718,7 @@ msgstr "檔名 '%s' 太長 (最大長度 %zu, 原長 %zu)"
 
 #. :src: source/blender/editors/space_sequencer/sequencer_add.cc:1350
 msgid "File '%s' has no audio track with index %d"
-msgstr ""
+msgstr "檔案 '%s' 沒有編號為 %d 的音軌"
 
 #: source/blender/editors/space_sequencer/sequencer_add.cc:1364
 msgid "File '%s' has no streams to load"
@@ -201647,7 +201615,7 @@ msgstr "寫入影片幀出錯：%s"
 
 #. :src: source/blender/imbuf/movie/intern/movie_write.cc:1619
 msgid "Hardware video encoding is not available (%s), using software encoding"
-msgstr ""
+msgstr "硬體影片編碼不可用（%s），改用軟體編碼"
 
 #: source/blender/imbuf/movie/intern/movie_write_audio.cc:170
 msgid "Audio sample format unsupported"
@@ -206749,7 +206717,6 @@ msgid "Adjusts the saturation of the glare"
 msgstr "調整眩光的飽和度"
 
 #: source/blender/nodes/composite/nodes/node_composite_glare.cc:157
-#, fuzzy
 msgid ""
 "Tints the glare. Consider desaturating the glare for more accurate tinting"
 msgstr "為眩光著色。考慮降低眩光的飽和度，以獲得更準確的著色"
@@ -213037,36 +213004,32 @@ msgid ""
 msgstr "反射的各向異性量，較高的值會沿切線方向產生細長的高光"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:35
-#, fuzzy
 msgid "Base Weight"
-msgstr "使用權重"
+msgstr "基礎權重"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:47
 msgid "Base Metalness"
-msgstr ""
+msgstr "基礎金屬度"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:56
-#, fuzzy
 msgid "Base Diffuse Roughness"
-msgstr "漫射粗糙度"
+msgstr "基礎漫射糙度"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:71
-#, fuzzy
 msgid "Specular Weight"
-msgstr "高光光線"
+msgstr "高光權重"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:87
 msgid "Specular Roughness"
-msgstr ""
+msgstr "高光糙度"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:96
 msgid "Specular Roughness Anisotropy"
-msgstr ""
+msgstr "高光糙度各向異性"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:105
-#, fuzzy
 msgid "Specular IOR"
-msgstr "高光IOR"
+msgstr "高光折射率(IOR)"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:123
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:218
@@ -213079,13 +213042,12 @@ msgid "Transmission Depth"
 msgstr "透射深度"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:146
-#, fuzzy
 msgid "Transmission Scatter"
-msgstr "透射係數"
+msgstr "透射散射"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:150
 msgid "Transmission Scatter Anisotropy"
-msgstr ""
+msgstr "透射散射各向異性"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:159
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:226
@@ -213108,14 +213070,12 @@ msgid "Subsurface Radius"
 msgstr "次表面半徑"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:203
-#, fuzzy
 msgid "Subsurface Radius Scale"
-msgstr "次表面半徑"
+msgstr "次表面半徑縮放"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:210
-#, fuzzy
 msgid "Subsurface Scatter Anisotropy"
-msgstr "次表面各向異性"
+msgstr "次表面散射各向異性"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:228
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:243
@@ -213123,9 +213083,8 @@ msgid "Coat Weight"
 msgstr "塗層權重"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:235
-#, fuzzy
 msgid "Coat Color"
-msgstr "浮點顏色"
+msgstr "塗層顏色"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:241
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:253
@@ -213134,7 +213093,7 @@ msgstr "塗層糙度"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:248
 msgid "Coat Roughness Anisotropy"
-msgstr ""
+msgstr "塗層糙度各向異性"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:255
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:261
@@ -213143,24 +213102,23 @@ msgstr "塗層折射率(IOR)"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:262
 msgid "Coat Darkening"
-msgstr ""
+msgstr "塗層暗化"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:279
 msgid "Fuzz Weight"
-msgstr ""
+msgstr "絨面權重"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:286
 msgid "Fuzz Color"
-msgstr ""
+msgstr "絨面顏色"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:290
-#, fuzzy
 msgid "Fuzz Roughness"
-msgstr "糙度"
+msgstr "絨面糙度"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:304
 msgid "Emission Luminance"
-msgstr ""
+msgstr "自發光亮度"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:312
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:312
@@ -213170,69 +213128,64 @@ msgstr "自發光顏色"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:323
 msgid "Thin Film Weight"
-msgstr ""
+msgstr "薄膜權重"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:350
-#, fuzzy
 msgid "Geometry Opacity"
-msgstr "幾何空間"
+msgstr "幾何不透明度"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:359
 msgid "Geometry Thin Walled"
-msgstr ""
+msgstr "幾何薄壁"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:365
-#, fuzzy
 msgid "Geometry Normal"
-msgstr "幾何節點"
+msgstr "幾何法向"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:369
-#, fuzzy
 msgid "Geometry Tangent"
-msgstr "幾何集"
+msgstr "幾何切向"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:373
-#, fuzzy
 msgid "Geometry Coat Normal"
-msgstr "清漆法線"
+msgstr "幾何塗層法向"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:377
-#, fuzzy
 msgid "Geometry Coat Tangent"
-msgstr "幾何元件"
+msgstr "幾何塗層切向"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:33
 msgid ""
 "The bulk material structure, consisting of a mix of metal and dielectric "
 "components"
-msgstr ""
+msgstr "材質的主體結構，由金屬與介電成分混合構成"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:40
 msgid "Scalar multiplier of the Base Color"
-msgstr ""
+msgstr "基礎色的標量乘數"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:44
 msgid ""
 "Color of the diffuse component, and the metallic reflection at normal "
 "incidence"
-msgstr ""
+msgstr "漫射成分的顏色，以及法向入射時的金屬反射顏色"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:52
 msgid ""
 "Blends between dielectric and metallic components. At 0.0 the material is "
 "fully dielectric, at 1.0 it is fully metallic"
-msgstr ""
+msgstr "在介電與金屬成分之間混合。0.0 時材質完全為介電體，1.0 時完全為金屬"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:61
 msgid ""
 "Roughness of the diffuse component. 0.0 is perfect Lambertian reflection, "
 "1.0 is fully Oren-Nayar"
-msgstr ""
+msgstr "漫射成分的糙度。0.0 為理想朗伯反射，1.0 為完全 Oren-Nayar 反射"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:69
 msgid ""
 "Controls the primary specular reflection component of the base dielectric"
-msgstr ""
+msgstr "控制基底介電體的主高光反射成分"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:76
 msgid ""
@@ -213240,36 +213193,32 @@ msgid ""
 "reflection. When it is 0.0, the specular reflection disappears entirely; "
 "when above 1.0, the reflectivity is increased above the level specified by "
 "Specular IOR"
-msgstr ""
+msgstr "調製法向入射時的介電反射率與金屬反射。為 0.0 時高光反射完全消失；大於 1.0 時反射率提高到高光折射率(IOR) 所指定水平之上"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:83
 msgid ""
 "Tints the metallic reflection at near-grazing incidence, and the whole "
 "dielectric reflection"
-msgstr ""
+msgstr "為掠射角附近的金屬反射以及整個介電反射著色"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:92
-#, fuzzy
 msgid ""
 "Specifies microfacet roughness for both dielectric and metallic components. "
 "0.0 is perfect mirror reflection, 1.0 is completely rough"
-msgstr "指定用於高光反射和透射表面的微平面粗糙度（0.0表示完美鏡面反射，1.0表示完全粗糙）"
+msgstr "指定介電與金屬成分的微表面糙度。0.0 為完美鏡面反射，1.0 為完全粗糙"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:101
-#, fuzzy
 msgid ""
 "Amount of anisotropy for glossy, transmission and metallic components. "
 "Higher values give elongated highlights along the tangent direction"
-msgstr "反射的各向異性量，較高的值會沿切線方向產生細長的高光"
+msgstr "光澤、透射與金屬成分的各向異性量。數值越高，沿切向產生越細長的高光"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:110
-#, fuzzy
 msgid ""
 "Controls the refractive index of the dielectric. For most materials, the IOR"
 " is between 1.0 (vacuum and air) and 4.0 (germanium). The default value of "
 "1.5 is a good approximation for glass"
-msgstr ""
-"高光反射和透射的折射率（IOR）。對於大多數材質，IOR介於1.0（真空和空氣）和4.0（鍺金屬）之間。預設值1.5是玻璃的一個很好的近似值"
+msgstr "控制介電體的折射率。多數材質的 IOR 介於 1.0（真空與空氣）與 4.0（鍺）之間。預設值 1.5 可較好地近似玻璃"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:119
 msgid ""
@@ -213277,40 +213226,38 @@ msgid ""
 "interior, ranging from clear or colored glass and liquids to translucent "
 "materials with significant scattering such as fruit juice, murky water, and "
 "opalescent glass"
-msgstr ""
+msgstr "用於建模讓光線透射並折射進入物體內部的材質，從透明或有色的玻璃與液體，到具有明顯散射的半透明材質（例如果汁、渾濁的水、乳白玻璃）"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:128
 msgid ""
 "Blends between transmission and other opaque components (glossy-diffuse and "
 "subsurface)"
-msgstr ""
+msgstr "在透射與其他不透明成分（光澤-漫射與次表面）之間混合"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:134
 msgid "Tint the dielectric refraction"
-msgstr ""
+msgstr "為介電折射著色"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:141
 msgid ""
 "Controls the depth into the medium at which the transmission color is "
 "realized; if zero, interior medium is absent, and transmission color acts as"
 " a constant (on-surface) transmission tint"
-msgstr ""
+msgstr "控制透射顏色在介質內部顯現的深度；為零時不存在內部介質，透射顏色作為恆定的（表面）透射著色"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:148
 msgid "Scattering coefficient of the interior medium"
-msgstr ""
+msgstr "內部介質的散射係數"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:155
-#, fuzzy
 msgid ""
 "Directionality of the scattering of the interior medium. Zero is isotropic, "
 "negative is backward, positive is forward"
-msgstr "散射的方向，零表示各向同性，負數表示向後，正數表示向前"
+msgstr "內部介質散射的方向性。零為各向同性，負值為向後，正值為向前"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:164
-#, fuzzy
 msgid "Scales the amount of dispersion"
-msgstr "線性縮放色散程度"
+msgstr "縮放色散量"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:171
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:237
@@ -213323,104 +213270,100 @@ msgstr "基底介電介質的阿貝數。數值越小，色散越強"
 msgid ""
 "Generates a soft appearance due to light scattering under the surface. Used "
 "to render materials such as skin, milk and wax"
-msgstr ""
+msgstr "透過表面下的光散射產生柔和外觀。用於算繪皮膚、牛奶、蠟等材質"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:186
 msgid "Blends between diffuse-glossy and subsurface components"
-msgstr ""
+msgstr "在漫射-光澤與次表面成分之間混合"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:190
 msgid "The observed reflection albedo color of the subsurface"
-msgstr ""
+msgstr "次表面可觀測到的反射反照率顏色"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:198
 msgid ""
 "The average distance that a ray travels through the medium before being "
 "absorbed or scattered. Together with Subsurface Radius Scale, this controls "
 "the apparent density of the medium"
-msgstr ""
+msgstr "光線在介質中被吸收或散射前穿行的平均距離。與次表面半徑縮放共同控制介質的表觀密度"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:205
 msgid ""
 "Multiplier to Subsurface Radius per color channel. The default value "
 "approximates Rayleigh scattering"
-msgstr ""
+msgstr "各顏色通道對次表面半徑的乘數。預設值近似瑞利散射"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:215
-#, fuzzy
 msgid ""
 "Directionality of scattering within the subsurface medium. Zero scatters "
 "uniformly in all directions, positive values scatter more in the forward "
 "direction, and negative values scatter more backwards. For example, skin has"
 " been measured to have an anisotropy of 0.8"
-msgstr ""
-"次表面介質內體積散射的方向性。零值表示向各個方向均勻散射，正值表示向前方向散射更多，負值表示向後方向散射更多。例如，測量表明皮膚的各向異性係數為 0.8"
+msgstr "次表面介質內散射的方向性。零值向各方向均勻散射，正值更多向前散射，負值更多向後散射。例如實測皮膚的各向異性約為 0.8"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:225
 msgid ""
 "A layer of coat on top of the material that transmits and possibly absorbs "
 "light, to simulate the appearance of objects with colored varnish or lacquer"
-msgstr ""
+msgstr "材質表面的一層塗層，可透射並可能吸收光線，用於模擬有色清漆或亮漆物體的外觀"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:233
 msgid "Coverage weight of the coat layer"
-msgstr ""
+msgstr "塗層的覆蓋權重"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:237
 msgid ""
 "Observed tint color of the underlying base at normal incidence due to "
 "absorption in the coat"
-msgstr ""
+msgstr "因塗層吸收，法向入射時底層基材呈現的著色顏色"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:246
-#, fuzzy
 msgid "Roughness of the coat layer"
 msgstr "塗層糙度"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:253
 msgid "Anisotropy of the coat layer"
-msgstr ""
+msgstr "塗層的各向異性"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:260
 msgid "Refractive index of the coat layer"
-msgstr ""
+msgstr "塗層的折射率"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:267
 msgid ""
 "Default to 1 for physically correct darkening effect due to internal "
 "reflections in the coat. When set to 0, the base albedo is boosted so that "
 "the observed coated color matches the specified base layer color"
-msgstr ""
+msgstr "預設為 1，以呈現塗層內部反射造成的物理正確暗化效果。設為 0 時會提升基礎反照率，使觀測到的塗層顏色與指定的基礎層顏色一致"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:276
 msgid ""
 "The topmost scattering layer simulating fuzzy or dusty appearance, producing"
 " a specular highlight at grazing angles"
-msgstr ""
+msgstr "最上層的散射層，模擬起絨或積灰外觀，在掠射角產生高光"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:284
 msgid "Coverage weight of the fuzz layer"
-msgstr ""
+msgstr "絨面層的覆蓋權重"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:288
-#, fuzzy
 msgid "Color of the fuzz reflection"
-msgstr "邊緣反射的顏色"
+msgstr "絨面反射的顏色"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:295
 msgid ""
 "Controls how fiber-like the fuzz layer is. At low roughness the fuzz "
 "produces a high-sheen fabric appearance, while at high roughness it produces"
 " a dusty appearance"
-msgstr ""
+msgstr "控制絨面層的纖維感。低糙度時呈現高光澤織物外觀，高糙度時呈現積灰外觀"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:303
 msgid "Light emission from the base layer"
-msgstr ""
+msgstr "基礎層的自發光"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:309
 msgid "Emission luminance"
-msgstr ""
+msgstr "自發光亮度"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:314
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:315
@@ -213431,54 +213374,52 @@ msgstr "表面發射光的顏色"
 msgid ""
 "Simulates the effect of rainbow-like color fringes due to interference of a "
 "thin film sitting on top of the material"
-msgstr ""
+msgstr "模擬材質表面薄膜干涉產生的彩虹狀彩色邊緣效果"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:328
 msgid "Coverage weight of the thin film"
-msgstr ""
+msgstr "薄膜的覆蓋權重"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:336
-#, fuzzy
 msgid "Thickness of the thin film in micrometers"
-msgstr "薄膜的厚度, 奈米單位"
+msgstr "薄膜厚度（微米）"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:343
 msgid "Refractive index of the thin film"
-msgstr ""
+msgstr "薄膜的折射率"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:349
 msgid "Geometry-related properties"
-msgstr ""
+msgstr "幾何相關屬性"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:355
 msgid ""
 "Controls the transparency of the material, at 0.0 it is fully transparent, "
 "and at 1.0 fully opaque"
-msgstr ""
+msgstr "控制材質的透明度：0.0 時完全透明，1.0 時完全不透明"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:361
-#, fuzzy
 msgid ""
 "When enabled, the geometry becomes a thin structure with the same material "
 "on both sides. Useful for modeling thin objects such as window, papers and "
 "leaves"
-msgstr "一種兩面材質相同的薄型結構，適用於建模窗戶、紙張和樹葉等薄物"
+msgstr "啟用後，幾何體變為兩面材質相同的薄壁結構。適用於建模窗戶、紙張、樹葉等薄物體"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:367
 msgid "Shading normal of the base layer"
-msgstr ""
+msgstr "基礎層的著色法向"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:371
 msgid "Tangent direction of the anisotropy on the base layer"
-msgstr ""
+msgstr "基礎層各向異性的切向方向"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:375
 msgid "Shading normal of the coat layer"
-msgstr ""
+msgstr "塗層的著色法向"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:379
 msgid "Tangent direction of the anisotropy on the coat layer"
-msgstr ""
+msgstr "塗層各向異性的切向方向"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:177
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:104
@@ -213486,9 +213427,8 @@ msgid "Subsurface"
 msgstr "次表面"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:275
-#, fuzzy
 msgid "Fuzz"
-msgstr "模糊"
+msgstr "絨面"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:80
 msgid "Thin Wall"
@@ -214759,11 +214699,11 @@ msgstr "無法將片段移動到不同的場景"
 
 #. :src: source/blender/sequencer/intern/strip_edit.cc:258
 msgid "Effect chain of moved strip includes provided meta strip or its parent"
-msgstr ""
+msgstr "被移動片段的效果鏈包含所給複合片段或其父級"
 
 #. :src: source/blender/sequencer/intern/strip_edit.cc:264
 msgid "Effect chain of moved strip is not in the same meta strip"
-msgstr ""
+msgstr "被移動片段的效果鏈不在同一複合片段內"
 
 #: source/blender/sequencer/intern/strip_relations.cc:393
 msgid ""
