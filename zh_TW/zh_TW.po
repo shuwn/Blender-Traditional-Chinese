@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'62e45a516c66')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-30 08:37+0000\n"
-"PO-Revision-Date: 2026-12-02 16:51+0000\n"
+"PO-Revision-Date: 2026-12-03 10:41+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -5026,7 +5026,7 @@ msgstr "大綱檢視"
 #. :src: bpy.types.Space.type:'OUTLINER'
 #. :src: bpy.types.WorkSpaceTool.space_type:'OUTLINER'
 msgid "Overview of scene graph and all available data-blocks"
-msgstr "場景圖形及所有可用資料塊總概覽"
+msgstr "場景圖及所有可用資料塊總覽"
 
 #. :src: bpy.types.Area.type:'PROPERTIES'
 #. :src: bpy.types.AssetShelf.bl_space_type:'PROPERTIES'
@@ -139460,7 +139460,7 @@ msgstr "場景例項化"
 
 #. :src: bpy.types.WM_OT_usd_import.support_scene_instancing
 msgid "Import USD scene graph instances as collection instances"
-msgstr "匯入USD場景圖形例項為集合例項"
+msgstr "匯入USD場景圖例項為集合例項"
 
 #. :src: bpy.types.WM_OT_usd_import.tex_name_collision_mode
 msgid "File Name Collision"
@@ -174465,11 +174465,11 @@ msgstr "開啟 %r (%s) 檔案失敗"
 
 #: scripts/addons_core/io_scene_gltf2/__init__.py:1578
 msgid "Scene Graph"
-msgstr "場景結構"
+msgstr "場景圖"
 
 #: scripts/addons_core/io_scene_gltf2/__init__.py:1588
 msgid "Scene Graph Extensions"
-msgstr "場景結構擴充套件"
+msgstr "場景圖擴充套件"
 
 #: scripts/addons_core/io_scene_gltf2/__init__.py:1753
 msgid "Draco Compression"
