@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'62e45a516c66')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-30 08:37+0000\n"
-"PO-Revision-Date: 2026-12-05 01:55+0000\n"
+"PO-Revision-Date: 2026-12-05 18:29+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -75864,7 +75864,7 @@ msgstr "軌跡"
 msgid ""
 "Collection of tracks in this tracking data object. Deprecated, use "
 "objects[name].tracks"
-msgstr "此跟蹤資料物體中的軌跡集合。已棄用，請使用物體[名稱].tracks"
+msgstr "此追蹤資料物體中的軌跡集合。已棄用，請使用物體[名稱].tracks"
 
 #. :src: bpy.types.MovieTrackingCamera
 msgid "Movie tracking camera data"
@@ -76263,19 +76263,19 @@ msgstr "此追蹤資料物體的軌跡集合"
 
 #. :src: bpy.types.MovieTrackingObjectPlaneTracks
 msgid "Collection of tracking plane tracks"
-msgstr "跟蹤平面軌跡的集合"
+msgstr "追蹤平面軌跡的集合"
 
 #. :src: bpy.types.MovieTrackingObjectPlaneTracks.active
 #. :src: bpy.types.MovieTrackingObjectTracks.active
 #. :src: bpy.types.MovieTrackingTracks.active
 msgctxt "MovieClip"
 msgid "Active Track"
-msgstr "活動軌道"
+msgstr "活動軌跡"
 
 #. :src: bpy.types.MovieTrackingObjectPlaneTracks.active
 #. :src: bpy.types.MovieTrackingObjectTracks.active
 msgid "Active track in this tracking data object"
-msgstr "該追蹤資料物體中的活動軌道"
+msgstr "該追蹤資料物體中的活動軌跡"
 
 #. :src: bpy.types.MovieTrackingObjectTracks
 #. :src: bpy.types.MovieTrackingTracks
@@ -76393,7 +76393,7 @@ msgstr "活動平面追蹤"
 msgid ""
 "Active plane track in this tracking data object. Deprecated, use "
 "objects[name].plane_tracks.active"
-msgstr "此跟蹤資料物體中的活動平面跟蹤。已棄用，使用物體[名稱].plane_tracks.active"
+msgstr "此追蹤資料物體中的活動平面軌跡。已棄用，使用物體[名稱].plane_tracks.active"
 
 #. :src: bpy.types.MovieTrackingReconstructedCameras
 msgid "Reconstructed Cameras"
@@ -77045,7 +77045,7 @@ msgstr "軌跡搜尋區塊已選中"
 
 #. :src: bpy.types.MovieTrackingTrack.use_alpha_preview
 msgid "Apply track's mask on displaying preview"
-msgstr "在顯示預覽時應用通道的遮罩"
+msgstr "在顯示預覽時應用軌跡的遮罩"
 
 #. :src: bpy.types.MovieTrackingTrack.use_brute
 msgid "Use a brute-force translation only pre-track before refinement"
@@ -77081,7 +77081,7 @@ msgstr "這條軌跡對二維穩像的影響"
 msgid ""
 "Active track in this tracking data object. Deprecated, use "
 "objects[name].tracks.active"
-msgstr "此跟蹤資料物體中的活動跟蹤。已棄用，請使用物體[名稱].tracks.active"
+msgstr "此追蹤資料物體中的活動軌跡。已棄用，請使用物體[名稱].tracks.active"
 
 #. :src: bpy.types.NDOFMotionEventData
 msgid "NDOF Motion Data"
@@ -140899,7 +140899,7 @@ msgstr "素材"
 
 #. :src: bpy.types.CLIP_PT_camera_presets
 msgid "Predefined tracking camera intrinsics"
-msgstr "預定義的軌跡攝像機內部引數"
+msgstr "預定義的追蹤攝像機內部引數"
 
 #. :src: bpy.types.CLIP_PT_clip_display
 #. :src: bpy.types.CLIP_PT_display
@@ -196827,7 +196827,7 @@ msgstr "特徵探測需要有效的剪輯幀"
 #: source/blender/editors/space_clip/tracking_ops_orient.cc:174
 msgid ""
 "At least one track with bundle should be selected to define origin position"
-msgstr "至少需要選取一個帶點束的通道來定義原始位置"
+msgstr "至少需要選取一個帶點束的軌跡來定義原始位置"
 
 #: source/blender/editors/space_clip/tracking_ops_orient.cc:184
 #: source/blender/editors/space_clip/tracking_ops_orient.cc:406
@@ -204231,12 +204231,12 @@ msgstr "未初始化的檔案列表"
 #: source/blender/makesrna/intern/rna_tracking.cc:169
 #: source/blender/makesrna/intern/rna_tracking.cc:228
 msgid "Track '%s' is not found in the tracking object %s"
-msgstr "軌跡 '%s' 未在跟蹤物體 %s 中找到"
+msgstr "軌跡 '%s' 未在追蹤物體 %s 中找到"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:199
 #: source/blender/makesrna/intern/rna_tracking.cc:256
 msgid "Plane track '%s' is not found in the tracking object %s"
-msgstr "平面軌跡 '%s' 未在跟蹤物體 %s 中找到"
+msgstr "平面軌跡 '%s' 未在追蹤物體 %s 中找到"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:728
 msgid "MovieTracking '%s' cannot be removed"
