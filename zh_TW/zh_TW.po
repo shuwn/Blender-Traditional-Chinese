@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'62e45a516c66')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-30 08:37+0000\n"
-"PO-Revision-Date: 2026-12-05 18:29+0000\n"
+"PO-Revision-Date: 2026-12-06 12:09+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -103780,11 +103780,11 @@ msgstr "顏色量化位"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_draco_color_quantization
 msgid "Quantization bits for color values (0 = no quantization)"
-msgstr "顏色值的量化位 (0 = 無量化)"
+msgstr "顏色值的量化位數 (0 = 無量化)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_draco_generic_quantization
 msgid "Generic Quantization Bits"
-msgstr "一般量化位"
+msgstr "通用量化位"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_draco_generic_quantization
 msgid ""
@@ -103816,7 +103816,7 @@ msgstr "法向量化位"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_draco_normal_quantization
 msgid "Quantization bits for normal values (0 = no quantization)"
-msgstr "法向值的量化位 (0 = 無量化)"
+msgstr "法向值的量化位數 (0 = 無量化)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_draco_position_quantization
 msgid "Position Quantization Bits"
@@ -103824,7 +103824,7 @@ msgstr "位置量化位"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_draco_position_quantization
 msgid "Quantization bits for position values (0 = no quantization)"
-msgstr "位置值的量化位 (0 = 無量化)"
+msgstr "位置值的量化位數 (0 = 無量化)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_draco_texcoord_quantization
 msgid "Texcoord Quantization Bits"
@@ -103832,7 +103832,7 @@ msgstr "紋理座標量化位"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_draco_texcoord_quantization
 msgid "Quantization bits for texture coordinate values (0 = no quantization)"
-msgstr "紋理座標值的量化位 (0 = 無量化)"
+msgstr "紋理座標值的量化位數 (0 = 無量化)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_extra_animations
 msgid "Prepare Extra Animations"
@@ -103938,7 +103938,7 @@ msgstr "頂點顏色量化"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_gltfpack_vc
 msgid "Use N-bit quantization for colors"
-msgstr "對顏色使用 N-bit 量化"
+msgstr "對顏色使用 N 位量化"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_gltfpack_vn
 msgid "Normal/Tangent Quantization"
@@ -103946,7 +103946,7 @@ msgstr "法向/切向量化"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_gltfpack_vn
 msgid "Use N-bit quantization for normals and tangents"
-msgstr "對法向和切向使用 N-bit 量化"
+msgstr "對法向和切向使用 N 位量化"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_gltfpack_vp
 msgid "Position Quantization"
@@ -103954,7 +103954,7 @@ msgstr "位置量化"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_gltfpack_vp
 msgid "Use N-bit quantization for positions"
-msgstr "對位置使用 N-bit 量化"
+msgstr "對位置使用 N 位量化"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_gltfpack_vpi
 msgid "Vertex Position Attributes"
@@ -103982,7 +103982,7 @@ msgstr "紋理座標量化"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_gltfpack_vt
 msgid "Use N-bit quantization for texture coordinates"
-msgstr "對紋理座標使用 N-bit 量化"
+msgstr "對紋理座標使用 N 位量化"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_gn_mesh
 msgid "Geometry Nodes Instances (Experimental)"
@@ -121983,7 +121983,7 @@ msgstr "對所有頂點組的所有權重值執行規格化, 以使各個頂點�
 #. :src: bpy.types.OBJECT_OT_vertex_group_quantize
 msgctxt "Operator"
 msgid "Quantize Vertex Weights"
-msgstr "整量化頂點權重"
+msgstr "量化頂點權重"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_quantize
 msgid "Set weights to a fixed number of steps"
@@ -133972,7 +133972,7 @@ msgstr "裁剪至邊界框"
 #. :src: bpy.types.UV_OT_project_from_view.clip_to_bounds
 #. :src: bpy.types.UV_OT_sphere_project.clip_to_bounds
 msgid "Clip UV coordinates to bounds after unwrapping"
-msgstr "展開後將 UV 裁剪至邊界框"
+msgstr "展開後將 UV 座標裁剪至邊界內"
 
 #. :src: bpy.types.UV_OT_cube_project.correct_aspect
 #. :src: bpy.types.UV_OT_cylinder_project.correct_aspect
@@ -134007,7 +134007,7 @@ msgstr "縮放至邊界框"
 #. :src: bpy.types.UV_OT_smart_project.scale_to_bounds
 #. :src: bpy.types.UV_OT_sphere_project.scale_to_bounds
 msgid "Scale UV coordinates to bounds after unwrapping"
-msgstr "展開後將 UV 縮放至邊界框的尺寸"
+msgstr "展開後將 UV 座標縮放至邊界內"
 
 #. :src: bpy.types.UV_OT_custom_region_set
 msgctxt "Operator"
@@ -184169,7 +184169,7 @@ msgstr "清理"
 #: scripts/startup/bl_ui/space_view3d.py:3844
 msgctxt "Operator"
 msgid "Quantize"
-msgstr "數值化"
+msgstr "量化"
 
 #: scripts/startup/bl_ui/space_view3d.py:3853
 msgctxt "Operator"
@@ -213180,7 +213180,7 @@ msgstr "在介電與金屬成分之間混合。0.0 時材質完全為介電體�
 msgid ""
 "Roughness of the diffuse component. 0.0 is perfect Lambertian reflection, "
 "1.0 is fully Oren-Nayar"
-msgstr "漫射成分的糙度。0.0 為理想朗伯反射，1.0 為完全 Oren-Nayar 反射"
+msgstr "漫射成分的糙度。0.0 為理想 Lambertian 反射，1.0 為完全 Oren-Nayar 反射"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:69
 msgid ""
@@ -213193,7 +213193,7 @@ msgid ""
 "reflection. When it is 0.0, the specular reflection disappears entirely; "
 "when above 1.0, the reflectivity is increased above the level specified by "
 "Specular IOR"
-msgstr "調製法向入射時的介電反射率與金屬反射。為 0.0 時高光反射完全消失；大於 1.0 時反射率提高到高光折射率(IOR) 所指定水平之上"
+msgstr "調製法向入射時的介電反射率與金屬反射。為 0.0 時高光反射完全消失；大於 1.0 時反射率提高到高光折射率 (IOR) 所指定水平之上"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:83
 msgid ""
@@ -213530,7 +213530,7 @@ msgstr "一種兩面材質相同的薄型結構，適用於建模窗戶、紙張
 msgid ""
 "Specifies microfacet roughness of the diffuse base (0.0 is perfect "
 "lambertian reflection, 1.0 is completely rough)"
-msgstr "指定漫反射基底的微平面粗糙度（0.0表示完美lambertian反射，1.0表示完全粗糙）"
+msgstr "指定漫反射基底的微平面粗糙度（0.0 為理想 lambertian 反射，1.0 為完全粗糙）"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:121
 msgid ""
