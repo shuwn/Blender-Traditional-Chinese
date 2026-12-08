@@ -112,7 +112,7 @@
       "target": "網格",
       "status": "active",
       "note": "保留並追蹤現有正確用詞。",
-      "occurrences": 870,
+      "occurrences": 871,
       "samples": [
         {
           "file": "zh_HANS.po",
@@ -138,7 +138,7 @@
       "target": "頂點",
       "status": "active",
       "note": "保留並追蹤現有正確用詞。",
-      "occurrences": 1169,
+      "occurrences": 1171,
       "samples": [
         {
           "file": "zh_HANS.po",
