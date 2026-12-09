@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'b7e0de734d8e')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 10:03+0000\n"
-"PO-Revision-Date: 2026-12-07 20:30+0000\n"
+"PO-Revision-Date: 2026-12-08 19:29+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -69499,7 +69499,7 @@ msgstr "使用紋理強度值進行 Z 向的置換"
 
 #. :src: bpy.types.DisplaceModifier.direction:'NORMAL'
 msgid "Use the texture's intensity value to displace along the vertex normal"
-msgstr "在頂點法向方向上使用紋理強度值進行置換"
+msgstr "在頂點法線方向上使用紋理強度值進行置換"
 
 #. :src: bpy.types.DisplaceModifier.direction:'CUSTOM_NORMAL'
 #. :src: bpy.types.MESH_OT_average_normals.average_type:'CUSTOM_NORMAL'
@@ -213663,7 +213663,7 @@ msgstr "基礎層的著色法向"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:371
 msgid "Tangent direction of the anisotropy on the base layer"
-msgstr "基礎層各向異性的切向方向"
+msgstr "基礎層各向異性的切線方向"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:375
 msgid "Shading normal of the coat layer"
@@ -213671,7 +213671,7 @@ msgstr "塗層的著色法向"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:379
 msgid "Tangent direction of the anisotropy on the coat layer"
-msgstr "塗層各向異性的切向方向"
+msgstr "塗層各向異性的切線方向"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_open_pbr.cc:177
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:104
