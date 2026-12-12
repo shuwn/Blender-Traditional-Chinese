@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'b7e0de734d8e')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 10:03+0000\n"
-"PO-Revision-Date: 2026-12-08 19:29+0000\n"
+"PO-Revision-Date: 2026-12-12 16:29+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -75095,7 +75095,7 @@ msgstr "規格化權重"
 msgid ""
 "Normalize the resulting weights (otherwise they are only clamped within 0.0 "
 "to 1.0 range)"
-msgstr "規格化生成的權重 (即將其鉗制在 0.0 到 1.0 範圍內)"
+msgstr "規格化生成的權重 (否則它們只會被鉗制在 0.0 到 1.0 範圍內)"
 
 #. :src: bpy.types.VertexWeightEditModifier.remove_threshold
 msgid "Remove Threshold"
@@ -76411,7 +76411,7 @@ msgstr "拐角"
 msgid ""
 "Array of coordinates which represents UI rectangle corners in frame "
 "normalized coordinates"
-msgstr "代表UI矩形角的座標陣列, 以框架標準化座標表示UI矩形角的座標陣列"
+msgstr "表示 UI 矩形各角點的座標陣列，單位為幀規格化座標"
 
 #. :src: bpy.types.MovieTrackingPlaneMarkers
 msgid "Movie Tracking Plane Markers"
@@ -78581,7 +78581,7 @@ msgstr "消除鏡頭失真，使用運動追蹤相機鏡頭設定"
 
 #. :src: bpy.types.CompositorNodeNormal
 msgid "Input normalized normal values to other nodes in the tree"
-msgstr "將規格化常規數值輸入到節點樹中的其他節點"
+msgstr "將規格化的法向值輸入到節點樹中的其他節點"
 
 #. :src: bpy.types.CompositorNodeNormalize
 msgid ""
@@ -135084,7 +135084,7 @@ msgstr "清除縫合邊的縫痕"
 
 #. :src: bpy.types.UV_OT_stitch.limit
 msgid "Limit distance in normalized coordinates"
-msgstr "規格化座標中的限定間隔"
+msgstr "規格化座標中的限制距離"
 
 #. :src: bpy.types.UV_OT_stitch.midpoint_snap
 msgid "Snap at Midpoint"
@@ -163318,7 +163318,7 @@ msgstr "發股 / 粒子"
 msgid ""
 "Use normalized strand texture coordinate (1D) or particle age (X) and trail "
 "position (Y)"
-msgstr "使用標準發股紋理座標(1D)或粒子壽命(X)和拖尾位置(Y)"
+msgstr "使用規格化的發股紋理座標(1D)或粒子壽命(X)和拖尾位置(Y)"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.time_factor
 msgid "Emission Time Factor"
