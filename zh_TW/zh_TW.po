@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'b7e0de734d8e')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 10:03+0000\n"
-"PO-Revision-Date: 2026-12-12 16:29+0000\n"
+"PO-Revision-Date: 2026-12-13 07:29+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -130459,11 +130459,11 @@ msgstr "新增重定時關鍵影格"
 #. :src: bpy.types.SEQUENCER_OT_retiming_key_add.timeline_frame
 #. :src: bpy.types.RetimingKey.timeline_frame
 msgid "Timeline Frame"
-msgstr "時間區間"
+msgstr "時間線幀"
 
 #. :src: bpy.types.SEQUENCER_OT_retiming_key_add.timeline_frame
 msgid "Frame where key will be added"
-msgstr "新增關鍵影格的區間"
+msgstr "將在此幀新增關鍵影格"
 
 #. :src: bpy.types.SEQUENCER_OT_retiming_key_delete
 #: scripts/startup/bl_ui/space_sequencer.py:1444
@@ -207458,7 +207458,7 @@ msgstr "場景尺寸"
 
 #: source/blender/nodes/composite/nodes/node_composite_scale.cc:70
 msgid "Frame Type"
-msgstr "框型別"
+msgstr "邊框型別"
 
 # cblc
 #: source/blender/nodes/composite/nodes/node_composite_set_alpha.cc:22
