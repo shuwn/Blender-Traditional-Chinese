@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'b7e0de734d8e')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 10:03+0000\n"
-"PO-Revision-Date: 2026-12-14 19:29+0000\n"
+"PO-Revision-Date: 2026-12-16 16:14+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -60753,7 +60753,7 @@ msgstr "為插幀集插入關鍵影格的ID塊的目標新增位置 (僅用於�
 
 #. :src: bpy.types.KeyingSetPath.use_entire_array
 msgid "Entire Array"
-msgstr "全部陣列"
+msgstr "整個陣列"
 
 #. :src: bpy.types.KeyingSetPath.use_entire_array
 msgid ""
@@ -67541,7 +67541,7 @@ msgstr "恆定偏移置換"
 
 #. :src: bpy.types.ArrayModifier.constant_offset_displace
 msgid "Value for the distance between arrayed items"
-msgstr "陣列專案的間距值"
+msgstr "陣列項的間距值"
 
 #. :src: bpy.types.ArrayModifier.count
 msgid "Number of duplicates to make"
@@ -67632,7 +67632,7 @@ msgstr "U向偏移"
 
 #. :src: bpy.types.ArrayModifier.offset_u
 msgid "Amount to offset array UVs on the U axis"
-msgstr "在 U 軸上偏移排列 UV 的量"
+msgstr "在 U 軸上偏移陣列 UV 的量"
 
 #. :src: bpy.types.ArrayModifier.offset_v
 #. :src: bpy.types.MirrorModifier.offset_v
@@ -67641,7 +67641,7 @@ msgstr "V向偏移"
 
 #. :src: bpy.types.ArrayModifier.offset_v
 msgid "Amount to offset array UVs on the V axis"
-msgstr "在 V 軸上偏移排列 UV 的量"
+msgstr "在 V 軸上偏移陣列 UV 的量"
 
 #. :src: bpy.types.ArrayModifier.relative_offset_displace
 msgid "Relative Offset Displacement"
@@ -133245,7 +133245,7 @@ msgstr "如果存在相同的屬性，則將屬性的驅動器從活動項複製
 
 #. :src: bpy.types.UI_OT_copy_driver_to_selected_button.all
 msgid "Copy to selected the drivers of all elements of the array"
-msgstr "複製到所有元素選擇的驅動器"
+msgstr "複製到陣列所有元素選擇的驅動器"
 
 #. :src: bpy.types.UI_OT_copy_python_command_button
 msgctxt "Operator"
@@ -138006,7 +138006,7 @@ msgstr "確保資料塊預覽可用且為最新狀態 (與.blend檔案一起儲�
 #. :src: bpy.types.WM_OT_properties_edit_value.data_path
 #. :src: bpy.types.WM_OT_properties_remove.data_path
 msgid "Property Edit"
-msgstr "編輯屬性"
+msgstr "屬性編輯"
 
 #. :src: bpy.types.WM_OT_properties_add.data_path
 #. :src: bpy.types.WM_OT_properties_edit.data_path
@@ -138049,11 +138049,11 @@ msgstr "單個浮點數值"
 
 #. :src: bpy.types.WM_OT_properties_edit.property_type:'FLOAT_ARRAY'
 msgid "Float Array"
-msgstr "浮點數列"
+msgstr "浮點陣列"
 
 #. :src: bpy.types.WM_OT_properties_edit.property_type:'FLOAT_ARRAY'
 msgid "An array of floating-point values"
-msgstr "一個浮點值數列"
+msgstr "一個浮點值陣列"
 
 #. :src: bpy.types.WM_OT_properties_edit.property_type:'INT'
 msgid "A single integer"
@@ -138061,11 +138061,11 @@ msgstr "單個整數"
 
 #. :src: bpy.types.WM_OT_properties_edit.property_type:'INT_ARRAY'
 msgid "Integer Array"
-msgstr "整數數列"
+msgstr "整數陣列"
 
 #. :src: bpy.types.WM_OT_properties_edit.property_type:'INT_ARRAY'
 msgid "An array of integers"
-msgstr "一個整數數列"
+msgstr "一個整數陣列"
 
 #. :src: bpy.types.WM_OT_properties_edit.property_type:'BOOL'
 msgid "A true or false value"
@@ -138073,11 +138073,11 @@ msgstr "真值或假值"
 
 #. :src: bpy.types.WM_OT_properties_edit.property_type:'BOOL_ARRAY'
 msgid "Boolean Array"
-msgstr "布林數列"
+msgstr "布林陣列"
 
 #. :src: bpy.types.WM_OT_properties_edit.property_type:'BOOL_ARRAY'
 msgid "An array of true or false values"
-msgstr "真值或假值的數列"
+msgstr "真值或假值的陣列"
 
 # rblc
 #. :src: bpy.types.WM_OT_properties_edit.property_type:'STRING'
@@ -166946,7 +166946,7 @@ msgstr "活動頂點組編號"
 
 #. :src: bpy.types.VertexGroups.active_index
 msgid "Active index in vertex group array"
-msgstr "頂點組中陣列的活動編號"
+msgstr "頂點組陣列中的活動編號"
 
 #. :src: bpy.types.View2D
 msgid "Scroll and zoom for a 2D region"
@@ -205645,7 +205645,7 @@ msgstr "內部錯誤：面陣列大小錯誤：%u 而非 %u"
 
 #: source/blender/modifiers/intern/MOD_solidify_nonmanifold.cc:2625
 msgid "Internal Error: loops array wrong size: %u instead of %u"
-msgstr "內部錯誤：迴圈組大小錯誤：%u 而非 %u"
+msgstr "內部錯誤：迴圈陣列大小錯誤：%u 而非 %u"
 
 #: source/blender/modifiers/intern/MOD_subsurf.cc:382
 msgid "Adaptive Subdivision"
@@ -213880,11 +213880,11 @@ msgstr "邊緣光澤層的強度，模擬表面的細小纖維質感"
 msgid ""
 "Roughness of the sheen layer. Low and high roughness values produce fuzzy or"
 " dusty appearance, respectively"
-msgstr "邊緣光澤層的粗糙度，低粗糙度和高粗糙度分別會產生模糊和多塵的效果"
+msgstr "邊緣光澤層的粗糙度，低粗糙度和高粗糙度分別會產生毛絨和多塵的效果"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:307
 msgid "Color of the sheen reflection"
-msgstr "邊緣反射的顏色"
+msgstr "邊緣光澤反射的顏色"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:322
 msgid ""
