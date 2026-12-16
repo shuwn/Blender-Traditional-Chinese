@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'b7e0de734d8e')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 10:03+0000\n"
-"PO-Revision-Date: 2026-12-13 07:29+0000\n"
+"PO-Revision-Date: 2026-12-14 19:29+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -72113,7 +72113,7 @@ msgstr "應用的平滑量"
 
 #. :src: bpy.types.GreasePencilSmoothModifier.step
 msgid "Number of times to apply smooth (high numbers can reduce fps)"
-msgstr "應用平滑的次數 (數字越大幀數越低)"
+msgstr "應用平滑的次數 (數字越大影格率越低)"
 
 #. :src: bpy.types.GreasePencilSmoothModifier.use_edit_position
 msgid "The modifier affects the position of the point"
