@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'b7e0de734d8e')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 10:03+0000\n"
-"PO-Revision-Date: 2026-12-16 16:14+0000\n"
+"PO-Revision-Date: 2026-12-17 05:39+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -60969,7 +60969,7 @@ msgstr "ID 名稱"
 msgid ""
 "Full ID name in the library .blend file (including the two leading 'id type'"
 " chars)"
-msgstr "庫.blend 檔案中的完整 ID 名稱 (包括兩個打頭的 'ID型別' 字元)"
+msgstr "庫.blend 檔案中的完整 ID 名稱 (包括開頭兩個 'ID 型別' 字元)"
 
 #. :src: bpy.types.Lightgroup
 #. :src: bpy.types.CYCLES_OBJECT_PT_lightgroup
