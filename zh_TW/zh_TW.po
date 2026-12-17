@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'b7e0de734d8e')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 10:03+0000\n"
-"PO-Revision-Date: 2026-12-17 05:39+0000\n"
+"PO-Revision-Date: 2026-12-17 19:29+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -11549,7 +11549,7 @@ msgid ""
 "remain purely linked data. Mutually exclusive with `LIBOVERRIDE_DEPENDENCY`"
 msgstr ""
 "該項表示一個 ID，也用作庫重寫的依賴項（直接或間接，檢視 `LIBOVERRIDE_DEPENDENCY` 更詳細），在 "
-"“本地化”（追加）過程中不應考慮它，它仍然是純連結資料，與 `LIBOVERRIDE_DEPENDENCY` 互斥"
+"“轉為本地項”（追加）過程中不應考慮它，它仍然是純連結資料，與 `LIBOVERRIDE_DEPENDENCY` 互斥"
 
 #. :src: bpy.types.BlendImportContextItem.library_override_id
 msgid "Library Overridden ID"
@@ -27595,7 +27595,7 @@ msgstr "依賴關係圖物體例項"
 msgid ""
 "Extended information about dependency graph object iterator (Warning: All "
 "data here is 'evaluated' one, not original .blend IDs)"
-msgstr "關於依賴關係圖物體迭代器的擴充套件資訊 (警告: 這裡的所有資料都是 '計算過的', 而不是原始的.blend ID)"
+msgstr "關於依賴關係圖物體迭代器的擴充套件資訊 (警告: 這裡的所有資料都是 '已計算的', 而不是原始的.blend ID)"
 
 #. :src: bpy.types.DepsgraphObjectInstance.instance_object
 #. :src: bpy.types.ParticleSettings.instance_object
@@ -45915,8 +45915,8 @@ msgid ""
 "the character they represent, eg. 'family-a', 'family-b', etc, set this "
 "setting to 'family-', and turn on Vertex Instancing)"
 msgstr ""
-"將 Blender 物體用作字元 (為文字物體賦予通用名稱, 其後包含它們所代表的字元, 如 family-a, family-b 等, 將其歸類至 "
-"'family-', 並啟用頂點例項)"
+"將 Blender 物體用作字元 (為文字物體賦予通用名稱, 其後包含它們所代表的字元, 如 'family-a', 'family-b' 等, "
+"將其歸類至 'family-', 並啟用頂點例項)"
 
 #. :src: bpy.types.TextCurve.follow_curve
 msgid "Text on Curve"
@@ -49002,7 +49002,7 @@ msgstr "混合模式"
 #. :src: bpy.types.Material.blend_method
 msgid ""
 "Blend Mode for Transparent Faces (Deprecated: use 'surface_render_method')"
-msgstr "透明面的混合模式（不推薦：請改用 “surface_render_method 表面算繪方式”）"
+msgstr "透明面的混合模式（已棄用：請改用 'surface_render_method' 表面算繪方式）"
 
 #. :src: bpy.types.Material.blend_method:'OPAQUE'
 msgctxt "Material"
@@ -49292,7 +49292,7 @@ msgstr "顯示背面"
 msgid ""
 "Render multiple transparent layers (may introduce transparency sorting "
 "problems) (Deprecated: use 'use_tranparency_overlap')"
-msgstr "算繪多個透明圖層（可能會引入透明度排序問題）（已棄用：請改用 “use_tranparency_overlap 使用透明重疊”）"
+msgstr "算繪多個透明圖層（可能會引入透明度排序問題）（已棄用：請改用 'use_tranparency_overlap' 使用透明重疊）"
 
 #. :src: bpy.types.Material.specular_color
 #. :src: bpy.types.LineStyleAlphaModifier_Material.material_attribute:'SPEC'
@@ -50826,7 +50826,7 @@ msgstr "新增靜置位置"
 msgid ""
 "Add a \"rest_position\" attribute that is a copy of the position attribute "
 "before shape keys and modifiers are evaluated"
-msgstr "新增一個 \"rest_position\" 屬性，該屬性是位置屬性的副本，並計算形態鍵和修改器"
+msgstr "新增一個 \"rest_position\" 屬性，該屬性是形態鍵和修改器被計算之前位置屬性的副本"
 
 #. :src: bpy.types.Object.bound_box
 #. :src: bpy.types.GeometryNodeBoundBox
@@ -59979,7 +59979,7 @@ msgstr "回彈"
 #. :src: bpy.types.Keyframe.back
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate_sequence.back
 msgid "Amount of overshoot for 'back' easing"
-msgstr "“後” 緩動的過沖穩定數量"
+msgstr "“回彈” 緩動的過沖穩定數量"
 
 #. :src: bpy.types.Keyframe.co_ui
 msgid ""
@@ -70498,7 +70498,7 @@ msgstr "新增"
 
 #. :src: bpy.types.GreasePencilBuildModifier.mode:'ADDITIVE'
 msgid "Builds only new strokes (assuming 'additive' drawing)"
-msgstr "僅構建新筆畫 (假設為\"累加\" 繪圖)"
+msgstr "僅構建新筆畫 (假設為 \"新增\" 繪圖)"
 
 #. :src: bpy.types.GreasePencilBuildModifier.object
 msgid "Object used as build starting position"
@@ -71197,7 +71197,7 @@ msgid ""
 "Represents the \"Orthographic Scale\" of an orthographic camera. If the "
 "camera is positioned at the light's location with this scale, it will "
 "represent the coverage of the shadow \"camera\"."
-msgstr "此值表示正交攝像機的 “正交縮放”。如果將此縮放值的攝像機放在燈光位置，它將表示陰影 “攝像機” 的覆蓋範圍。"
+msgstr "此值表示正交攝像機的 “正交比例”。如果將此縮放值的攝像機放在燈光位置，它將表示陰影 “攝像機” 的覆蓋範圍。"
 
 #. :src: bpy.types.GreasePencilLineartModifier.shadow_region_filtering
 msgctxt "GPencil"
@@ -83122,7 +83122,7 @@ msgstr "設定著色平滑"
 msgid ""
 "Control the smoothness of mesh normals around each face by changing the "
 "\"shade smooth\" attribute"
-msgstr "透過更改 “著色平滑” 屬性來控制每個面周圍網格法線的平滑度"
+msgstr "透過更改 \"shade smooth\" 屬性來控制每個面周圍網格法線的平滑度"
 
 #. :src: bpy.types.GeometryNodeSetSplineCyclic
 msgid "Set Spline Cyclic"
@@ -83132,7 +83132,7 @@ msgstr "設定樣條線閉合"
 msgid ""
 "Control whether each spline loops back on itself by changing the \"cyclic\" "
 "attribute"
-msgstr "透過更改 “閉合” 屬性來控制每個樣條是否迴圈回到自身"
+msgstr "透過更改 \"cyclic\" 屬性來控制每個樣條是否迴圈回到自身"
 
 #. :src: bpy.types.GeometryNodeSetSplineResolution
 msgid "Set Spline Resolution"
@@ -104525,7 +104525,7 @@ msgstr "匯出動畫指標（實驗性）"
 msgid ""
 "Export material, Light & Camera animation as Animation Pointer. Available "
 "only for baked animation mode 'NLA Tracks' and 'Scene'"
-msgstr "匯出材質、燈光和攝像機動畫作為動畫指標，僅用於烘焙的動畫模式 'NLA Tracks' (NLA軌道) 和 'Scene' (場景)"
+msgstr "匯出材質、燈光和攝像機動畫作為動畫指標，僅用於烘焙的動畫模式 'NLA 軌道' 和 '場景'"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_reset_pose_bones
 msgid "Reset Pose Bones Between Actions"
@@ -108094,7 +108094,7 @@ msgstr "生成的插值幀之間的幀數"
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate_sequence.type
 msgid ""
 "Interpolation method to use the next time 'Interpolate Sequence' is run"
-msgstr "下次 '插值序列' 使用的插值方法在執行"
+msgstr "下次執行 '插值序列' 時要使用的插值方法"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate_sequence.type:'LINEAR'
 msgctxt "GPencil"
@@ -110554,7 +110554,7 @@ msgstr "更新場景FPS"
 msgid ""
 "Set the scene frame-rate to that of the BVH file (note that this nullifies "
 "the 'Scale FPS' option, as the scale will be 1:1)"
-msgstr "將場景影格率設為 BVH 檔案的影格率 (請注意，由於比例將為 1:1，這將使 '縮放 FPS' 選項失效)"
+msgstr "將場景影格率設為 BVH 檔案的影格率 (請注意，由於比例將為 1:1，這將使 '縮放幀速率' 選項失效)"
 
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.use_cyclic
 msgid "Loop the animation playback"
@@ -120475,7 +120475,7 @@ msgstr "清除並保持變換結果"
 #. :src: bpy.types.OBJECT_OT_parent_clear.type:'CLEAR_KEEP_TRANSFORM'
 msgid ""
 "As 'Clear Parent', but keep the current visual transformations of the object"
-msgstr "如同 '清除父級'，但保留物體的當前可視變換"
+msgstr "如同 '清空父級'，但保留物體的當前可視變換"
 
 #. :src: bpy.types.OBJECT_OT_parent_clear.type:'CLEAR_INVERSE'
 msgid "Clear Parent Inverse"
@@ -121770,7 +121770,7 @@ msgstr "吸附選中項到滑鼠位置"
 msgid ""
 "Object name to place (uses the active object when this and 'session_uid' are"
 " unset)"
-msgstr "要放置的物體名稱 (如果未設定此名稱和 'session_uid'，則使用活動物體)"
+msgstr "要放置的物體名稱 (如果未設定此名稱和 'session_uid', 則使用活動物體)"
 
 #. :src: bpy.types.OBJECT_OT_transform_to_mouse.session_uid
 msgid "Session UUID"
@@ -121780,7 +121780,7 @@ msgstr "會話UUID"
 msgid ""
 "Session UUID of the object to place (uses the active object when this and "
 "'name' are unset)"
-msgstr "要放置的物體的會話 UUID (如果未設定此物體和 “名稱” 時，使用活動物體)"
+msgstr "要放置的物體的會話 UUID (如果未設定此項和 'name', 則使用活動物體)"
 
 #. :src: bpy.types.OBJECT_OT_transforms_to_deltas.mode
 msgid "Which transforms to transfer"
@@ -133493,7 +133493,7 @@ msgstr "反選"
 
 #. :src: bpy.types.UI_OT_i18n_updatetranslation_settings_select.use_invert
 msgid "Inverse selection (overrides 'Select All' when True)"
-msgstr "反轉選區 (若為真, 則重寫 ‘全選’)"
+msgstr "反轉選區 (若為真, 則覆蓋 ‘全選’)"
 
 #. :src: bpy.types.UI_OT_i18n_updatetranslation_settings_select.use_select
 #: source/blender/editors/interface/interface_handlers.cc:3816
@@ -137603,7 +137603,7 @@ msgid ""
 "scene will not be affected. Behaves like Triangulate Modifier with ngon-"
 "method: \"Beauty\", quad-method: \"Shortest Diagonal\", min vertices: 4"
 msgstr ""
-"所有具有四個或更多頂點的多邊形都將進行三角化。場景中的網格不受影響。行為類似於三角化修改器，多邊形拆分法：\"佈線最佳化\"，四邊型拆分法：\"最短對角線\"，最少頂點：4"
+"所有具有四個或更多頂點的多邊形都將進行三角化。場景中的網格不受影響。行為類似於三角化修改器，多邊形拆分方法：\"佈線最佳化\"，四邊形拆分方法：\"最短對角線\"，最少頂點：4"
 
 #. :src: bpy.types.WM_OT_obj_export.export_uv
 #. :src: bpy.types.WM_OT_ply_export.export_uv
@@ -145212,7 +145212,7 @@ msgstr "蠟筆擦除半徑"
 
 #. :src: bpy.types.PreferencesEdit.grease_pencil_eraser_radius
 msgid "Radius of eraser 'brush'"
-msgstr "筆刷橡皮擦的半徑"
+msgstr "橡皮擦筆刷的半徑"
 
 #. :src: bpy.types.PreferencesEdit.grease_pencil_euclidean_distance
 msgid "Grease Pencil Euclidean Distance"
@@ -153078,7 +153078,7 @@ msgid ""
 "Whether the current view is aligned to an axis (does not check whether the "
 "view is orthographic, use \"is_perspective\" for that). Setting this will "
 "rotate the view to the closest axis"
-msgstr "當前檢視是否與軸對齊（不檢查檢視是否為正交檢視，請使用 \"is_perspective/是否透視\"）。設定此選項將使檢視旋轉到最近的軸"
+msgstr "當前檢視是否與軸對齊（不檢查檢視是否為正交檢視，請使用 \"is_perspective\"）。設定此選項將使檢視旋轉到最近的軸"
 
 #. :src: bpy.types.RegionView3D.is_perspective
 msgid "Is Perspective"
@@ -166132,7 +166132,7 @@ msgstr "吸附至相同目標"
 
 #. :src: bpy.types.ToolSettings.use_snap_to_same_target
 msgid "Snap only to target that source was initially near (\"Face Nearest\" only)"
-msgstr "僅吸附到最先靠近源的目標 (僅面最近)"
+msgstr "僅吸附到最先靠近源的目標 (僅限 \"面最近\")"
 
 #. :src: bpy.types.ToolSettings.use_snap_translate
 msgid "Use Snap for Translation"
@@ -168191,7 +168191,7 @@ msgstr "此檢視層中至少一個集合有一個匯出器"
 msgid ""
 "Root of collections hierarchy of this view layer, its 'collection' pointer "
 "property is the same as the scene's master collection"
-msgstr "此檢視層的集合層次結構的根級，其 \"集合\" 指標屬性與場景的主集合相同"
+msgstr "此檢視層的集合層次結構的根級，其 'collection' 指標屬性與場景的主集合相同"
 
 #. :src: bpy.types.ViewLayer.material_override
 #: source/blender/modifiers/intern/MOD_grease_pencil_array.cc:289
@@ -174616,7 +174616,7 @@ msgstr "無法延長場景時長，BVH檔案動畫部分不包含任何幀數"
 
 #: scripts/addons_core/io_anim_bvh/import_bvh.py:737
 msgid "Invalid target %r (must be 'ARMATURE' or 'OBJECT')"
-msgstr "無效目標 %r (必須為骨架或物體)"
+msgstr "無效目標 %r (必須為 'ARMATURE' 或 'OBJECT')"
 
 #: scripts/addons_core/io_curve_svg/__init__.py:89
 msgctxt "Operator"
@@ -201124,7 +201124,7 @@ msgstr " 沿%s Z 軸"
 
 #: source/blender/editors/transform/transform_convert_armature.cc:670
 msgid "Cannot change Pose when 'Rest Position' is enabled"
-msgstr "當 '靜置位置' 啟動時無法改變姿態"
+msgstr "當 '靜置位置' 啟用時無法改變姿態"
 
 #: source/blender/editors/transform/transform_convert_armature.cc:763
 msgid "Bone selection count error"
@@ -201419,7 +201419,7 @@ msgstr "自動偏移方向: %s"
 msgid ""
 "Use 'Time_Translate' transform mode instead of 'Translation' mode for "
 "translating keyframes in Dope Sheet Editor"
-msgstr "在攝影表編輯器中，使用 “時間平移” 變換模式來代替 “移動” 模式來變換關鍵影格"
+msgstr "在攝影表編輯器中，使用 'Time_Translate' 變換模式來代替 'Translation' 模式來變換關鍵影格"
 
 #: source/blender/editors/transform/transform_mode_vert_slide.cc:555
 msgid "Vertex Slide: "
@@ -201690,7 +201690,7 @@ msgstr "只能在頂點模式下選擇已釘固頂點"
 msgid ""
 "Cannot split selection with \"Sync Select\" and \"Shared Vertex\" selection "
 "enabled"
-msgstr "啟用 “同步選擇” 和 “共享頂點” 選擇時無法拆分選擇項"
+msgstr "啟用 “同步選區” 和 “共享頂點” 選擇時無法拆分選擇項"
 
 #: source/blender/editors/uvedit/uvedit_smart_stitch.cc:312
 msgid "Switch Island"
@@ -204809,7 +204809,7 @@ msgstr "屬性值為非列舉值"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:657
 msgid "context \"window\" is None"
-msgstr "上下文 \"視窗\" 為空"
+msgstr "上下文 \"window\" 為空"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:762
 msgid "Not running with '--enable-event-simulate' enabled"
@@ -204817,19 +204817,19 @@ msgstr "沒有啟用 '--enable-event-simulate' 選項"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:767
 msgid "Value: only 'PRESS/RELEASE/NOTHING' are supported"
-msgstr "值：僅支援 '按下/鬆開/無'"
+msgstr "值：僅支援 'PRESS/RELEASE/NOTHING'"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:772
 msgid "Value: must be 'PRESS/RELEASE' for keyboard/buttons"
-msgstr "值：必須是鍵盤/滑鼠的 '按下/鬆開'"
+msgstr "值：必須是鍵盤/滑鼠的 'PRESS/RELEASE'"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:778
 msgid "Value: must be 'NOTHING' for motion"
-msgstr "值：用於運動的話必須為 '無'"
+msgstr "值：用於運動的話必須為 'NOTHING'"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:784
 msgid "Value: must be 'PRESS' when unicode is set"
-msgstr "值: 當設定 unicode 時, 此值必須為 '按下'"
+msgstr "值: 當設定 unicode 時, 此值必須為 'PRESS'"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:793
 msgid "Only a single character supported"
@@ -204841,7 +204841,7 @@ msgstr "未找到操控器組型別 '%s'!"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:175
 msgid "Gizmo group '%s' has 'PERSISTENT' option set!"
-msgstr "操控器組 '%s' 已設定了 '持續' 選項!"
+msgstr "操控器組 '%s' 已設定了 'PERSISTENT' 選項!"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:482
 msgid "KeyMapItem '%s' not found in KeyMap '%s'"
@@ -209209,7 +209209,7 @@ msgstr "原始表面缺少UV對映: \"{}\""
 
 #: source/blender/nodes/geometry/nodes/node_geo_deform_curves_on_surface.cc:289
 msgid "Evaluated surface missing attribute: \"rest_position\""
-msgstr "被解算的表面缺失屬性: \"rest_position/靜置位置\""
+msgstr "被解算的表面缺失屬性: \"rest_position\""
 
 #: source/blender/nodes/geometry/nodes/node_geo_deform_curves_on_surface.cc:295
 msgid "Curves are not attached to any UV map"
@@ -215052,7 +215052,7 @@ msgstr "資產 '%s' 仍在下載中"
 
 #: source/blender/windowmanager/intern/wm_event_system.cc:1839
 msgid "Missing 'window' in context"
-msgstr "上下文中缺少 '視窗'"
+msgstr "上下文中缺少 'window'"
 
 #: source/blender/windowmanager/intern/wm_files.cc:2710
 msgid "Overwrite Startup File"
