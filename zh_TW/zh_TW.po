@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'b7e0de734d8e')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 10:03+0000\n"
-"PO-Revision-Date: 2026-12-17 19:29+0000\n"
+"PO-Revision-Date: 2026-12-19 15:29+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -50390,7 +50390,7 @@ msgstr "預覽器區域"
 msgid ""
 "Unused but kept for compatibility reasons. Use boundaries for viewer nodes "
 "and composite backdrop"
-msgstr "未使用但保留來相容舊版。為預覽器節點和合成背景圖使用邊界"
+msgstr "未使用但保留來相容舊版。為預覽器節點與合成背景圖使用邊界"
 
 #. :src: bpy.types.GeometryNodeTree
 msgid "Geometry Node Tree"
@@ -163710,7 +163710,7 @@ msgstr "選中的抖動關鍵影格"
 
 #. :src: bpy.types.ThemeCommonAnim.keyframe_jitter_selected
 msgid "Color of selected jitter keyframe"
-msgstr "用於所選抖動關鍵影格的色彩"
+msgstr "用於所選抖動關鍵影格的顏色"
 
 #. :src: bpy.types.ThemeCommonAnim.keyframe_moving_hold
 msgid "Moving Hold Keyframe"
@@ -194426,7 +194426,7 @@ msgstr "'%s' %s 資料塊已關聯且不可編輯。使用“轉為本地項”�
 
 #: source/blender/editors/object/object_modes.cc:555
 msgid "No target object to transfer the mode to"
-msgstr "沒有目標物體要轉換模式到"
+msgstr "沒有可傳遞該模式的目標物體"
 
 #: source/blender/editors/object/object_modes.cc:567
 msgid ""
