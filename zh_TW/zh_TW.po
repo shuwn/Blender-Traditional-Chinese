@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'b7e0de734d8e')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 10:03+0000\n"
-"PO-Revision-Date: 2026-12-20 05:13+0000\n"
+"PO-Revision-Date: 2026-12-20 12:29+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -17492,7 +17492,7 @@ msgstr "子粒子"
 
 #. :src: bpy.types.ChildParticle
 msgid "Child particle interpolated from simulated or edited particles"
-msgstr "子粒子從編輯的粒子中插值"
+msgstr "由模擬或編輯過的粒子插值得到的子粒子"
 
 #. :src: bpy.types.ClothCollisionSettings
 #. :src: bpy.types.ClothModifier.collision_settings
@@ -143908,7 +143908,7 @@ msgstr "編輯毛髮"
 
 #. :src: bpy.types.ParticleEdit.object
 msgid "The edited object"
-msgstr "可編輯物體"
+msgstr "編輯中的物體"
 
 #. :src: bpy.types.ParticleEdit.select_mode
 msgid "Selection Mode"
@@ -164407,7 +164407,7 @@ msgstr "活動項高亮"
 
 #. :src: bpy.types.ThemeOutliner.edited_object
 msgid "Edited Object"
-msgstr "已編輯物體"
+msgstr "編輯中的物體"
 
 #. :src: bpy.types.ThemeOutliner.match
 msgid "Filter Match"
