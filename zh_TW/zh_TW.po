@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'b7e0de734d8e')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 10:03+0000\n"
-"PO-Revision-Date: 2026-12-19 15:29+0000\n"
+"PO-Revision-Date: 2026-12-20 05:13+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -21072,7 +21072,7 @@ msgid ""
 "The display and view transform supports automatic emulation for another "
 "display device, using the display color spaces mechanism in OpenColorIO v2 "
 "configurations"
-msgstr "該顯示與檢視變換支援使用 OpenColorIO v2 配置中的“顯示器顏色空間”機制，自動模擬另一臺顯示裝置"
+msgstr "該顯示與檢視變換支援使用 OpenColorIO v2 配置中的“顯示器色彩空間”機制，自動模擬另一臺顯示裝置"
 
 #. :src: bpy.types.ColorManagedViewSettings.use_curve_mapping
 msgid "Use Curves"
@@ -49887,7 +49887,7 @@ msgstr "保留屬性"
 
 #. :src: bpy.types.Mesh.use_remesh_preserve_attributes
 msgid "Transfer all attributes to the new mesh"
-msgstr "將所有屬性傳輸到新網格"
+msgstr "將所有屬性傳遞到新網格"
 
 #. :src: bpy.types.Mesh.use_remesh_preserve_volume
 msgid ""
@@ -51425,7 +51425,7 @@ msgstr "矩陣世界"
 #. :src: bpy.types.Object.matrix_world
 #. :src: bpy.types.MovieReconstructedCamera.matrix
 msgid "Worldspace transformation matrix"
-msgstr "世界座標系的變換矩陣"
+msgstr "世界空間變換矩陣"
 
 #. :src: bpy.types.Object.mode
 msgid "Object interaction mode"
@@ -65916,7 +65916,7 @@ msgstr "銳邊"
 
 #. :src: bpy.types.MeshEdge.use_edge_sharp
 msgid "Sharp edge for shading"
-msgstr "銳化陰影的邊緣"
+msgstr "用於著色的銳邊"
 
 #. :src: bpy.types.MeshEdge.use_seam
 #. :src: bpy.types.DecimateModifier.delimit:'SEAM'
@@ -68667,7 +68667,7 @@ msgstr "傳遞自定義法向"
 #. :src: bpy.types.DataTransferModifier.data_types_loops:'COLOR_CORNER'
 #. :src: bpy.types.DataTransferModifier.data_types_verts:'COLOR_VERTEX'
 msgid "Transfer color attributes"
-msgstr "傳輸顏色屬性"
+msgstr "傳遞顏色屬性"
 
 #. :src: bpy.types.DataTransferModifier.data_types_loops:'UV'
 #. :src: bpy.types.DecimateModifier.delimit:'UV'
@@ -68696,7 +68696,7 @@ msgstr "多邊形資料型別"
 
 #. :src: bpy.types.DataTransferModifier.data_types_polys
 msgid "Which face data layers to transfer"
-msgstr "要傳輸的面資料層"
+msgstr "要傳遞的面資料層"
 
 #. :src: bpy.types.DataTransferModifier.data_types_polys:'SMOOTH'
 #. :src: bpy.types.OBJECT_OT_data_transfer.data_type:'SMOOTH'
@@ -83973,7 +83973,7 @@ msgid ""
 "Compute how much the hemisphere above the shading point is occluded, for example to add weathering effects to corners.\n"
 "Note: For Cycles, this may slow down renders significantly"
 msgstr ""
-"計算陰影點上方的半球的受遮擋程度，例如，為角落新增風化效果。\n"
+"計算著色點上方的半球的受遮擋程度，例如，為角落新增風化效果。\n"
 "注意：對於 Cycles，這可能會顯著減慢算繪速度"
 
 #. :src: bpy.types.ShaderNodeAmbientOcclusion.inside
@@ -121706,11 +121706,11 @@ msgstr "切換活動物體並將相同的模式分配給滑鼠游標下的新物
 
 #. :src: bpy.types.OBJECT_OT_transfer_mode.use_flash_on_transfer
 msgid "Flash On Transfer"
-msgstr "切換時閃爍"
+msgstr "傳遞時閃爍"
 
 #. :src: bpy.types.OBJECT_OT_transfer_mode.use_flash_on_transfer
 msgid "Flash the target object when transferring the mode"
-msgstr "目標物體切換模式時閃爍"
+msgstr "目標物體傳遞模式時閃爍"
 
 #. :src: bpy.types.OBJECT_OT_transform_apply
 msgctxt "Operator"
@@ -151191,7 +151191,7 @@ msgstr "燈光樹"
 msgid ""
 "Sample multiple lights more efficiently based on estimated contribution at "
 "every shading point"
-msgstr "根據在每個陰影點的預估貢獻更有效地對多個光源進行取樣"
+msgstr "根據在每個著色點的預估貢獻更有效地對多個光源進行取樣"
 
 #. :src: bpy.types.CyclesRenderSettings.use_pixel_jitter
 msgid "Use Pixel Jitter"
@@ -154002,7 +154002,7 @@ msgstr "檢視中體積物體的解析度百分比"
 
 #. :src: bpy.types.RenderSettings.stamp_background
 msgid "Color to use behind stamp text"
-msgstr "戳記文字的背景色彩"
+msgstr "戳記文字的背景顏色"
 
 #. :src: bpy.types.RenderSettings.stamp_font_size
 msgid "Size of the font used when rendering stamp text"
@@ -156898,7 +156898,7 @@ msgstr "陰影的比例"
 #. :src: bpy.types.TextStrip.shadow_color
 #: scripts/startup/bl_ui/space_userpref.py:1316
 msgid "Shadow Color"
-msgstr "陰影色彩"
+msgstr "陰影顏色"
 
 #. :src: bpy.types.ShaderFxShadow.shadow_color
 msgid "Color used for Shadow"
@@ -158300,7 +158300,7 @@ msgstr "使用 RGB 顏色和 Alpha 透明度來顯示影象"
 #. :src: bpy.types.SpaceNodeEditor.backdrop_channels:'COLOR'
 #. :src: bpy.types.SpaceSequenceEditor.preview_channels:'COLOR'
 msgid "Display image with RGB colors"
-msgstr "標準 RGB 色彩顯示影象"
+msgstr "使用 RGB 顏色來顯示影象"
 
 #. :src: bpy.types.SpaceImageEditor.display_channels:'ALPHA'
 #. :src: bpy.types.SpaceNodeEditor.backdrop_channels:'ALPHA'
@@ -164805,7 +164805,7 @@ msgstr "面板標題"
 
 #. :src: bpy.types.ThemeUserInterface.text_shadow_color
 msgid "Text Shadow Color"
-msgstr "文字陰影色彩"
+msgstr "文字陰影顏色"
 
 #. :src: bpy.types.ThemeUserInterface.text_shadow_color
 msgid "Color of the shadow underlying text"
@@ -164881,7 +164881,7 @@ msgstr "選單部件的顏色"
 
 #. :src: bpy.types.ThemeUserInterface.wcol_menu_back
 msgid "Menu Backdrop Colors"
-msgstr "選單陰影的顏色"
+msgstr "選單背景的顏色"
 
 #. :src: bpy.types.ThemeUserInterface.wcol_menu_item
 msgid "Menu Item Colors"
@@ -169455,7 +169455,7 @@ msgstr "位置追蹤"
 msgid ""
 "Allow VR headsets to affect the location in virtual space, in addition to "
 "the rotation"
-msgstr "允許VR頭戴裝置影響虛擬環境中的位置和旋轉"
+msgstr "允許VR頭顯除了旋轉之外，還能改變在虛擬空間中的位置"
 
 #. :src: bpy.types.XrSessionSettings.view_scale
 #: scripts/addons_core/viewport_vr_preview/gui.py:116
@@ -176022,7 +176022,7 @@ msgstr "升級元骨骼"
 msgid ""
 "WARNING: This metarig contains deprecated Rigify rig-types and cannot be "
 "upgraded automatically."
-msgstr "警告：此元骨骼包含不推薦使用的 Rigify 繫結型別，無法自動升級。"
+msgstr "警告：此元骨骼包含已棄用的 Rigify 繫結型別，無法自動升級。"
 
 #: scripts/addons_core/rigify/ui.py:170 scripts/addons_core/rigify/ui.py:1284
 msgctxt "Operator"
@@ -194431,7 +194431,7 @@ msgstr "沒有可傳遞該模式的目標物體"
 #: source/blender/editors/object/object_modes.cc:567
 msgid ""
 "Unable to transfer mode, the source and/or target objects are not editable"
-msgstr "無法轉換模式，源物體 和/或 目標物體不可編輯"
+msgstr "無法傳遞模式，源物體和/或目標物體不可編輯"
 
 #: source/blender/editors/object/object_modes.cc:573
 msgid ""
@@ -206133,13 +206133,13 @@ msgstr "關鍵色彩"
 msgid ""
 "If the angle between the color and the key color in CrCb space is less than "
 "this minimum angle, it is keyed"
-msgstr "如果顏色與 CrCb 空間中的關鍵色彩之間的角度小於這個最小角度，則摳像"
+msgstr "如果顏色與 CrCb 空間中的關鍵顏色之間的角度小於這個最小角度，則摳像"
 
 #: source/blender/nodes/composite/nodes/node_composite_chroma_key.cc:40
 msgid ""
 "If the angle between the color and the key color in CrCb space is larger "
 "than this maximum angle, it is not keyed"
-msgstr "如果顏色與 CrCb 空間中的關鍵色彩之間的角度大於這個最大角度，則不摳像"
+msgstr "如果顏色與 CrCb 空間中的關鍵顏色之間的角度大於這個最大角度，則不摳像"
 
 #: source/blender/nodes/composite/nodes/node_composite_chroma_key.cc:48
 msgid ""
@@ -206321,19 +206321,19 @@ msgstr "色調範圍"
 msgid ""
 "If the difference in hue between the color and key color is less than this "
 "threshold, it is keyed"
-msgstr "如果顏色與關鍵色彩的色相差異小於這個閾值，則會被摳像"
+msgstr "如果顏色與關鍵顏色的色相差異小於這個閾值，則會被摳像"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_key.cc:45
 msgid ""
 "If the difference in saturation between the color and key color is less than"
 " this threshold, it is keyed"
-msgstr "如果顏色與關鍵色彩的飽和度差異小於這個閾值，則會被摳像"
+msgstr "如果顏色與關鍵顏色的飽和度差異小於這個閾值，則會被摳像"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_key.cc:53
 msgid ""
 "If the difference in value between the color and key color is less than this"
 " threshold, it is keyed"
-msgstr "如果顏色與關鍵色彩的明度差異小於這個閾值，則會被摳像"
+msgstr "如果顏色與關鍵顏色的明度差異小於這個閾值，則會被摳像"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_spill.cc:36
 msgid "Limit by a single channel"
@@ -206707,14 +206707,14 @@ msgstr "YCbCr 色彩空間"
 msgid ""
 "If the distance between the color and the key color in the given color space"
 " is less than this threshold, it is keyed"
-msgstr "如果給定顏色空間中顏色和關鍵色彩之間的色距小於此閾值，則進行摳像"
+msgstr "如果給定色彩空間中顏色和關鍵顏色之間的色距小於此閾值，則進行摳像"
 
 #: source/blender/nodes/composite/nodes/node_composite_distance_key.cc:55
 msgid ""
 "If the distance between the color and the key color in the given color space"
 " is less than this threshold, it is partially keyed, otherwise, it is not "
 "keyed"
-msgstr "如果給定顏色空間中顏色和關鍵色彩之間的色距小於此閾值，則部分摳像，否則不摳像"
+msgstr "如果給定色彩空間中顏色和關鍵顏色之間的色距小於此閾值，則部分摳像，否則不摳像"
 
 #: source/blender/nodes/composite/nodes/node_composite_double_edge_mask.cc:14
 msgid "Outer Mask"
@@ -217370,7 +217370,7 @@ msgstr "螢幕空間中位於 [0, 1] 範圍內的二維座標"
 #. :src: Socket description from node group 3D to Screen Space, file
 #. geometry_nodes_essentials.blend
 msgid "Input 3D coordinates in world space"
-msgstr "輸入世界座標系中的三維座標"
+msgstr "輸入世界空間中的三維座標"
 
 #. :src: Socket description from node group Bloom, file
 #. compositing_nodes_essentials.blend
