@@ -8,7 +8,7 @@
       "target": "算繪",
       "status": "active",
       "note": "專案初始用詞；適用算繪引擎、算繪結果等複合詞，非官方核定譯名。",
-      "occurrences": 796,
+      "occurrences": 798,
       "samples": [
         {
           "file": "zh_HANS.po",
@@ -34,7 +34,7 @@
       "target": "關鍵影格",
       "status": "active",
       "note": "統一動畫術語，亦套用於關鍵影格相關複合詞。",
-      "occurrences": 648,
+      "occurrences": 651,
       "samples": [
         {
           "file": "zh_HANS.po",
@@ -86,7 +86,7 @@
       "target": "著色器",
       "status": "active",
       "note": "保留並追蹤現有正確用詞。",
-      "occurrences": 131,
+      "occurrences": 132,
       "samples": [
         {
           "file": "zh_HANS.po",
@@ -112,7 +112,7 @@
       "target": "網格",
       "status": "active",
       "note": "保留並追蹤現有正確用詞。",
-      "occurrences": 909,
+      "occurrences": 914,
       "samples": [
         {
           "file": "zh_HANS.po",
@@ -138,7 +138,7 @@
       "target": "頂點",
       "status": "active",
       "note": "保留並追蹤現有正確用詞。",
-      "occurrences": 1206,
+      "occurrences": 1207,
       "samples": [
         {
           "file": "zh_HANS.po",

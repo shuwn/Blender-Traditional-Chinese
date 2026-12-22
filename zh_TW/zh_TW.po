@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6bf655861a99')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 00:00+0000\n"
-"PO-Revision-Date: 2026-12-22 12:29+0000\n"
+"PO-Revision-Date: 2026-12-22 19:30+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -62177,7 +62177,7 @@ msgstr "呼叫輸入事件的運算子標識"
 #: source/blender/makesrna/intern/rna_wm.cc:3369
 msgid ""
 "Is this keymap item user defined (does not just replace a builtin item)"
-msgstr "當前按鍵設定是否為使用者定義 (並不只是替換設定)"
+msgstr "當前按鍵項是否為使用者定義 (並不只是替換設定)"
 
 #. :src: bpy.types.KeyMapItem.is_user_modified
 msgid "User Modified"
@@ -62186,7 +62186,7 @@ msgstr "使用者修改"
 #. :src: bpy.types.KeyMapItem.is_user_modified
 #: source/blender/makesrna/intern/rna_wm.cc:3364
 msgid "Is this keymap item modified by the user"
-msgstr "當前按鍵設定是否被使用者修改"
+msgstr "當前按鍵項是否被使用者修改"
 
 #. :src: bpy.types.KeyMapItem.key_modifier
 msgctxt "UI_Events_KeyMaps"
@@ -175113,7 +175113,7 @@ msgstr "選單背景的顏色"
 
 #. :src: bpy.types.ThemeUserInterface.wcol_menu_item
 msgid "Menu Item Colors"
-msgstr "選單欄目的顏色"
+msgstr "選單項的顏色"
 
 #. :src: bpy.types.ThemeUserInterface.wcol_num
 msgid "Number Widget Colors"
@@ -221645,53 +221645,51 @@ msgstr "僅支援 \"TEMPORARY\" (臨時) 型別的區塊 (彈窗)"
 
 #: source/blender/makesrna/intern/rna_screen.cc:496
 msgid "Set the header status text"
-msgstr ""
+msgstr "設定標題欄狀態文字"
 
 #: source/blender/makesrna/intern/rna_screen.cc:499
 msgid "New string for the header, None clears the text"
-msgstr ""
+msgstr "標題欄的新字串，None 可清除文字"
 
 #: source/blender/makesrna/intern/rna_screen.cc:595
 msgid "Transform region coordinates to 2D view"
-msgstr ""
+msgstr "將區塊座標轉換到 2D 檢視"
 
 #: source/blender/makesrna/intern/rna_screen.cc:598
 #: source/blender/makesrna/intern/rna_space_api.cc:119
 msgid "Region x coordinate"
-msgstr ""
+msgstr "區塊 x 座標"
 
 #: source/blender/makesrna/intern/rna_screen.cc:605
 #: source/blender/makesrna/intern/rna_space_api.cc:125
 msgid "Region y coordinate"
-msgstr ""
+msgstr "區塊 y 座標"
 
 #: source/blender/makesrna/intern/rna_screen.cc:612
-#, fuzzy
 msgid "View coordinates"
-msgstr "UV 座標"
+msgstr "檢視座標"
 
 #: source/blender/makesrna/intern/rna_screen.cc:620
 msgid "Transform 2D view coordinates to region"
-msgstr ""
+msgstr "將 2D 檢視座標轉換到區塊"
 
 #: source/blender/makesrna/intern/rna_screen.cc:623
 msgid "2D View x coordinate"
-msgstr ""
+msgstr "2D 檢視 x 座標"
 
 #: source/blender/makesrna/intern/rna_screen.cc:630
 msgid "2D View y coordinate"
-msgstr ""
+msgstr "2D 檢視 y 座標"
 
 #: source/blender/makesrna/intern/rna_screen.cc:637
 msgid "Clip coordinates to the visible region"
-msgstr ""
+msgstr "將座標裁剪到可見區塊"
 
 #: source/blender/makesrna/intern/rna_screen.cc:641
 #: source/blender/makesrna/intern/rna_space_api.cc:151
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:1064
-#, fuzzy
 msgid "Region coordinates"
-msgstr "控制點的座標"
+msgstr "區塊座標"
 
 #: source/blender/makesrna/intern/rna_screen.cc:669
 msgid ""
@@ -221700,43 +221698,45 @@ msgid ""
 "(template_list without an active property). Lists drawn in a popup store "
 "their active item in the region the popup was opened from"
 msgstr ""
+"獲取此區塊中繪製的列表的活動項，適用於將活動項儲存在區塊而非所顯示資料中的列表（不帶活動屬性的 "
+"template_list）。彈窗中繪製的列表將其活動項儲存在開啟該彈窗所在的區塊中"
 
 #: source/blender/makesrna/intern/rna_screen.cc:676
 msgid "Identifier of the list type, the listtype_name of template_list"
-msgstr ""
+msgstr "列表型別的識別符號，即 template_list 的 listtype_name"
 
 #: source/blender/makesrna/intern/rna_screen.cc:680
 msgid "Identifier of the list, the list_id of template_list"
-msgstr ""
+msgstr "列表的識別符號，即 template_list 的 list_id"
 
 #: source/blender/makesrna/intern/rna_screen.cc:684
 msgid ""
 "Index of the active item in the order of the data the list displays, the "
 "first item when none is stored. Callers must check the index is within the "
 "range of the data"
-msgstr ""
+msgstr "活動項在列表所顯示資料順序中的編號，未儲存時為首項。呼叫方須檢查該編號是否在資料範圍內"
 
 #: source/blender/makesrna/intern/rna_screen.cc:692
 msgid ""
 "Set the active item of a list drawn in this region, see "
 "active_item_index_get"
-msgstr ""
+msgstr "設定此區塊中繪製的列表的活動項，參見 active_item_index_get"
 
 #: source/blender/makesrna/intern/rna_screen.cc:696
 msgid "Identifier of the list type, see active_item_index_get"
-msgstr ""
+msgstr "列表型別的識別符號，參見 active_item_index_get"
 
 #: source/blender/makesrna/intern/rna_screen.cc:700
 msgid "Identifier of the list, see active_item_index_get"
-msgstr ""
+msgstr "列表的識別符號，參見 active_item_index_get"
 
 #: source/blender/makesrna/intern/rna_screen.cc:704
 msgid "Index of the active item in the order of the data the list displays"
-msgstr ""
+msgstr "活動項在列表所顯示資料順序中的編號"
 
 #: source/blender/makesrna/intern/rna_sculpt_paint.cc:1544
 msgid "Check if required texpaint data exist"
-msgstr ""
+msgstr "檢查所需的紋理繪製資料是否存在"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:1635
 msgid "Strip type must be 'META'"
@@ -221760,55 +221760,51 @@ msgstr "修改器 \"%s\" 不在片段的修改器列表中"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:2250
 msgid "Remove retiming key"
-msgstr ""
+msgstr "移除重定時關鍵影格"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:2645
-#, fuzzy
 msgid "Remove an existing modifier from the strip"
-msgstr "從片段上移除修改器"
+msgstr "從片段移除已有修改器"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:2657
-#, fuzzy
 msgid "Remove all modifiers from the strip"
-msgstr "從片段上移除修改器"
+msgstr "移除片段的所有修改器"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:3179
 msgid "Display strips stack"
-msgstr ""
+msgstr "顯示片段堆疊"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:3183
 msgid "Meta to display its stack"
-msgstr ""
+msgstr "要顯示其堆疊的複合片段"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:3484
-#, fuzzy
 msgid "Separate meta"
-msgstr "分離幾何體"
+msgstr "分離複合片段"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:3595
 msgid "True if the strip can produce frames, False otherwise"
-msgstr ""
+msgstr "片段能生成幀時為 True，否則為 False"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:4700
 msgid "Add a new EQ band"
-msgstr ""
+msgstr "新增新的 EQ 頻段"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:4704
-#, fuzzy
 msgid "Minimum Frequency"
-msgstr "扭結頻率"
+msgstr "最小頻率"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:4711
 msgid "Maximum Frequency"
-msgstr ""
+msgstr "最大頻率"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:4721
 msgid "Newly created graphical Equalizer definition"
-msgstr ""
+msgstr "新建立的圖形均衡器定義"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:4726
 msgid "Remove all graphical equalizers from the Equalizer modifier"
-msgstr ""
+msgstr "移除均衡器修改器中的所有圖形均衡器"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:410
 msgid "Unable to open sound file"
@@ -221848,108 +221844,100 @@ msgstr "片段 '%s' 不在場景 '%s' 中"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:756
 msgid "Return the strip element from a given frame or None"
-msgstr ""
+msgstr "返回給定幀的片段元素或 None"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:759
 msgid "The frame to get the strip element from"
-msgstr ""
+msgstr "要從中獲取片段元素的幀"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:765
-#, fuzzy
 msgid "strip element of the current frame"
-msgstr "選擇與當前幀相連的片段"
+msgstr "當前幀的片段元素"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:769
 msgid "Swap the position of this strip with another"
-msgstr ""
+msgstr "將此片段與另一片段交換位置"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:774
 msgid "Other strip to swap with"
-msgstr ""
+msgstr "要交換的另一片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:779
 msgid "Move this strip into a meta Strip"
-msgstr ""
+msgstr "將此片段移入複合片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:783
 msgid "Meta to move the strip into"
-msgstr ""
+msgstr "要將片段移入的複合片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:788
 msgid "Returns parent meta Strip"
-msgstr ""
+msgstr "返回父級複合片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:793
 msgid "Parent meta strip"
-msgstr ""
+msgstr "父級複合片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:797
 msgid "Invalidate cached images for strip and all dependent strips"
-msgstr ""
+msgstr "使片段及所有依賴片段的快取影象失效"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:800
-#, fuzzy
 msgid "Cache Type"
-msgstr "匹配型別"
+msgstr "快取型別"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:805
-#, fuzzy
 msgid "Split Strip"
-msgstr "分離片段"
+msgstr "拆分片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:808
 msgid "Frame where to split the strip"
-msgstr ""
+msgstr "拆分片段所在的幀"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:824
 msgid "Right side Strip"
-msgstr ""
+msgstr "右側片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:835
 msgid "Push an image from ImageStrip.directory"
-msgstr ""
+msgstr "從 ImageStrip.directory 推入影象"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:838
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1034
 msgid "Filepath to image"
-msgstr ""
+msgstr "影象的檔案路徑"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:845
-#, fuzzy
 msgid "New StripElement"
-msgstr "片段元素"
+msgstr "新片段元素"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:850
 msgid "Pop an image off the collection"
-msgstr ""
+msgstr "從集合彈出影象"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:853
-#, fuzzy
 msgid "Index of image to remove"
-msgstr "待移除的編號"
+msgstr "要移除的影象的編號"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:868
 msgid "Where to add the retiming key in the timeline"
-msgstr ""
+msgstr "在時間軸中新增重定時關鍵影格的位置"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:870
-#, fuzzy
 msgid "Add retiming key"
 msgstr "新增重定時關鍵影格"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:875
-#, fuzzy
 msgid "New RetimingKey"
-msgstr "重定時關鍵影格"
+msgstr "新重定時關鍵影格"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:879
-#, fuzzy
 msgid "Remove all retiming keys"
-msgstr "移除所有形態鍵"
+msgstr "移除所有重定時關鍵影格"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:933
 msgid "Add a new movie clip strip"
-msgstr ""
+msgstr "新增新的影片剪輯片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:936
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:967
@@ -221960,12 +221948,11 @@ msgstr ""
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1139
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1164
 msgid "Name for the new strip"
-msgstr ""
+msgstr "新片段的名稱"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:942
-#, fuzzy
 msgid "Movie clip to add"
-msgstr "未找到影片剪輯"
+msgstr "要新增的影片剪輯"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:947
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:978
@@ -221976,7 +221963,7 @@ msgstr "未找到影片剪輯"
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1144
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1174
 msgid "The channel for the new strip"
-msgstr ""
+msgstr "新片段的通道"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:952
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:983
@@ -221986,9 +221973,8 @@ msgstr ""
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1119
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1149
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1180
-#, fuzzy
 msgid "The start frame for the new strip"
-msgstr "片段的起始幀"
+msgstr "新片段的起始幀"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:959
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:990
@@ -221998,80 +221984,74 @@ msgstr "片段的起始幀"
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1131
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1156
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1196
-#, fuzzy
 msgid "New Strip"
-msgstr "新建片段"
+msgstr "新片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:964
-#, fuzzy
 msgid "Add a new mask strip"
-msgstr "新增一個材質"
+msgstr "新增新的遮罩片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:973
 msgid "Mask to add"
-msgstr ""
+msgstr "要新增的遮罩"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:995
-#, fuzzy
 msgid "Add a new scene strip"
-msgstr "按型別新增新場景"
+msgstr "新增新的場景片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1004
 msgid "Scene to add"
-msgstr ""
+msgstr "要新增的場景"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1026
-#, fuzzy
 msgid "Add a new image strip"
-msgstr "新增一個材質"
+msgstr "新增新的影象片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1061
 msgid "Add a new movie strip"
-msgstr ""
+msgstr "新增新的影片片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1069
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1109
 msgid "Filepath to movie"
-msgstr ""
+msgstr "影片的檔案路徑"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1089
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1124
 msgid "Stream index for multi-stream files"
-msgstr ""
+msgstr "多流檔案的流編號"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1101
 msgid "Add a new sound strip"
-msgstr ""
+msgstr "新增新的聲音片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1136
-#, fuzzy
 msgid "Add a new meta strip"
-msgstr "新增一個材質"
+msgstr "新增新的複合片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1161
 msgid "Add a new effect strip"
-msgstr ""
+msgstr "新增新的效果片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1169
 msgid "type for the new strip"
-msgstr ""
+msgstr "新片段的型別"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1188
 msgid "First input strip for effect"
-msgstr ""
+msgstr "效果的第一輸入片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1190
 msgid "Second input strip for effect"
-msgstr ""
+msgstr "效果的第二輸入片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1201
-#, fuzzy
 msgid "Remove a Strip"
-msgstr "移除複合片段"
+msgstr "移除片段"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.cc:1205
 msgid "Strip to remove"
-msgstr ""
+msgstr "要移除的片段"
 
 #: source/blender/makesrna/intern/rna_sound_api.cc:35
 msgid "Sound not packed"
@@ -222089,7 +222069,7 @@ msgstr "在當前上下文中，資產架不可用（請嘗試更改活動模式
 
 #: source/blender/makesrna/intern/rna_space.cc:1352
 msgid "The scene is linked from a library"
-msgstr ""
+msgstr "該場景關聯自庫"
 
 #: source/blender/makesrna/intern/rna_space.cc:2855
 msgid "Use the search in Extensions."
@@ -222152,35 +222132,35 @@ msgstr "'show_locked_time' 不支援 '%s' 編輯器"
 msgid ""
 "Returns True if the editor supports syntax highlighting for the current text"
 " data-block"
-msgstr ""
+msgstr "編輯器支援當前文字資料塊的語法高亮時返回 True"
 
 #: source/blender/makesrna/intern/rna_space.cc:8795
 msgid "History of node trees in the editor"
-msgstr ""
+msgstr "編輯器中節點樹的歷史記錄"
 
 #: source/blender/makesrna/intern/rna_space.cc:8804
 msgid "Reset the node tree path"
-msgstr ""
+msgstr "重置節點樹路徑"
 
 #: source/blender/makesrna/intern/rna_space.cc:8807
 msgid "Set the root node tree"
-msgstr ""
+msgstr "設定根節點樹"
 
 #: source/blender/makesrna/intern/rna_space.cc:8815
 msgid "Append a node group tree to the path"
-msgstr ""
+msgstr "向路徑追加節點組樹"
 
 #: source/blender/makesrna/intern/rna_space.cc:8819
 msgid "Node tree to append to the node editor path"
-msgstr ""
+msgstr "要追加到節點編輯器路徑的節點樹"
 
 #: source/blender/makesrna/intern/rna_space.cc:8825
 msgid "Group node linking to this node tree"
-msgstr ""
+msgstr "連結到此節點樹的組節點"
 
 #: source/blender/makesrna/intern/rna_space.cc:8829
 msgid "Remove the last node tree from the path"
-msgstr ""
+msgstr "從路徑移除最後一個節點樹"
 
 #: source/blender/makesrna/intern/rna_space_api.cc:94
 msgid "Uninitialized file-list"
@@ -222188,107 +222168,99 @@ msgstr "未初始化的檔案列表"
 
 #: source/blender/makesrna/intern/rna_space_api.cc:109
 msgid "Recalculate the view matrices"
-msgstr ""
+msgstr "重新計算檢視矩陣"
 
 #: source/blender/makesrna/intern/rna_space_api.cc:116
-#, fuzzy
 msgid "Set the cursor location using region coordinates"
-msgstr "螢幕座標系中的遊標位置"
+msgstr "使用區塊座標設定遊標位置"
 
 #: source/blender/makesrna/intern/rna_space_api.cc:135
 msgid ""
 "Retrieve the region position from the given line and character position"
-msgstr ""
+msgstr "根據給定的行與字元位置獲取區塊位置"
 
 #: source/blender/makesrna/intern/rna_space_api.cc:139
-#, fuzzy
 msgid "Line index"
-msgstr "劃線隱藏"
+msgstr "行編號"
 
 #: source/blender/makesrna/intern/rna_space_api.cc:145
-#, fuzzy
 msgid "Column index"
-msgstr "列尺寸"
+msgstr "列編號"
 
 #: source/blender/makesrna/intern/rna_space_api.cc:251
 msgid "Activate and select the asset entry that represents the given ID"
-msgstr ""
+msgstr "啟用並選中代表給定 ID 的資產條目"
 
 #: source/blender/makesrna/intern/rna_space_api.cc:257
 msgid ""
 "Whether to activate the ID immediately (false) or after the file browser "
 "refreshes (true)"
-msgstr ""
+msgstr "是立即啟用 ID（false），還是在檔案瀏覽器重新整理後啟用（true）"
 
 #: source/blender/makesrna/intern/rna_space_api.cc:263
 msgid ""
 "Set active file and add to selection based on relative path to current File "
 "Browser directory"
-msgstr ""
+msgstr "根據相對於當前檔案瀏覽器目錄的相對路徑設定活動檔案並加入選擇"
 
 #: source/blender/makesrna/intern/rna_space_api.cc:270
-#, fuzzy
 msgid "Deselect all files"
-msgstr "選中 / 棄選全部檔案"
+msgstr "取消選擇所有檔案"
 
 #: source/blender/makesrna/intern/rna_test.cc:112
-#, fuzzy
 msgid "float array"
 msgstr "浮點陣列"
 
 #: source/blender/makesrna/intern/rna_test.cc:119
 #: source/blender/makesrna/intern/rna_test.cc:140
 msgid "int array"
-msgstr ""
+msgstr "整數陣列"
 
 #: source/blender/makesrna/intern/rna_test.cc:125
 #: source/blender/makesrna/intern/rna_test.cc:147
-#, fuzzy
 msgid "boolean array"
 msgstr "布林陣列"
 
 #: source/blender/makesrna/intern/rna_test.cc:132
 msgid "dynamic float array"
-msgstr ""
+msgstr "動態浮點陣列"
 
 #: source/blender/makesrna/intern/rna_text_api.cc:72
 msgid "clear the text block"
-msgstr ""
+msgstr "清除文字塊"
 
 #: source/blender/makesrna/intern/rna_text_api.cc:75
 msgid ""
 "write text at the cursor location and advance to the end of the text block"
-msgstr ""
+msgstr "在遊標位置寫入文字並前進到文字塊末尾"
 
 #: source/blender/makesrna/intern/rna_text_api.cc:78
-#, fuzzy
 msgid "New text for this data-block"
-msgstr "該資料塊的活動動作"
+msgstr "此資料塊的新文字"
 
 #: source/blender/makesrna/intern/rna_text_api.cc:83
 msgid "Replace text with this string."
-msgstr ""
+msgstr "用此字串替換文字。"
 
 #: source/blender/makesrna/intern/rna_text_api.cc:87
 msgid "Return the text as a string"
-msgstr ""
+msgstr "以字串形式返回文字"
 
 #: source/blender/makesrna/intern/rna_text_api.cc:98
 msgid "Set selection range by line and character index"
-msgstr ""
+msgstr "按行與字元編號設定選區範圍"
 
 #: source/blender/makesrna/intern/rna_text_api.cc:105
 msgid "Set cursor by line and (optionally) character index"
-msgstr ""
+msgstr "按行與（可選）字元編號設定遊標"
 
 #: source/blender/makesrna/intern/rna_text_api.cc:108
-#, fuzzy
 msgid "Select when moving the cursor"
-msgstr "當移動游標時選擇文字"
+msgstr "移動遊標時選中"
 
 #: source/blender/makesrna/intern/rna_texture_api.cc:49
 msgid "Evaluate the texture at the given coordinate and returns the result"
-msgstr ""
+msgstr "在給定座標求值紋理並返回結果"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:171
 #: source/blender/makesrna/intern/rna_tracking.cc:230
@@ -222306,142 +222278,139 @@ msgstr "無法移除影片追蹤 '%s'"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1504
 msgid "Get marker for specified frame"
-msgstr ""
+msgstr "獲取指定幀的標記"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1507
 #: source/blender/makesrna/intern/rna_tracking.cc:1864
 msgid "Frame number to find marker for"
-msgstr ""
+msgstr "要查詢標記的幀號"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1513
 msgid "Get marker at exact frame number rather than get estimated marker"
-msgstr ""
+msgstr "獲取精確幀號的標記，而非估算標記"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1518
 msgid "Marker for specified frame"
-msgstr ""
+msgstr "指定幀的標記"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1522
 msgid "Insert a new marker at the specified frame"
-msgstr ""
+msgstr "在指定幀插入新標記"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1525
 #: source/blender/makesrna/intern/rna_tracking.cc:1882
 msgid "Frame number to insert marker to"
-msgstr ""
+msgstr "要插入標記的幀號"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1531
 msgid ""
 "Place new marker at the given frame using specified in normalized space "
 "coordinates"
-msgstr ""
+msgstr "使用指定的規格化空間座標在給定幀放置新標記"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1543
 msgid "Delete marker at specified frame"
-msgstr ""
+msgstr "刪除指定幀的標記"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1546
 msgid "Frame number to delete marker from"
-msgstr ""
+msgstr "要刪除標記的幀號"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1861
 msgid "Get plane marker for specified frame"
-msgstr ""
+msgstr "獲取指定幀的平面標記"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1870
 msgid ""
 "Get plane marker at exact frame number rather than get estimated marker"
-msgstr ""
+msgstr "獲取精確幀號的平面標記，而非估算標記"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1875
 msgid "Plane marker for specified frame"
-msgstr ""
+msgstr "指定幀的平面標記"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1879
 msgid "Insert a new plane marker at the specified frame"
-msgstr ""
+msgstr "在指定幀插入新的平面標記"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1889
 msgid "Newly created plane marker"
-msgstr ""
+msgstr "新建立的平面標記"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1894
 msgid "Delete plane marker at specified frame"
-msgstr ""
+msgstr "刪除指定幀的平面標記"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:1897
 msgid "Frame number to delete plane marker from"
-msgstr ""
+msgstr "要刪除平面標記的幀號"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2185
 msgid "Find a reconstructed camera for a give frame number"
-msgstr ""
+msgstr "查詢給定幀號的重建攝像機"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2188
 #: source/blender/makesrna/intern/rna_tracking.cc:2201
 msgid "Frame number to find camera for"
-msgstr ""
+msgstr "要查詢攝像機的幀號"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2194
 msgid "Camera for a given frame"
-msgstr ""
+msgstr "給定幀的攝像機"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2198
 msgid "Return interpolated camera matrix for a given frame"
-msgstr ""
+msgstr "返回給定幀的插值攝像機矩陣"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2206
 msgid "Interpolated camera matrix for a given frame"
-msgstr ""
+msgstr "給定幀的插值攝像機矩陣"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2251
 msgid "Create new motion track in this movie clip"
-msgstr ""
+msgstr "在此影片剪輯中建立新的運動軌跡"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2252
 #: source/blender/makesrna/intern/rna_tracking.cc:2310
-#, fuzzy
 msgid "Name of new track"
-msgstr "新遮罩名稱"
+msgstr "新軌跡的名稱"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2255
 msgid "Frame number to add track on"
-msgstr ""
+msgstr "新增軌跡的幀號"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2261
 #: source/blender/makesrna/intern/rna_tracking.cc:2319
 msgid "Newly created track"
-msgstr ""
+msgstr "新建立的軌跡"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2309
 msgid "create new motion track in this movie clip"
-msgstr ""
+msgstr "在此影片剪輯中建立新的運動軌跡"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2313
 msgid "Frame number to add tracks on"
-msgstr ""
+msgstr "新增軌跡的幀號"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2445
 msgid "Add tracking object to this movie clip"
-msgstr ""
+msgstr "向此影片剪輯新增追蹤物體"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2446
-#, fuzzy
 msgid "Name of new object"
-msgstr "專案名稱"
+msgstr "新物體的名稱"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2450
 msgid "New motion tracking object"
-msgstr ""
+msgstr "新運動追蹤物體"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2455
 msgid "Remove tracking object from this movie clip"
-msgstr ""
+msgstr "從此影片剪輯移除追蹤物體"
 
 #: source/blender/makesrna/intern/rna_tracking.cc:2459
-#, fuzzy
 msgid "Motion tracking object to be removed"
-msgstr "未找到運動追蹤物體"
+msgstr "要移除的運動追蹤物體"
 
 #: source/blender/makesrna/intern/rna_ui.cc:265
 msgid "Registering panel class:"
@@ -222479,344 +222448,337 @@ msgstr "註冊檔案控制代碼類: '%s' 過長, 最大長度為 %d"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1733
 msgid "User interface layout in a panel or header"
-msgstr ""
+msgstr "面板或標題欄中的使用者介面佈局"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1738
 msgid ""
 "When false, all items within this layout are grayed out. Values can still be"
 " changed and interactions are allowed"
-msgstr ""
+msgstr "為 false 時，此佈局中的所有條目變灰。數值仍可更改，也允許互動"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1745
 msgid ""
 "When true, an operator button defined after this will be activated when "
 "pressing return(use with popup dialogs)"
-msgstr ""
+msgstr "為 true 時，按回車將啟用在此之後定義的運算子按鈕（用於彈窗對話方塊）"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1752
 msgid ""
 "When true, buttons defined in popups will be activated on first display (use"
 " so you can type into a field without having to click on it first)"
-msgstr ""
+msgstr "為 true 時，彈窗中定義的按鈕首次顯示即被啟用（以便無需先點選即可在欄位中輸入）"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1760
 msgid ""
 "Typically set to 'INVOKE_REGION_WIN', except some cases in "
 ":class:`bpy.types.Menu` when it's set to 'EXEC_REGION_WIN'."
 msgstr ""
+"通常設為 'INVOKE_REGION_WIN'，但在 :class:`bpy.types.Menu` 的某些情況下設為 "
+"'EXEC_REGION_WIN'。"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1767
 msgid ""
 "When false, all items within this layout are grayed out. Values cannot be "
 "changed and interactions are disabled"
-msgstr ""
+msgstr "為 false 時，此佈局中的所有條目變灰。數值不可更改，互動被禁用"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1785
 msgid "Scale factor along the X for items in this (sub)layout"
-msgstr ""
+msgstr "此（子）佈局中條目沿 X 的縮放係數"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1790
 msgid "Scale factor along the Y for items in this (sub)layout"
-msgstr ""
+msgstr "此（子）佈局中條目沿 Y 的縮放係數"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1795
 msgid "Fixed size along the X for items in this (sub)layout"
-msgstr ""
+msgstr "此（子）佈局中條目沿 X 的固定尺寸"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1800
 msgid "Fixed size along the Y for items in this (sub)layout"
-msgstr ""
+msgstr "此（子）佈局中條目沿 Y 的固定尺寸"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1812
 msgid "Factor used by the layout system when property split is enabled"
-msgstr ""
+msgstr "啟用屬性拆分時佈局系統使用的係數"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1861
 msgid "If this method returns a non-null output, then the panel can be drawn"
-msgstr ""
+msgstr "若此方法返回非空輸出，則可繪製該面板"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1869
 msgid "Draw UI elements into the panel UI layout"
-msgstr ""
+msgstr "將 UI 元素繪製到面板的 UI 佈局中"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1873
 msgid "Draw UI elements into the panel's header UI layout"
-msgstr ""
+msgstr "將 UI 元素繪製到面板標題欄的 UI 佈局中"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1877
 msgid "Draw UI elements for presets in the panel's header"
-msgstr ""
+msgstr "在面板標題欄中繪製預設的 UI 元素"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1883
 msgid "Defines the structure of the panel in the UI"
-msgstr ""
+msgstr "定義面板在 UI 中的結構"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1888
 msgid "Override for the panel label in the UI"
-msgstr ""
+msgstr "面板標籤在 UI 中的覆寫項"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1895
 msgid "Panel data"
-msgstr ""
+msgstr "面板資料"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1903
-#, fuzzy
 msgid ""
 "If this is set, the panel gets a custom ID, otherwise it takes the name of "
 "the class used to define the panel. For example, if the class name is "
 "\"OBJECT_PT_hello\", and bl_idname is not set by the script, then bl_idname "
 "= \"OBJECT_PT_hello\"."
 msgstr ""
-"如果設定了此項, 資產將獲取一個自定義 ID, 否則將使用類名稱來定義該資產 (例如, 若類名稱是 \"OBJECT_AST_hello\", 且 "
-"bl_idname 並未被指令碼設定, 則 bl_idname = \"OBJECT_AST_hello\")"
+"若設定此項，面板將獲得自定義 ID；否則採用定義該面板的類名。例如類名為 \"OBJECT_PT_hello\"，且指令碼未設定 bl_idname "
+"時，則 bl_idname = \"OBJECT_PT_hello\"。"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1913
 msgid ""
 "The panel label, shows up in the panel header at the right of the triangle "
 "used to collapse the panel"
-msgstr ""
+msgstr "面板標籤顯示在面板標題欄中，位於用於摺疊面板的三角圖示右側"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1922
 msgid ""
 "Specific translation context, only define when the label needs to be "
 "disambiguated from others using the exact same label"
-msgstr ""
+msgstr "特定的翻譯上下文，僅當標籤需與使用完全相同標籤的其他標籤區分時定義"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1936
 msgid "The panel tooltip"
-msgstr ""
+msgstr "面板工具提示"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1942
 msgid ""
 "The category (tab) in which the panel will be displayed, when applicable"
-msgstr ""
+msgstr "面板顯示所在的類別（選項卡），如適用"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1949
 msgid "Icon override for the panel category tab"
-msgstr ""
+msgstr "面板類別選項卡的圖示覆寫"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1955
 msgid "Icon value override for the panel category tab"
-msgstr ""
+msgstr "面板類別選項卡的圖示值覆寫"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1961
 msgid "The ID owning the data displayed in the panel, if any"
-msgstr ""
+msgstr "擁有面板中所顯示資料的 ID（如有）"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1981
 msgid ""
 "The context in which the panel belongs to. (TODO: explain the possible "
 "combinations bl_context/bl_region_type/bl_space_type)"
-msgstr ""
+msgstr "面板所屬的上下文。（TODO：說明 bl_context/bl_region_type/bl_space_type 的可能組合）"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1990
-#, fuzzy
 msgid "Options for this panel type"
-msgstr "此操作型別的選項"
+msgstr "此面板型別的選項"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1996
 msgid "If this is set, the panel becomes a sub-panel"
-msgstr ""
+msgstr "若設定此項，面板將成為子面板"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2002
 msgid "When set, defines popup panel width"
-msgstr ""
+msgstr "設定時定義彈窗面板寬度"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2008
 msgid ""
 "Panels with lower numbers are default ordered before panels with higher "
 "numbers"
-msgstr ""
+msgstr "數值較小的面板預設排在數值較大的面板之前"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2014
 msgid "Show the panel on all tabs"
-msgstr ""
+msgstr "在所有選項卡上顯示面板"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2098
 msgid ""
 "Draw an item in the list (NOTE: when you define your own draw_item function,"
 " you may want to check given 'item' is of the right type...)"
-msgstr ""
+msgstr "繪製列表中的條目（注：自定義 draw_item 函式時，建議檢查給定的 'item' 是否為正確型別……）"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2110
 #: source/blender/makesrna/intern/rna_ui.cc:2166
 msgid "Layout to draw the item"
-msgstr ""
+msgstr "繪製條目的佈局"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2116
 #: source/blender/makesrna/intern/rna_ui.cc:2184
 msgid "Data from which to take Collection property"
-msgstr ""
+msgstr "從中獲取集合屬性的資料"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2122
 msgid "Item of the collection property"
-msgstr ""
+msgstr "集合屬性的條目"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2127
 msgid "Icon of the item in the collection"
-msgstr ""
+msgstr "集合中條目的圖示"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2133
 msgid ""
 "Data from which to take property for the active element, None for lists that"
 " store the active item in the region"
-msgstr ""
+msgstr "從中獲取活動元素屬性的資料；對於將活動項儲存在區塊中的列表，為 None"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2140
 msgid ""
 "Identifier of property in active_data, for the active element, empty when "
 "active_data is None"
-msgstr ""
+msgstr "active_data 中活動元素屬性的識別符號；active_data 為 None 時為空"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2147
 msgid "Index of the item in the collection"
-msgstr ""
+msgstr "條目在集合中的編號"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2152
 msgid "The filter-flag result for this item"
-msgstr ""
+msgstr "此條目的過濾標誌結果"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2157
-#, fuzzy
 msgid "Draw filtering options"
-msgstr "顯示過濾選項"
+msgstr "繪製過濾選項"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2172
 msgid ""
 "Filter and/or re-order items of the collection (output filter results in "
 "filter_flags, and reorder results in filter_neworder arrays)"
-msgstr ""
+msgstr "過濾和/或重排集合中的條目（過濾結果輸出到 filter_flags，重排結果輸出到 filter_neworder 陣列）"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2189
 msgid "Identifier of property in data, for the collection"
-msgstr ""
+msgstr "data 中集合屬性的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2195
 msgid ""
 "An array of filter flags, one for each item in the collection (NOTE: The "
 "upper 16 bits, including FILTER_ITEM, are reserved, only use the lower 16 "
 "bits for custom usages)"
-msgstr ""
+msgstr "過濾標誌陣列，集合中每個條目對應一個（注：高 16 位（含 FILTER_ITEM）為保留位，自定義用途只能使用低 16 位）"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2204
 msgid ""
 "An array of indices, one for each item in the collection, mapping the org "
 "index to the new one"
-msgstr ""
+msgstr "編號陣列，集合中每個條目對應一個，將原編號對映到新編號"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2237
 msgid "Draw UI elements into the header UI layout"
-msgstr ""
+msgstr "將 UI 元素繪製到標題欄的 UI 佈局中"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2250
 msgid "Structure of the header in the UI"
-msgstr ""
+msgstr "標題欄在 UI 中的結構"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2257
-#, fuzzy
 msgid ""
 "If this is set, the header gets a custom ID, otherwise it takes the name of "
 "the class used to define the header; for example, if the class name is "
 "\"OBJECT_HT_hello\", and bl_idname is not set by the script, then bl_idname "
 "= \"OBJECT_HT_hello\""
 msgstr ""
-"如果設定了此項, 資產將獲取一個自定義 ID, 否則將使用類名稱來定義該資產 (例如, 若類名稱是 \"OBJECT_AST_hello\", 且 "
-"bl_idname 並未被指令碼設定, 則 bl_idname = \"OBJECT_AST_hello\")"
+"若設定此項，標題欄將獲得自定義 ID；否則採用定義該標題欄的類名。例如類名為 \"OBJECT_HT_hello\"，且指令碼未設定 bl_idname"
+" 時，則 bl_idname = \"OBJECT_HT_hello\""
 
 #: source/blender/makesrna/intern/rna_ui.cc:2268
-#, fuzzy
 msgid "The space where the header is going to be used in"
-msgstr "面板將要使用的空間"
+msgstr "將要使用標題欄的空間"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2276
 msgid ""
 "The region where the header is going to be used in (defaults to header "
 "region)"
-msgstr ""
+msgstr "將要使用標題欄的區塊（預設為標題欄區塊）"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2304
 msgid "If this method returns a non-null output, then the menu can be drawn"
-msgstr ""
+msgstr "若此方法返回非空輸出，則可繪製該選單"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2316
 msgid "Draw UI elements into the menu UI layout"
-msgstr ""
+msgstr "將 UI 元素繪製到選單的 UI 佈局中"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2329
 msgid "Defines the structure of the menu in the UI"
-msgstr ""
+msgstr "定義選單在 UI 中的結構"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2336
-#, fuzzy
 msgid ""
 "If this is set, the menu gets a custom ID, otherwise it takes the name of "
 "the class used to define the menu (for example, if the class name is "
 "\"OBJECT_MT_hello\", and bl_idname is not set by the script, then bl_idname "
 "= \"OBJECT_MT_hello\")"
 msgstr ""
-"如果設定了此項, 資產將獲取一個自定義 ID, 否則將使用類名稱來定義該資產 (例如, 若類名稱是 \"OBJECT_AST_hello\", 且 "
-"bl_idname 並未被指令碼設定, 則 bl_idname = \"OBJECT_AST_hello\")"
+"若設定此項，選單將獲得自定義 ID；否則採用定義該選單的類名（例如類名為 \"OBJECT_MT_hello\"，且指令碼未設定 bl_idname "
+"時，則 bl_idname = \"OBJECT_MT_hello\"）"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2346
-#, fuzzy
 msgid "The menu label"
-msgstr "節點標籤"
+msgstr "選單標籤"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2368
-#, fuzzy
 msgid "Options for this menu type"
-msgstr "此操作型別的選項"
+msgstr "此選單型別的選項"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2473
 msgid ""
 "If this method returns a non-null output, the asset shelf will be visible"
-msgstr ""
+msgstr "若此方法返回非空輸出，則資產架可見"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2484
 msgid ""
 "Determine if an asset should be visible in the asset shelf. If this method "
 "returns a non-null output, the asset will be visible."
-msgstr ""
+msgstr "判斷資產是否應在資產架中顯示。若此方法返回非空輸出，則該資產可見。"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2493
 msgid "The asset to test for visibility"
-msgstr ""
+msgstr "要測試可見性的資產"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2497
 msgid ""
 "Return a reference to the asset that should be highlighted as active in the "
 "asset shelf"
-msgstr ""
+msgstr "返回應在資產架中高亮為活動的資產的引用"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2506
 msgid "The weak reference to the asset to be highlighted as active, or None"
-msgstr ""
+msgstr "要高亮為活動的資產的弱引用，或 None"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2510
 msgid ""
 "Draw UI elements into the context menu UI layout displayed on right click"
-msgstr ""
+msgstr "將 UI 元素繪製到右鍵顯示的上下文選單 UI 佈局中"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2521
-#, fuzzy
 msgid "The active asset"
-msgstr "無活動資產"
+msgstr "活動資產"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2526
 msgid "The layout to draw into"
-msgstr ""
+msgstr "要繪製到的佈局"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2621
 msgid ""
 "If this method returns True, can be used to handle the drop of a drag-and-"
 "drop action"
-msgstr ""
+msgstr "若此方法返回 True，則可用於處理拖放操作中的放下"
 
 #: source/blender/makesrna/intern/rna_ui.cc:2633
 msgid ""
 "Return the label of the file handler with the given ID, with its file "
 "extensions"
-msgstr ""
+msgstr "返回給定 ID 的檔案控制代碼的標籤及其副檔名"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1132
 #: source/blender/makesrna/intern/rna_ui_api.cc:1153
@@ -222829,28 +222791,28 @@ msgstr "template_popup_confirm 在彈出視窗之外使用"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1365
 msgid "Label to insert into the layout for this sub-layout"
-msgstr ""
+msgstr "此子佈局中要插入的標籤"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1369
 msgid "Override automatic translation context of the given heading"
-msgstr ""
+msgstr "覆寫給定標題的自動翻譯上下文"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1372
 msgid "Translate the given heading, when UI translation is enabled"
-msgstr ""
+msgstr "啟用 UI 翻譯時翻譯給定標題"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1380
 msgid "Override automatic translation context of the given text"
-msgstr ""
+msgstr "覆寫給定文字的自動翻譯上下文"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1384
 msgid "Translate the given text, when UI translation is enabled"
-msgstr ""
+msgstr "啟用 UI 翻譯時翻譯給定文字"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1392
 #: source/blender/makesrna/intern/rna_ui_api.cc:1949
 msgid "Override automatic text of the item"
-msgstr ""
+msgstr "覆寫條目的自動文字"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1404
 #: source/blender/makesrna/intern/rna_ui_api.cc:1772
@@ -222864,13 +222826,12 @@ msgstr ""
 #: source/blender/makesrna/intern/rna_ui_api.cc:2827
 #: source/blender/makesrna/intern/rna_ui_api.cc:2830
 msgid "Override automatic icon of the item"
-msgstr ""
+msgstr "覆寫條目的自動圖示"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1409
 #: source/blender/makesrna/intern/rna_ui_api.cc:1895
-#, fuzzy
 msgid "Identifier of the operator"
-msgstr "介面的標識"
+msgstr "運算子的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1423
 #: source/blender/makesrna/intern/rna_ui_api.cc:2095
@@ -222879,7 +222840,7 @@ msgstr "介面的標識"
 #: source/blender/makesrna/intern/rna_ui_api.cc:2646
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.cc:269
 msgid "Data from which to take property"
-msgstr ""
+msgstr "從中獲取屬性的資料"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1427
 #: source/blender/makesrna/intern/rna_ui_api.cc:2099
@@ -222889,7 +222850,7 @@ msgstr ""
 #: source/blender/makesrna/intern/rna_wm_api.cc:1191
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.cc:273
 msgid "Identifier of property in data"
-msgstr ""
+msgstr "data 中屬性的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1492
 #: source/blender/makesrna/intern/rna_ui_api.cc:1505
@@ -222900,13 +222861,13 @@ msgstr ""
 #: source/blender/makesrna/intern/rna_ui_api.cc:1624
 #: source/blender/makesrna/intern/rna_ui_api.cc:1639
 msgid "Sub-layout to put items in"
-msgstr ""
+msgstr "用於放置條目的子佈局"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1495
 msgid ""
 "Sub-layout. Items placed in this sublayout are placed next to each other in "
 "a row."
-msgstr ""
+msgstr "子佈局。放置在此子佈局中的條目按行彼此相鄰。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1498
 #: source/blender/makesrna/intern/rna_ui_api.cc:1511
@@ -222914,13 +222875,13 @@ msgstr ""
 #: source/blender/makesrna/intern/rna_ui_api.cc:1599
 #: source/blender/makesrna/intern/rna_ui_api.cc:1632
 msgid "Align buttons to each other"
-msgstr ""
+msgstr "使按鈕彼此對齊"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1508
 msgid ""
 "Sub-layout. Items placed in this sublayout are placed under each other in a "
 "column."
-msgstr ""
+msgstr "子佈局。放置在此子佈局中的條目按列上下排列。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1515
 msgid ""
@@ -222929,22 +222890,22 @@ msgid ""
 "full width of the panel region available to it. So it can't be used in e.g. "
 "in a box or columns."
 msgstr ""
+"建立可摺疊面板。其展開或關閉狀態以給定的 idname 儲存在區塊中。僅當面板擁有面板區塊的全部可用寬度時才能使用，因此不能用於盒或列等佈局中。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1524
 #: source/blender/makesrna/intern/rna_ui_api.cc:1791
 #: source/blender/makesrna/intern/rna_ui_api.cc:1972
-#, fuzzy
 msgid "Identifier of the panel"
-msgstr "工具識別符號"
+msgstr "面板的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1529
 msgid "When true, the panel will be open the first time it is shown"
-msgstr ""
+msgstr "為 true 時，面板首次顯示即為展開"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1539
 #: source/blender/makesrna/intern/rna_ui_api.cc:1572
 msgid "Sub-layout to put items in. Will be none if the panel is collapsed."
-msgstr ""
+msgstr "用於放置條目的子佈局。若面板已摺疊則為空。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1543
 msgid ""
@@ -222955,29 +222916,31 @@ msgid ""
 "be used when the panel has the full width of the panel region available to "
 "it. So it can't be used in e.g. in a box or columns."
 msgstr ""
+"與 ``.panel(...)`` "
+"類似，但展開或關閉狀態不儲存在區塊中，而是儲存在所提供的布林屬性裡。適用於同一面板可存在多個例項的情況，例如集合屬性或列表中的每個條目各一個。僅當面板擁有面板區塊的全部可用寬度時才能使用，因此不能用於盒或列等佈局中。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1555
 msgid "Data from which to take the open-state property"
-msgstr ""
+msgstr "從中獲取展開狀態屬性的資料"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1561
 msgid ""
 "Identifier of the boolean property that determines whether the panel is open"
 " or closed"
-msgstr ""
+msgstr "決定面板展開或關閉的布林屬性的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1567
 msgid ""
 "Sub-layout to put items in. Will be none if the property does not exists."
-msgstr ""
+msgstr "用於放置條目的子佈局。若屬性不存在則為空。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1578
 msgid "Number of columns, 0 is automatic"
-msgstr ""
+msgstr "列數，0 表示自動"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1589
 msgid "Fill row by row, instead of column by column"
-msgstr ""
+msgstr "按行填充，而非按列"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1592
 msgid ""
@@ -222986,351 +222949,348 @@ msgid ""
 "produce 2, 4, 6 etc. columns for row major layout, and 2, 4, 6 etc. rows for"
 " column major layout)."
 msgstr ""
+"列數，正數表示絕對固定數值，0 表示自動，負數表示沿主軸自動取倍數（例如 -2 在行優先佈局中只產生 2、4、6 等列，在列優先佈局中只產生 2、4、6"
+" 等行）。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1597
 msgid "All columns will have the same width"
-msgstr ""
+msgstr "所有列寬度相同"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1598
 msgid "All rows will have the same height"
-msgstr ""
+msgstr "所有行高度相同"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1615
 msgid ""
 "Sublayout (items placed in this sublayout are placed under each other in a "
 "column and are surrounded by a box)"
-msgstr ""
+msgstr "子佈局（放置在此子佈局中的條目按列上下排列，並由方框包圍）"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1629
 msgid ""
 "Percentage of width to split at (leave unset for automatic calculation)"
-msgstr ""
+msgstr "拆分寬度的百分比（留空則自動計算）"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1642
 msgid ""
 "Sublayout. Items placed in this sublayout are placed in a radial fashion "
 "around the menu center)."
-msgstr ""
+msgstr "子佈局。放置在此子佈局中的條目環繞選單中心呈放射狀排列。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1650
 #: source/blender/makesrna/intern/rna_ui_api.cc:1687
-#, fuzzy
 msgid "Icon identifier"
-msgstr "識別符號"
+msgstr "圖示識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1658
 msgid "Data from which to take the icon"
-msgstr ""
+msgstr "從中獲取圖示的資料"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1662
 msgid ""
 "Return the custom icon for this data, use it e.g. to get materials or "
 "texture icons."
-msgstr ""
+msgstr "返回此資料的自定義圖示，例如可用於獲取材質或紋理圖示。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1668
-#, fuzzy
 msgid "UI name of the enum item"
-msgstr "專案的 ID 名稱"
+msgstr "列舉項的 UI 名稱"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1671
 #: source/blender/makesrna/intern/rna_ui_api.cc:1681
 #: source/blender/makesrna/intern/rna_ui_api.cc:1693
-#, fuzzy
 msgid "Identifier of the enum item"
-msgstr "介面的標識"
+msgstr "列舉項的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1672
 msgid "Return the UI name for this enum item"
-msgstr ""
+msgstr "返回此列舉項的 UI 名稱"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1677
 msgid "UI description of the enum item"
-msgstr ""
+msgstr "列舉項的 UI 描述"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1682
 msgid "Return the UI description for this enum item"
-msgstr ""
+msgstr "返回此列舉項的 UI 描述"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1694
 msgid "Return the icon for this enum item"
-msgstr ""
+msgstr "返回此列舉項的圖示"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1698
 msgid ""
 "Exposes an RNA string property in the layout using a text-box widget with "
 "multi-line support. Text-box state will be stored in the current context "
 "region."
-msgstr ""
+msgstr "在佈局中使用支援多行的文字框控制元件展示 RNA 字串屬性。文字框狀態將儲存在當前上下文區塊中。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1711
 #: source/blender/makesrna/intern/rna_ui_api.cc:1729
 #: source/blender/makesrna/intern/rna_ui_api.cc:1738
 msgid "Hint describing the expected value when empty"
-msgstr ""
+msgstr "為空時描述預期值的提示"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1715
 msgid ""
 "Exposes an RNA string property in the layout using a text-box widget with "
 "multi-line support"
-msgstr ""
+msgstr "在佈局中使用支援多行的文字框控制元件展示 RNA 字串屬性"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1723
 msgid "Pointer to a pre-allocated text-box state storage (builtin)"
-msgstr ""
+msgstr "指向預分配文字框狀態儲存的指標（內建）"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1733
 msgid "Item. Exposes an RNA item and places it into the layout."
-msgstr ""
+msgstr "條目。展示 RNA 條目並將其放入佈局中。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1740
 #: source/blender/makesrna/intern/rna_ui_api.cc:2305
 msgid "Expand button to show more detail"
-msgstr ""
+msgstr "展開按鈕以顯示更多細節"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1741
 msgid "Use slider widget for numeric values"
-msgstr ""
+msgstr "對數值使用滑塊控制元件"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1744
 msgid ""
 "Use toggle widget for boolean values, or a checkbox when disabled (the "
 "default is -1 which uses toggle only when an icon is displayed)"
-msgstr ""
+msgstr "對布林值使用切換控制元件，禁用時使用核取方塊（預設 -1，僅當顯示圖示時使用切換控制元件）"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1750
 #: source/blender/makesrna/intern/rna_ui_api.cc:1900
 msgid "Draw only icons in buttons, no text"
-msgstr ""
+msgstr "按鈕中只繪製圖示，不顯示文字"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1751
 msgid "Use button to input key events"
-msgstr ""
+msgstr "使用按鈕輸入按鍵事件"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1754
 msgid "Use button to input full events including modifiers"
-msgstr ""
+msgstr "使用按鈕輸入含修飾鍵的完整事件"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1757
 msgid ""
 "Draw the button itself, not just the icon/text. When false, corresponds to "
 "the 'NONE_OR_STATUS' layout emboss type."
-msgstr ""
+msgstr "繪製按鈕本身，而不只是圖示/文字。為 false 時對應 'NONE_OR_STATUS' 佈局浮雕型別。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1766
 #: source/blender/makesrna/intern/rna_ui_api.cc:1857
 msgid ""
 "The index of this button, when set a single member of an array can be "
 "accessed, when set to -1 all array members are used"
-msgstr ""
+msgstr "此按鈕的編號，設定後可訪問陣列中的單個成員，設為 -1 時使用全部陣列成員"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1773
 msgid "Draw checkbox value inverted"
-msgstr ""
+msgstr "反轉繪製核取方塊值"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1778
-#, fuzzy
 msgid "Text alignment"
-msgstr "時間對齊"
+msgstr "文字對齊"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1790
 #: source/blender/makesrna/intern/rna_ui_api.cc:1796
 #: source/blender/makesrna/intern/rna_ui_api.cc:1811
 msgid "Draw only icons in tabs, no text"
-msgstr ""
+msgstr "在選項卡中只繪製圖示，不顯示文字"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1797
 #: source/blender/makesrna/intern/rna_ui_api.cc:1875
 #: source/blender/makesrna/intern/rna_ui_api.cc:1961
 #: source/blender/makesrna/intern/rna_ui_api.cc:1968
-#, fuzzy
 msgid "Identifier of the menu"
-msgstr "介面的標識"
+msgstr "選單的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1805
 msgid "Data from which to take highlight property"
-msgstr ""
+msgstr "從中獲取高亮屬性的資料"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1810
 msgid "Identifier of highlight property in data"
-msgstr ""
+msgstr "data 中高亮屬性的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1824
 msgid "Enum property value"
-msgstr ""
+msgstr "列舉屬性值"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1832
 #: source/blender/makesrna/intern/rna_ui_api.cc:2135
 #: source/blender/makesrna/intern/rna_ui_api.cc:2156
 msgid "Data from which to take collection to search in"
-msgstr ""
+msgstr "從中獲取待搜尋集合的資料"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1838
 #: source/blender/makesrna/intern/rna_ui_api.cc:2141
 #: source/blender/makesrna/intern/rna_ui_api.cc:2162
 msgid "Identifier of search collection property"
-msgstr ""
+msgstr "搜尋集合屬性的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1843
 msgid "Accept inputs that do not match any item"
-msgstr ""
+msgstr "接受與任何條目都不匹配的輸入"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1846
 msgid ""
 "Identifier of the string property in each collection's items to use for "
 "searching (defaults to the items' type 'name property')"
-msgstr ""
+msgstr "集合中各條目用於搜尋的字串屬性的識別符號（預設為條目型別的 'name property'）"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1868
 msgid "Draw the button itself, not just the icon/text"
-msgstr ""
+msgstr "繪製按鈕本身，而不只是圖示/文字"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1870
 msgid "Draw pressed in"
-msgstr ""
+msgstr "繪製為按下狀態"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1880
 msgid "Influences the sorting when using menu-search"
-msgstr ""
+msgstr "影響選單搜尋時的排序"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1887
 #: source/blender/makesrna/intern/rna_ui_api.cc:1914
 #: source/blender/makesrna/intern/rna_ui_api.cc:2846
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.cc:287
 msgid "Operator properties to fill in"
-msgstr ""
+msgstr "要填入的運算子屬性"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1891
 msgid "Item. Places a button into the layout to call an Operator."
-msgstr ""
+msgstr "條目。在佈局中放置按鈕以呼叫運算子。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1898
 #: source/blender/makesrna/intern/rna_ui_api.cc:1908
 msgid "Identifier of property in operator"
-msgstr ""
+msgstr "operator 中屬性的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1920
 msgid "Item. Displays text and/or icon in the layout."
-msgstr ""
+msgstr "條目。在佈局中顯示文字和/或圖示。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1927
 msgid "Displays multiline text in the layout."
-msgstr ""
+msgstr "在佈局中顯示多行文字。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1936
 msgid "Maximum number of lines to display, 0 means all"
-msgstr ""
+msgstr "最多顯示的行數，0 表示全部"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1939
 msgid ""
 "Displays markdown-formatted text in the layout. Only a subset of markdown is"
 " supported including headers, lists, bold/italic/code text, links, quotes, "
 "horizontal rules."
-msgstr ""
+msgstr "在佈局中顯示 Markdown 格式的文字。僅支援部分 Markdown，包括標題、列表、粗體/斜體/程式碼文字、連結、引用、水平分隔線。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1945
 msgid "Item. Displays a url that can be clicked in the layout."
-msgstr ""
+msgstr "條目。在佈局中顯示可點選的 URL。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1979
 msgid ""
 "The direction in which the popup panel is drawn relative to button position"
-msgstr ""
+msgstr "彈出面板相對於按鈕位置繪製的方向"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1990
 msgid "panel type context"
-msgstr ""
+msgstr "面板型別上下文"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1991
 msgid "panel type category"
-msgstr ""
+msgstr "面板型別類別"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1994
 msgid "Item. Inserts empty space into the layout between items."
-msgstr ""
+msgstr "條目。在佈局中的條目之間插入空白。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1997
 msgid "Percentage of width to space (leave unset for default space)"
-msgstr ""
+msgstr "留白寬度的百分比（留空則使用預設間距）"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2003
 msgid "The type of the separator"
-msgstr ""
+msgstr "分隔符的型別"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2008
 msgid ""
 "Item. Inserts horizontal spacing empty space into the layout between items."
-msgstr ""
+msgstr "條目。在佈局中的條目之間插入水平間距空白。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2011
 msgid "Progress indicator"
-msgstr ""
+msgstr "進度指示器"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2015
 msgid "Amount of progress from 0.0f to 1.0f"
-msgstr ""
+msgstr "進度值，從 0.0f 到 1.0f"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2020
 msgid "The type of progress indicator"
-msgstr ""
+msgstr "進度指示器的型別"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2026
 #: source/blender/makesrna/intern/rna_ui_api.cc:2035
 msgid "Name of entry in the context"
-msgstr ""
+msgstr "上下文中條目的名稱"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2030
 msgid "Pointer to put in context"
-msgstr ""
+msgstr "要放入上下文的指標"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2036
 msgid "String to put in context"
-msgstr ""
+msgstr "要放入上下文的字串"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2040
 msgid "Inserts common Space header UI (editor type selector)"
-msgstr ""
+msgstr "插入通用的空間標題欄 UI（編輯器型別選擇器）"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2045
 #: source/blender/makesrna/intern/rna_ui_api.cc:2070
 #: source/blender/makesrna/intern/rna_ui_api.cc:2109
 #: source/blender/makesrna/intern/rna_ui_api.cc:2125
 msgid "Operator identifier to create a new ID block"
-msgstr ""
+msgstr "用於建立新 ID 塊的運算子識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2046
 #: source/blender/makesrna/intern/rna_ui_api.cc:2071
 msgid "Operator identifier to open a file for creating a new ID block"
-msgstr ""
+msgstr "用於開啟檔案以建立新 ID 塊的運算子識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2048
 #: source/blender/makesrna/intern/rna_ui_api.cc:2073
 #: source/blender/makesrna/intern/rna_ui_api.cc:2126
 msgid "Operator identifier to unlink the ID block"
-msgstr ""
+msgstr "用於取消關聯 ID 塊的運算子識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2051
 #: source/blender/makesrna/intern/rna_ui_api.cc:2078
 #: source/blender/makesrna/intern/rna_ui_api.cc:2113
 #: source/blender/makesrna/intern/rna_ui_api.cc:2258
 msgid "Optionally limit the items which can be selected"
-msgstr ""
+msgstr "可選擇地限制可選項"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2054
 msgid "Show preview instead of fixed icon"
-msgstr ""
+msgstr "顯示預覽而非固定圖示"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2058
 msgid "Template ID search menu button for session_uid Int properties"
-msgstr ""
+msgstr "用於 session_uid 整數屬性的 ID 模板搜尋選單按鈕"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2062
 msgid "Type of ID to display in the search list"
-msgstr ""
+msgstr "搜尋列表中顯示的 ID 型別"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2081
 msgid "Show only list, no buttons"
-msgstr ""
+msgstr "只顯示列表，不顯示按鈕"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2084
 msgid ""
@@ -223338,120 +223298,119 @@ msgid ""
 "translation, rotation and scale. The **property** argument must be the "
 "identifier of an existing 4x4 float vector property of subtype 'MATRIX'."
 msgstr ""
+"插入只讀的矩陣 UI。該 UI 顯示矩陣的分量：平移、旋轉和縮放。**property** 引數必須是 'MATRIX' 子型別的現有 4x4 "
+"浮點向量屬性的識別符號。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2102
 msgid "Identifier of property in data giving the type of the ID-blocks to use"
-msgstr ""
+msgstr "data 中給出所用 ID 塊型別的屬性的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2110
 msgid "Context menu identifier"
-msgstr ""
+msgstr "上下文選單識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2122
 msgid "The data-block for which to select an Action"
-msgstr ""
+msgstr "要為其選擇動作的資料塊"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2143
 #: source/blender/makesrna/intern/rna_ui_api.cc:2164
 msgid "Operator identifier to create a new item for the collection"
-msgstr ""
+msgstr "用於為集合建立新條目的運算子識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2145
 #: source/blender/makesrna/intern/rna_ui_api.cc:2166
 msgid ""
 "Operator identifier to unlink or delete the active item from the collection"
-msgstr ""
+msgstr "用於從集合取消關聯或刪除活動條目的運算子識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2174
 msgid ""
 "Define a file or directory path text widget, with a button to its right to "
 "open a filebrowser. Only for String properties with a Filepath or Dirpath "
 "subtype."
-msgstr ""
+msgstr "定義檔案或目錄路徑的文字小部件，其右側帶有開啟檔案瀏覽器的按鈕。僅適用於 Filepath 或 Dirpath 子型別的字串屬性。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2181
 msgid ""
 "Operator identifier to select a filepath (if unset, the relevant generic "
 "path selection operator is used)"
-msgstr ""
+msgstr "用於選擇檔案路徑的運算子識別符號（未設定時使用相應的通用路徑選擇運算子）"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2187
 msgid ""
 "If set, controls which file extensions are shown in the filebrowser, for "
 "Filepath properties only (e.g. '*.glb;*.gltf')"
-msgstr ""
+msgstr "設定後控制檔案瀏覽器中顯示哪些副檔名，僅適用於 Filepath 屬性（例如 '*.glb;*.gltf'）"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2194
 msgid "Placeholder text to display in the text widget when no path is set"
-msgstr ""
+msgstr "未設定路徑時在文字小部件中顯示的佔位文字"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2198
 msgid ""
 "Edit the parent directory and the file or directory name in separate text "
 "widgets"
-msgstr ""
+msgstr "在獨立的文字小部件中編輯父目錄與檔案或目錄名稱"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2214
 msgid "ID-block from which path is evaluated from"
-msgstr ""
+msgstr "求取路徑所依據的 ID 塊"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2220
 msgid "Generates the UI layout for the modifier stack"
-msgstr ""
+msgstr "生成修改器堆疊的 UI 佈局"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2223
 msgid "Generates the UI layout for the strip modifier stack"
-msgstr ""
+msgstr "生成片段修改器堆疊的 UI 佈局"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2227
 msgid "Generates the UI layout for the scene compositor effects stack"
-msgstr ""
+msgstr "生成場景合成器效果堆疊的 UI 佈局"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2230
 msgid "Generates the UI layout for the collection importer"
-msgstr ""
+msgstr "生成集合匯入器的 UI 佈局"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2233
 msgid "Generates the UI layout for collection exporters"
-msgstr ""
+msgstr "生成集合匯出器的 UI 佈局"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2236
 msgid "Generates the panels for the constraint stack"
-msgstr ""
+msgstr "生成約束堆疊的面板"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2239
 msgid "Add panels for bone constraints instead of object constraints"
-msgstr ""
+msgstr "新增骨骼約束的面板，而非物體約束"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2243
 msgid "Generates the panels for the shader effect stack"
-msgstr ""
+msgstr "生成著色器效果堆疊的面板"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2263
 msgid "Generates the header for constraint panels"
-msgstr ""
+msgstr "生成約束面板的標題欄"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2267
-#, fuzzy
 msgid "Constraint data"
-msgstr "約束目標"
+msgstr "約束資料"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2273
 msgid "Item. A preview window for materials, textures, lights or worlds."
-msgstr ""
+msgstr "條目。材質、紋理、燈光或世界環境的預覽視窗。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2275
 #: source/blender/makesrna/intern/rna_ui_api.cc:2277
-#, fuzzy
 msgid "ID data-block"
-msgstr "資料塊"
+msgstr "ID 資料塊"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2276
 msgid "Show preview buttons?"
-msgstr ""
+msgstr "顯示預覽按鈕？"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2278
-#, fuzzy
 msgid "Texture slot"
 msgstr "紋理槽"
 
@@ -223459,175 +223418,171 @@ msgstr "紋理槽"
 msgid ""
 "Identifier of this preview widget, if not set the ID type will be used (i.e."
 " all previews of materials without explicit ID will have the same size...)."
-msgstr ""
+msgstr "此預覽小部件的識別符號，未設定時使用 ID 型別（即所有未顯式指定 ID 的材質預覽都具有相同尺寸……）。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2286
 msgid "Item. A curve mapping widget used for e.g falloff curves for lights."
-msgstr ""
+msgstr "條目。用於燈光衰減曲線等的曲線對映小部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2290
-#, fuzzy
 msgid "Type of curves to display"
-msgstr "拉伸度的顯示型別"
+msgstr "要顯示的曲線型別"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2292
 msgid "Show black/white levels"
-msgstr ""
+msgstr "顯示黑/白電平"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2293
 msgid "Show brush options"
-msgstr ""
+msgstr "顯示筆刷選項"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2294
 msgid "Use a negative slope by default"
-msgstr ""
+msgstr "預設使用負斜率"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2295
-#, fuzzy
 msgid "Show tone options"
-msgstr "顯示骨骼集合"
+msgstr "顯示色調選項"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2296
-#, fuzzy
 msgid "Show preset options"
-msgstr "顯示最近的位置"
+msgstr "顯示預設選項"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2299
 msgid "A profile path editor used for custom profiles"
-msgstr ""
+msgstr "用於自定義輪廓的輪廓路徑編輯器"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2303
 msgid "Item. A color ramp widget."
-msgstr ""
+msgstr "條目。顏色漸變小部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2308
 msgid "Display a large icon"
-msgstr ""
+msgstr "顯示大圖示"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2312
 msgid "Scale the icon size (by the button size)"
-msgstr ""
+msgstr "按按鈕尺寸縮放圖示大小"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2318
 msgid "Enum. Large widget showing Icon previews."
-msgstr ""
+msgstr "列舉。顯示圖示預覽的大部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2320
 msgid "Show enum label in preview buttons"
-msgstr ""
+msgstr "在預覽按鈕中顯示列舉標籤"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2323
 msgid "Scale the button icon size (by the button size)"
-msgstr ""
+msgstr "按按鈕尺寸縮放按鈕圖示大小"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2329
 msgid "Scale the popup icon size (by the button size)"
-msgstr ""
+msgstr "按按鈕尺寸縮放彈窗圖示大小"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2335
 msgid "Item. A histogram widget to analyze image data."
-msgstr ""
+msgstr "條目。用於分析影象資料的直方圖小部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2339
 msgid "Item. A waveform widget to analyze image data."
-msgstr ""
+msgstr "條目。用於分析影象資料的波形小部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2343
 msgid "Item. A vectorscope widget to analyze image data."
-msgstr ""
+msgstr "條目。用於分析影象資料的向量示波器小部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2361
 msgid "Item. A color wheel widget to pick colors."
-msgstr ""
+msgstr "條目。用於拾取顏色的色輪小部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2365
 msgid "Display the value slider to the right of the color wheel"
-msgstr ""
+msgstr "在色輪右側顯示數值滑塊"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2366
 msgid "Lock the color wheel display to value 1.0 regardless of actual color"
-msgstr ""
+msgstr "將色輪顯示鎖定為數值 1.0，不受實際顏色影響"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2370
 msgid "Keep the color at its original vector length"
-msgstr ""
+msgstr "保持顏色為原始向量長度"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2371
 msgid "Cubic saturation for picking values close to white"
-msgstr ""
+msgstr "拾取接近白色的數值時啟用立方飽和度"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2375
 msgid "Item. A palette used to pick colors."
-msgstr ""
+msgstr "條目。用於拾取顏色的調色盤。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2383
 msgid "Image data-block to display layers for"
-msgstr ""
+msgstr "要顯示其層的影象資料塊"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2388
 msgid "Image user reading from the image"
-msgstr ""
+msgstr "從影象讀取的影象使用者"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2392
 msgid "Item(s). User interface for selecting images and their source paths."
-msgstr ""
+msgstr "條目。用於選擇影象及其源路徑的使用者介面。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2401
 #: source/blender/makesrna/intern/rna_ui_api.cc:2440
 #: source/blender/makesrna/intern/rna_ui_api.cc:2461
 msgid "Use more compact layout"
-msgstr ""
+msgstr "使用更緊湊的佈局"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2402
 msgid "Expose Multi-View options"
-msgstr ""
+msgstr "顯示多檢視選項"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2405
 msgid "User interface for setting image format options"
-msgstr ""
+msgstr "用於設定影象格式選項的使用者介面"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2412
 msgid "Show color management settings"
-msgstr ""
+msgstr "顯示色彩管理設定"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2415
 msgid ""
 "Popover with the status of the render shown in the context Render Viewer"
-msgstr ""
+msgstr "顯示上下文中算繪檢視器內算繪狀態的彈出面板"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2419
 msgid "User interface for setting image stereo 3d options"
-msgstr ""
+msgstr "用於設定影象立體 3D 選項的使用者介面"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2428
 msgid "User interface for setting image views output options"
-msgstr ""
+msgstr "用於設定影象檢視輸出選項的使用者介面"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2437
 msgid ""
 "Item(s). User interface for selecting movie clips and their source paths."
-msgstr ""
+msgstr "條目。用於選擇影片剪輯及其源路徑的使用者介面。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2443
 msgid "Item. A movie-track widget to preview tracking image."
-msgstr ""
+msgstr "條目。用於預覽追蹤影象的影片軌跡小部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2447
 msgid "Item. A widget to control single marker settings."
-msgstr ""
+msgstr "條目。用於控制單個標記設定的小部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2464
 msgid "Item. Movie clip information data."
-msgstr ""
+msgstr "條目。影片剪輯資訊資料。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2474
 msgid "Item. A list widget to display data, e.g. vertexgroups."
-msgstr ""
+msgstr "條目。用於顯示資料的列表小部件，例如頂點組。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2477
-#, fuzzy
 msgid "Identifier of the list type to use"
-msgstr "待移除項的識別符號"
+msgstr "要使用的列表型別的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2481
 msgid ""
@@ -223638,14 +223593,17 @@ msgid ""
 "\"OBJECT_UL_vgroups\", and list_id is not set by the script, then bl_idname "
 "= \"OBJECT_UL_vgroups\")"
 msgstr ""
+"此列表小部件的識別符號。用於區分不同的列表小部件。使用預設 \"\" 類時必填。若此項不是空字串，uilist 將獲得自定義 ID；否則採用定義該 "
+"uilist 的類名（例如類名為 \"OBJECT_UL_vgroups\"，且指令碼未設定 list_id 時，則 bl_idname = "
+"\"OBJECT_UL_vgroups\"）"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2494
 msgid "Data from which to take the Collection property"
-msgstr ""
+msgstr "從中獲取集合屬性的資料"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2499
 msgid "Identifier of the Collection property in data"
-msgstr ""
+msgstr "data 中集合屬性的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2504
 msgid ""
@@ -223653,245 +223611,237 @@ msgid ""
 " (with an empty active_propname) for the list to store the active item in "
 "the region, see Region.active_item_index_get"
 msgstr ""
+"從中獲取整數屬性（活動項編號）的資料。設為 None（active_propname 為空）時，列表將活動項儲存在區塊中，參見 "
+"Region.active_item_index_get"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2512
 msgid ""
 "Identifier of the integer property in active_data, index of the active item."
 " Empty when active_dataptr is None"
-msgstr ""
+msgstr "active_data 中整數屬性（活動項編號）的識別符號。active_dataptr 為 None 時為空"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2518
 msgid "Identifier of a string property in items, to use as tooltip content"
-msgstr ""
+msgstr "條目中用作工具提示內容的字串屬性的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2521
 msgid "Default and minimum number of rows to display"
-msgstr ""
+msgstr "預設且最小的顯示行數"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2526
 msgid "Default maximum number of rows to display"
-msgstr ""
+msgstr "預設最大顯示行數"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2531
-#, fuzzy
 msgid "Type of layout to use"
-msgstr "生成器型別"
+msgstr "要使用的佈局型別"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2536
 msgid "Number of items to display per row, for GRID layout"
-msgstr ""
+msgstr "GRID 佈局下每行顯示的條目數"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2544
 msgid "Display items in reverse order by default"
-msgstr ""
+msgstr "預設按逆序顯示條目"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2545
 msgid "Lock display order to default value"
-msgstr ""
+msgstr "將顯示順序鎖定為預設值"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2557
 msgid ""
 "Inserts common 3DView Edit modes header UI (selector for selection mode)"
-msgstr ""
+msgstr "插入通用的 3D 檢視編輯模式標題欄 UI（選擇模式選擇器）"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2574
 #: source/blender/makesrna/intern/rna_ui_api.cc:2592
 msgid "Node tree containing the node"
-msgstr ""
+msgstr "包含該節點的節點樹"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2579
-#, fuzzy
 msgid "Node owning the socket"
-msgstr "此介面所屬的節點"
+msgstr "擁有該介面的節點"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2584
 msgid "Socket to display the link for"
-msgstr ""
+msgstr "要顯示其連線的介面"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2594
-#, fuzzy
 msgid "Node to display"
-msgstr "無顯示"
+msgstr "要顯示的節點"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2598
 msgid "Socket to display"
-msgstr ""
+msgstr "要顯示的介面"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2611
 msgid "The operator the asset menu will use"
-msgstr ""
+msgstr "資產選單將使用的運算子"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2642
 msgid "Item. Display expanded property in a popup menu"
-msgstr ""
+msgstr "條目。在彈出選單中顯示展開的屬性"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2654
 msgid "Item. A widget to control input color space settings."
-msgstr ""
+msgstr "條目。用於控制輸入色彩空間設定的小部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2659
 msgid "Item. A widget to control color managed view settings."
-msgstr ""
+msgstr "條目。用於控制色彩管理檢視設定的小部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2664
 msgid "Show widgets to control global color management settings"
-msgstr ""
+msgstr "顯示用於控制全域性色彩管理設定的小部件"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2669
-#, fuzzy
 msgid "Node Socket Icon"
-msgstr "節點介面"
+msgstr "節點介面圖示"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2677
 msgid ""
 "Item(s). User interface for selecting cache files and their source paths"
-msgstr ""
+msgstr "條目。用於選擇快取檔案及其源路徑的使用者介面"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2682
 msgid "Show cache files velocity properties"
-msgstr ""
+msgstr "顯示快取檔案速度屬性"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2687
 msgid "Show cache files time settings"
-msgstr ""
+msgstr "顯示快取檔案時間設定"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2691
 msgid "Show cache files override layers properties"
-msgstr ""
+msgstr "顯示快取檔案重寫層屬性"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2695
 msgid ""
 "Show list of recently saved .blend files, with active project files first"
-msgstr ""
+msgstr "顯示最近儲存的 .blend 檔案列表，活動專案檔案優先"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2698
 #: source/blender/makesrna/intern/rna_ui_api.cc:2722
 msgid "Maximum number of items to show"
-msgstr ""
+msgstr "最多顯示的條目數"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2703
 msgid "Files to show, with rows distributed as if showing all files"
-msgstr ""
+msgstr "要顯示的檔案，行數按顯示全部檔案的方式分配"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2708
 msgid ""
 "Ratio of rows reserved for project files, relative to other recent files"
-msgstr ""
+msgstr "為專案檔案保留的行數比例，相對於其他最近檔案"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2714
 #: source/blender/makesrna/intern/rna_ui_api.cc:2727
-#, fuzzy
 msgid "Number of items drawn"
-msgstr "條目數量"
+msgstr "繪製的條目數"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2719
 msgid "Show list of recently opened projects"
-msgstr ""
+msgstr "顯示最近開啟的專案列表"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2732
 msgid ""
 "Show the splash artwork of the active project, with buttons to set and clear"
 " it"
-msgstr ""
+msgstr "顯示活動專案的啟動畫面影象，並帶有設定與清除按鈕"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2736
 msgid "Item. A text button to set the active file browser path."
-msgstr ""
+msgstr "條目。用於設定活動檔案瀏覽器路徑的文字按鈕。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2740
 msgid "File browser parameters whose path is edited"
-msgstr ""
+msgstr "編輯其路徑的檔案瀏覽器引數"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2746
 msgid "Display keymap item as icons/text"
-msgstr ""
+msgstr "以圖示/文字形式顯示鍵位對映項"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2752
 msgid "Visualization of a content of a light linking collection"
-msgstr ""
+msgstr "燈光連結集合內容的視覺化"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2756
 #: source/blender/makesrna/intern/rna_ui_api.cc:2771
 msgid "Layout to set active list element as context properties"
-msgstr ""
+msgstr "用於將活動列表元素設為上下文屬性的佈局"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2762
-#, fuzzy
 msgid "Show bone collections tree"
-msgstr "顯示全部骨骼集合"
+msgstr "顯示骨骼集合樹"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2765
 msgid ""
 "A tree-view of all rules and properties defined in the active Dynamic "
 "Override"
-msgstr ""
+msgstr "活動動態重寫中定義的所有規則與屬性的樹狀檢視"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2777
 msgid "Show current project's asset library tree"
-msgstr ""
+msgstr "顯示當前專案的資產庫樹"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2781
-#, fuzzy
 msgid "View of the active Grease Pencil layer tree"
-msgstr "設定活動的蠟筆圖層"
+msgstr "活動蠟筆層樹的檢視"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2784
-#, fuzzy
 msgid "Show a node tree interface"
-msgstr "節點樹介面中的條目"
+msgstr "顯示節點樹介面"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2788
 msgid "Interface of a node tree to display"
-msgstr ""
+msgstr "要顯示的節點樹的介面"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2794
 msgid "Show a node settings and input socket values"
-msgstr ""
+msgstr "顯示節點設定與輸入介面值"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2798
 msgid "Display inputs of this node"
-msgstr ""
+msgstr "顯示此節點的輸入"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2804
 msgid ""
 "Show the compositor node group input values for a compositor effect strip"
-msgstr ""
+msgstr "顯示合成器效果片段的合成器節點組輸入值"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2809
-#, fuzzy
 msgid "Compositor effect strip"
-msgstr "合成器與效果"
+msgstr "合成器效果片段"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2815
 msgid "Create a button to open an asset shelf in a popover"
-msgstr ""
+msgstr "建立按鈕以在彈出面板中開啟資產架"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2818
-#, fuzzy
 msgid "Identifier of the asset shelf to display (``bl_idname``)"
-msgstr "要顯示的資產架識別符號"
+msgstr "要顯示的資產架的識別符號（``bl_idname``）"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2822
 msgid "Optional name to indicate the active asset"
-msgstr ""
+msgstr "用於指示活動資產的可選名稱"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2837
 msgid "Optional text to use for the cancel, not shown when an empty string"
-msgstr ""
+msgstr "用於取消操作的可選文字，為空字串時不顯示"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2838
 msgid "Cancel button by default"
-msgstr ""
+msgstr "預設選中取消按鈕"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2839
 msgid ""
 "Add confirm & cancel buttons into a popup which will close the popup when "
 "pressed"
-msgstr ""
+msgstr "向彈窗新增確認與取消按鈕，按下時關閉彈窗"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2852
 msgid "Shape Key tree view"
-msgstr ""
+msgstr "形態鍵樹狀檢視"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:467
 msgid ""
@@ -223924,136 +223874,122 @@ msgstr "已排除的路徑不再有效"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:4406
 msgid "Load studiolight from file"
-msgstr ""
+msgstr "從檔案載入棚燈"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:4409
 msgid "File path where the studio light file can be found"
-msgstr ""
+msgstr "可找到棚燈檔案的檔案路徑"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:4413
 msgid "The type for the new studio light"
-msgstr ""
+msgstr "新棚燈的型別"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:4421
 #: source/blender/makesrna/intern/rna_userdef.cc:4433
-#, fuzzy
 msgid "Newly created StudioLight"
-msgstr "選中棚燈"
+msgstr "新建立的棚燈"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:4425
 msgid "Create studiolight from default lighting"
-msgstr ""
+msgstr "根據預設光照建立棚燈"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:4428
 msgid ""
 "Path to the file that will contain the lighting info (without extension)"
-msgstr ""
+msgstr "將包含光照資訊的檔案的路徑（不含副檔名）"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:4438
-#, fuzzy
 msgid "Remove a studio light"
-msgstr "儲存為棚燈"
+msgstr "移除棚燈"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:4442
 msgid "The studio light to remove"
-msgstr ""
+msgstr "要移除的棚燈"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:4447
 msgid "Refresh Studio Lights from disk"
-msgstr ""
+msgstr "從磁碟重新整理棚燈"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:5668
-#, fuzzy
 msgid "Causes texture data to be duplicated with the object"
-msgstr "使文字資料可隨物體一同被複制"
+msgstr "使紋理資料可隨物體一同被複制"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:5673
-#, fuzzy
 msgid "Causes F-Curve data to be duplicated with the object"
-msgstr "使曲線資料可隨物體一同被複制"
+msgstr "使函式曲線資料可隨物體一同被複制"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:6763
 msgid ""
 "Check if this asset library can be used, this matches \"enabled\" except "
 "asset libraries defined by extensions also require their repository to be "
 "enabled"
-msgstr ""
+msgstr "檢查此資產庫是否可用；此值與「已啟用」一致，但由擴充套件定義的資產庫還要求其儲存庫也已啟用"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:6976
-#, fuzzy
 msgid "Add a new Python script directory"
-msgstr "新增Python指令碼目錄"
+msgstr "新增新的 Python 指令碼目錄"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:6985
-#, fuzzy
 msgid "Remove a Python script directory"
-msgstr "刪除Python指令碼目錄"
+msgstr "移除 Python 指令碼目錄"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:7010
-#, fuzzy
 msgid "Add a new Asset Library"
-msgstr "新增資產庫"
+msgstr "新增新的資產庫"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:7019
 msgid ""
 "When set, the library is defined by this extension (repository module and "
 "package ID)"
-msgstr ""
+msgstr "設定後，庫由該擴充套件定義（儲存庫模組和包 ID）"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:7030
-#, fuzzy
 msgid "Remove an Asset Library"
-msgstr "刪除資產庫"
+msgstr "移除資產庫"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:7048
-#, fuzzy
 msgid "Add a new repository"
-msgstr "新增本地儲存庫"
+msgstr "新增新的儲存庫"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:7060
 msgid "How the repository is managed"
-msgstr ""
+msgstr "儲存庫的管理方式"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:7068
 msgid "Newly added repository"
-msgstr ""
+msgstr "新新增的儲存庫"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:7073
-#, fuzzy
 msgid "Remove repos"
-msgstr "移除間隙"
+msgstr "移除儲存庫"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:7077
 msgid "Repository to remove"
-msgstr ""
+msgstr "要移除的儲存庫"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:7565
 msgid "Add a new add-on"
-msgstr ""
+msgstr "新增新外掛"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:7570
 msgid "Add-on data"
-msgstr ""
+msgstr "外掛資料"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:7575
-#, fuzzy
 msgid "Remove add-on"
-msgstr "刪除外掛"
+msgstr "移除外掛"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:7579
-#, fuzzy
 msgid "Add-on to remove"
-msgstr "待處理的外掛"
+msgstr "要移除的外掛"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:7593
-#, fuzzy
 msgid "Add a new path"
-msgstr "新增新的調色盤"
+msgstr "新增新路徑"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:7598
-#, fuzzy
 msgid "Remove path"
-msgstr "移除輸入"
+msgstr "移除路徑"
 
 #: source/blender/makesrna/intern/rna_vfont_api.cc:36
 msgid "Font not packed"
@@ -224064,14 +224000,12 @@ msgid "Font is not editable"
 msgstr "字型不可編輯"
 
 #: source/blender/makesrna/intern/rna_vfont_api.cc:58
-#, fuzzy
 msgid "Pack the font into the current blend file"
-msgstr "將聲音打包到當前的 .blend 檔案"
+msgstr "將字型打包進當前 blend 檔案"
 
 #: source/blender/makesrna/intern/rna_vfont_api.cc:61
-#, fuzzy
 msgid "Unpack the font to the samples filename"
-msgstr "將聲音按樣本的檔名解包"
+msgstr "將字型解包到示例檔名"
 
 #: source/blender/makesrna/intern/rna_volume.cc:106
 msgid "Could not find grid with name %s"
@@ -224079,37 +224013,36 @@ msgstr "找不到名為 %s 的柵格"
 
 #: source/blender/makesrna/intern/rna_volume.cc:315
 msgid "Load grid tree from file"
-msgstr ""
+msgstr "從檔案載入柵格樹"
 
 #: source/blender/makesrna/intern/rna_volume.cc:318
 msgid "True if grid tree was successfully loaded"
-msgstr ""
+msgstr "柵格樹成功載入時為 True"
 
 #: source/blender/makesrna/intern/rna_volume.cc:322
 msgid "Unload grid tree and voxel data from memory, leaving only metadata"
-msgstr ""
+msgstr "從記憶體解除安裝柵格樹與體素資料，僅保留後設資料"
 
 #: source/blender/makesrna/intern/rna_volume.cc:372
 msgid "Load list of grids and metadata from file"
-msgstr ""
+msgstr "從檔案載入柵格與後設資料列表"
 
 #: source/blender/makesrna/intern/rna_volume.cc:375
 #: source/blender/makesrna/intern/rna_volume.cc:389
 msgid "True if grid list was successfully loaded"
-msgstr ""
+msgstr "柵格列表成功載入時為 True"
 
 #: source/blender/makesrna/intern/rna_volume.cc:379
 msgid "Unload all grid and voxel data from memory"
-msgstr ""
+msgstr "從記憶體解除安裝全部柵格與體素資料"
 
 #: source/blender/makesrna/intern/rna_volume.cc:382
 msgid "Save grids and metadata to file"
-msgstr ""
+msgstr "將柵格與後設資料儲存到檔案"
 
 #: source/blender/makesrna/intern/rna_volume.cc:385
-#, fuzzy
 msgid "File path to save to"
-msgstr "未設定檔案路徑"
+msgstr "要儲存到的檔案路徑"
 
 #: source/blender/makesrna/intern/rna_wm.cc:53
 #: source/blender/makesrna/intern/rna_wm.cc:109
@@ -224336,138 +224269,127 @@ msgstr "回車"
 #: source/blender/makesrna/intern/rna_wm.cc:2251
 msgid ""
 "Operator has a set of reports (warnings and errors) from last execution"
-msgstr ""
+msgstr "運算子帶有上次執行的一組報告（警告與錯誤）"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2310
 msgid ""
 "Cursor to use when waiting for the user to select a location to activate the"
 " operator (when ``bl_options`` has ``DEPENDS_ON_CURSOR`` set)"
-msgstr ""
+msgstr "等待使用者選擇位置以啟用運算子時使用的游標（當 ``bl_options`` 設定了 ``DEPENDS_ON_CURSOR`` 時）"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2344
-#, fuzzy
 msgid "Input properties of an operator"
-msgstr "操控器輸入屬性"
+msgstr "運算子的輸入屬性"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2361
-#, fuzzy
 msgid ""
 "Storage of a macro operator being executed, or registered after execution"
-msgstr "正在執行或在執行後註冊的運算子的儲存"
+msgstr "正在執行或在執行後註冊的宏運算子的儲存"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2379
 msgid "Storage of a sub operator in a macro after it has been added"
-msgstr ""
+msgstr "新增後宏中子運算子的儲存"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2387
-#, fuzzy
 msgid "Name of the sub operator"
-msgstr "介面的名稱"
+msgstr "子運算子的名稱"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2465
-#, fuzzy
 msgid "Window Manager Event"
-msgstr "視窗管理器"
+msgstr "視窗管理器事件"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2474
 msgid "Single ASCII character for this event"
-msgstr ""
+msgstr "此事件的單個 ASCII 字元"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2480
 msgid "Single unicode character for this event"
-msgstr ""
+msgstr "此事件的單個 Unicode 字元"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2488
 #: source/blender/makesrna/intern/rna_wm.cc:2495
 msgid "The type of event, only applies to some"
-msgstr ""
+msgstr "事件型別，僅適用於部分事件"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2523
 msgid "The event is generated by holding a key down"
-msgstr ""
+msgstr "事件由按住鍵生成"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2530
 msgid ""
 "Part of a trackpad or NDOF motion, interrupted by cursor motion, button or "
 "key press events"
-msgstr ""
+msgstr "觸控板或 NDOF 運動的一部分，被遊標移動、按鈕或按鍵事件打斷"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2539
 #: source/blender/makesrna/intern/rna_wm.cc:2563
-#, fuzzy
 msgid "The window relative horizontal location of the mouse"
-msgstr "區域在視窗中的相對水平位置"
+msgstr "滑鼠在視窗中的相對水平位置"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2545
 #: source/blender/makesrna/intern/rna_wm.cc:2569
-#, fuzzy
 msgid "The window relative vertical location of the mouse"
-msgstr "區域在視窗中的相對垂直位置"
+msgstr "滑鼠在視窗中的相對垂直位置"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2551
-#, fuzzy
 msgid "The region relative horizontal location of the mouse"
-msgstr "區域在視窗中的相對水平位置"
+msgstr "滑鼠在區塊中的相對水平位置"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2557
-#, fuzzy
 msgid "The region relative vertical location of the mouse"
-msgstr "區域在視窗中的相對垂直位置"
+msgstr "滑鼠在區塊中的相對垂直位置"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2575
-#, fuzzy
 msgid "The window relative horizontal location of the last press event"
-msgstr "區域在視窗中的相對水平位置"
+msgstr "上次按下事件在視窗中的相對水平位置"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2581
-#, fuzzy
 msgid "The window relative vertical location of the last press event"
-msgstr "區域在視窗中的相對垂直位置"
+msgstr "上次按下事件在視窗中的相對垂直位置"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2588
 msgid "The pressure of the tablet or 1.0 if no tablet present"
-msgstr ""
+msgstr "數位板的壓力，無數位板時為 1.0"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2594
 msgid "The pressure of the tablet or zeroes if no tablet present"
-msgstr ""
+msgstr "數位板的壓力，無數位板時為零"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2600
 msgid "The event has tablet data"
-msgstr ""
+msgstr "事件包含數位板資料"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2606
 msgid "The last motion event was an absolute input"
-msgstr ""
+msgstr "上次運動事件為絕對輸入"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2614
 msgid "NDOF motion event data"
-msgstr ""
+msgstr "NDOF 運動事件資料"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2622
 msgid "XR event data"
-msgstr ""
+msgstr "XR 事件資料"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2629
 msgid "True when the Shift key is held"
-msgstr ""
+msgstr "按住 Shift 鍵時為 True"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2636
 msgid "True when the Ctrl key is held"
-msgstr ""
+msgstr "按住 Ctrl 鍵時為 True"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2642
 msgid "True when the Alt/Option key is held"
-msgstr ""
+msgstr "按住 Alt/Option 鍵時為 True"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2648
 msgid "True when the Cmd key is held"
-msgstr ""
+msgstr "按住 Cmd 鍵時為 True"
 
 #: source/blender/makesrna/intern/rna_wm.cc:2654
-#, fuzzy
 msgid "True when the Hyper key is held"
-msgstr "當屬性被隱藏時為True（真）"
+msgstr "按住 Hyper 鍵時為 True"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:148
 msgid "No active window in context!"
@@ -224544,146 +224466,142 @@ msgstr "無法移除按鍵配置 '%s'"
 #: source/blender/makesrna/intern/rna_wm_api.cc:950
 #: source/blender/makesrna/intern/rna_wm_api.cc:1072
 msgid "Operator to call"
-msgstr ""
+msgstr "要呼叫的運算子"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:954
-#, fuzzy
 msgid "Event"
-msgstr "均勻"
+msgstr "事件"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:960
-#, fuzzy
 msgid "Width of the popup"
-msgstr "節點寬度"
+msgstr "彈窗的寬度"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:979
-#, fuzzy
 msgid "Set the cursor position"
 msgstr "設定游標的位置"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:983
-#, fuzzy
 msgid "Set the cursor"
 msgstr "設定游標"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:987
 msgid "Set the cursor, so the previous cursor can be restored"
-msgstr ""
+msgstr "設定游標，以便恢復之前的游標"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:990
 msgid "Restore the previous cursor after calling ``cursor_modal_set``"
-msgstr ""
+msgstr "呼叫 ``cursor_modal_set`` 後恢復之前的游標"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1010
 #: source/blender/makesrna/intern/rna_wm_api.cc:1499
 #: source/blender/makesrna/intern/rna_wm_api.cc:1523
 #: source/blender/makesrna/intern/rna_wm_api.cc:1539
-#, fuzzy
 msgid "Added key map item"
-msgstr "新增鍵位對映條目"
+msgstr "已新增的鍵位對映條目"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1017
 msgid "Check if time in the scene is being scrubbed"
-msgstr ""
+msgstr "檢查是否正在拖拽播放場景時間"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1021
 msgid "Scene that is currently playing"
-msgstr ""
+msgstr "當前正在播放的場景"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1030
 msgid "Check if time in the window is being scrubbed"
-msgstr ""
+msgstr "檢查是否正在拖拽播放視窗時間"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1034
 msgid "Window that is currently playing"
-msgstr ""
+msgstr "當前正在播放的視窗"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1059
 msgid "Opens a file selector with an operator."
-msgstr ""
+msgstr "用運算子開啟檔案選擇器。"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1063
 msgid ""
 "Add a modal handler to the window manager, for the given modal operator "
 "(called by invoke() with self, just before returning {'RUNNING_MODAL'})"
 msgstr ""
+"向視窗管理器新增模態處理器，用於給定的模態運算子（由帶 self 的 invoke() 呼叫，恰在返回 {'RUNNING_MODAL'} 之前）"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1076
 msgid "Whether adding the handler was successful"
-msgstr ""
+msgstr "新增處理器是否成功"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1081
 msgid "Add a timer to the given window, to generate periodic 'TIMER' events"
-msgstr ""
+msgstr "向給定視窗新增計時器，以生成週期性的 'TIMER' 事件"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1086
 msgid "Interval in seconds between timer events"
-msgstr ""
+msgstr "計時器事件之間的間隔，單位秒"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1087
 msgid "Window to attach the timer to, or None"
-msgstr ""
+msgstr "要附加計時器的視窗，或 None"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1095
 msgid ""
 "Activate an existing widget group (when the persistent option isn't set)"
-msgstr ""
+msgstr "啟用現有的部件組（未設定持久選項時）"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1098
 #: source/blender/makesrna/intern/rna_wm_api.cc:1105
 msgid "Gizmo group type name"
-msgstr ""
+msgstr "操控器組型別名稱"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1102
 msgid "Unlink a widget group (when the persistent option is set)"
-msgstr ""
+msgstr "取消關聯部件組（設定持久選項時）"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1109
 msgid "Start progress report"
-msgstr ""
+msgstr "開始進度報告"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1110
 msgid "any value in range [0,9999]"
-msgstr ""
+msgstr "[0,9999] 範圍內的任意值"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1111
 msgid "any value in range [min+1,9998]"
-msgstr ""
+msgstr "[min+1,9998] 範圍內的任意值"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1114
 msgid "Update the progress feedback"
-msgstr ""
+msgstr "更新進度反饋"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1115
 msgid "Any value between min and max as set in progress_begin()"
-msgstr ""
+msgstr "progress_begin() 所設 min 與 max 之間的任意值"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1119
 msgid "Terminate progress report"
-msgstr ""
+msgstr "終止進度報告"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1123
 msgid ""
 "Operator popup invoke (show operator properties and execute it automatically"
 " on changes)"
-msgstr ""
+msgstr "運算子彈窗呼叫（顯示運算子屬性並在更改時自動執行）"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1130
 msgid ""
 "Operator dialog (non-autoexec popup) invoke (show operator properties and "
 "only execute it on click on OK button)"
-msgstr ""
+msgstr "運算子對話方塊（非自動執行彈窗）呼叫（顯示運算子屬性，僅在點選 OK 按鈕時執行）"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1135
 #: source/blender/makesrna/intern/rna_wm_api.cc:1167
 msgid "Optional text to show as title of the popup"
-msgstr ""
+msgstr "作為彈窗標題顯示的可選文字"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1139
 #: source/blender/makesrna/intern/rna_wm_api.cc:1174
 msgid ""
 "Optional text to show instead to the default \"OK\" confirmation button text"
-msgstr ""
+msgstr "用於替代預設 \"OK\" 確認按鈕文字的可選文字"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1145
 msgid ""
@@ -224691,196 +224609,192 @@ msgid ""
 ":class:`bpy.types.Operator.bl_property` (which must be an EnumProperty), "
 "executing it on confirmation"
 msgstr ""
+"運算子搜尋彈窗呼叫，搜尋運算子 :class:`bpy.types.Operator.bl_property` 的值（必須是 "
+"EnumProperty），確認後執行"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1153
 msgid ""
 "Operator popup invoke (only shows operator's properties, without executing "
 "it)"
-msgstr ""
+msgstr "運算子彈窗呼叫（僅顯示運算子屬性，不執行）"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1162
 msgid ""
 "Operator confirmation popup (only to let user confirm the execution, no "
 "operator properties shown)"
-msgstr ""
+msgstr "運算子確認彈窗（僅供使用者確認執行，不顯示運算子屬性）"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1170
 msgid "Optional first line of content text"
-msgstr ""
+msgstr "內容文字的可選首行"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1180
 msgid "Optional icon displayed in the dialog"
-msgstr ""
+msgstr "對話方塊中顯示的可選圖示"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1185
 msgid ""
 "Attempt to activate an button referencing an RNA property. If any other "
 "button in the screen is active, it will be deactivated"
-msgstr ""
+msgstr "嘗試啟用引用 RNA 屬性的按鈕。若螢幕上有其他按鈕處於活動狀態，將停用該按鈕"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1194
 msgid ""
 "Activation state for button. Some states are specific to certain button "
 "types; when an incompatible state is provided, the button will be activated "
 "with the 'HIGHLIGHT' state."
-msgstr ""
+msgstr "按鈕的啟用狀態。某些狀態僅適用於特定按鈕型別；提供不相容的狀態時，按鈕將以 'HIGHLIGHT' 狀態啟用。"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1203
 msgid ""
 "RNA index of the button when a single member of the referenced RNA property "
 "is accessed"
-msgstr ""
+msgstr "訪問所引用 RNA 屬性的單個成員時按鈕的 RNA 索引"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1209
 msgid ""
 "The center point of the button in window coordinates when successfully "
 "activated"
-msgstr ""
+msgstr "成功啟用時按鈕在視窗座標中的中心點"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1250
 msgid "Use the active button for positioning"
-msgstr ""
+msgstr "使用活動按鈕進行定位"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1264
 #: source/blender/makesrna/intern/rna_wm_api.cc:1451
 msgid "Active key map"
-msgstr ""
+msgstr "活動鍵位對映"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1307
 msgid "Tag for refreshing the interface after scripts have been reloaded"
-msgstr ""
+msgstr "指令碼重新載入後標記介面重新整理"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1336
 #: source/blender/makesrna/intern/rna_wm_api.cc:1428
 msgid "Test if the operator can be called or not"
-msgstr ""
+msgstr "測試運算子是否可呼叫"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1342
 msgid "Execute the operator"
-msgstr ""
+msgstr "執行運算子"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1354
 msgid "Check the operator settings, return True to signal a change to redraw"
-msgstr ""
+msgstr "檢查運算子設定，返回 True 表示有變更需重繪"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1365
-#, fuzzy
 msgid "Invoke the operator"
-msgstr "呼叫匯入操作"
+msgstr "呼叫運算子"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1379
 msgid "Modal operator function"
-msgstr ""
+msgstr "模態運算子函式"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1394
 #: source/blender/makesrna/intern/rna_wm_api.cc:1434
 msgid "Draw function for the operator"
-msgstr ""
+msgstr "運算子的繪製函式"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1399
 msgid "Called when the operator is canceled"
-msgstr ""
+msgstr "運算子被取消時呼叫"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1404
 msgid "Compute a description string that depends on parameters"
-msgstr ""
+msgstr "計算依賴於引數的描述字串"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1492
 #: source/blender/makesrna/intern/rna_wm_api.cc:1519
 msgid "When set, accept key-repeat events"
-msgstr ""
+msgstr "設定後接受重複鍵事件"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1493
 msgid ""
 "Force item to be added at start (not end) of key map so that it doesn't get "
 "blocked by an existing key map item"
-msgstr ""
+msgstr "強制將條目新增到鍵位對映開頭（而非末尾），以免被已有的鍵位對映條目阻擋"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1532
 #: source/blender/makesrna/intern/rna_xr.cc:1935
 msgid "Item to use as a reference"
-msgstr ""
+msgstr "用作參考的條目"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1574
 msgid "The matching keymap"
-msgstr ""
+msgstr "匹配的鍵位對映"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1579
 msgid "The matching keymap item"
-msgstr ""
+msgstr "匹配的鍵位對映條目"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1584
 msgid ""
 "The keymap item from this keymap which matches the keymap item from the "
 "arguments passed in"
-msgstr ""
+msgstr "此鍵位對映中與傳入引數的鍵位對映條目相匹配的條目"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1595
 msgid "Event to match against"
-msgstr ""
+msgstr "要匹配的事件"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1603
 msgid ""
 "Ensure the keymap exists. This will return the one with the given name/space"
 " type/region type, or create a new one if it does not exist yet."
-msgstr ""
+msgstr "確保鍵位對映存在。將返回具有給定名稱/空間型別/區塊型別的鍵位對映，若尚不存在則新建一個。"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1617
 msgid ""
 "Keymap for modal operators. Modal keymaps are not supported for "
 ":class:`KeyConfigs.addons`."
-msgstr ""
+msgstr "模態運算子的鍵位對映。:class:`KeyConfigs.addons` 不支援模態鍵位對映。"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1620
 msgid "Keymap for active tools"
-msgstr ""
+msgstr "活動工具的鍵位對映"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1624
-#, fuzzy
 msgid "Added key map"
-msgstr "新增鍵位對映條目"
+msgstr "已新增的鍵位對映"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1633
-#, fuzzy
 msgid "Removed key map"
-msgstr "移除鍵位對映條目"
+msgstr "已移除的鍵位對映"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1639
-#, fuzzy
 msgid "Remove all keymaps."
-msgstr "移除所有形態鍵"
+msgstr "移除所有鍵位對映。"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1654
 #: source/blender/makesrna/intern/rna_wm_api.cc:1666
 #: source/blender/makesrna/intern/rna_wm_api.cc:1674
 msgid "Corresponding key map"
-msgstr ""
+msgstr "對應的鍵位對映"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1661
 msgid "The key map for comparison"
-msgstr ""
+msgstr "用於比較的鍵位對映"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1685
-#, fuzzy
 msgid "Added key configuration"
-msgstr "外掛按鍵配置"
+msgstr "已新增的按鍵配置"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1696
-#, fuzzy
 msgid "Removed key configuration"
-msgstr "移除鍵位對映配置"
+msgstr "已移除的按鍵配置"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1720
 msgid ""
 "Operator properties are kept to allow the operators to be registered again "
 "in the future"
-msgstr ""
+msgstr "保留運算子屬性，以便日後再次註冊運算子"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1731
 msgid ""
 "Inform the asset system that the asset library at the given URL is being "
 "loaded."
-msgstr ""
+msgstr "通知資產系統給定 URL 的資產庫正在載入。"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1736
 #: source/blender/makesrna/intern/rna_wm_api.cc:1756
@@ -224891,7 +224805,7 @@ msgstr ""
 #: source/blender/makesrna/intern/rna_wm_api.cc:1870
 #: source/blender/makesrna/intern/rna_wm_api.cc:1881
 msgid "The URL identifying the asset library being loaded"
-msgstr ""
+msgstr "標識正在載入的資產庫的 URL"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1740
 msgid ""
@@ -224899,12 +224813,14 @@ msgid ""
 "considered cancelled, if no further status reporting is done (e.g. by "
 "repeated calls to `asset_library_status_ping_still_loading()`)."
 msgstr ""
+"若不再繼續上報狀態（如重複呼叫 "
+"`asset_library_status_ping_still_loading()`），資產庫載入被視為取消前的最長秒數。"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1750
 msgid ""
 "Inform the asset system that the loading is still ongoing. Call this "
 "regularly to prevent the loading status to timeout."
-msgstr ""
+msgstr "通知資產系統載入仍在進行。需定期呼叫以免載入狀態超時。"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1761
 msgid ""
@@ -224912,92 +224828,94 @@ msgid ""
 " asset-listing.json, blender_assets.cats.txt) are in place and ready to be "
 "loaded"
 msgstr ""
+"通知資產系統資產的元檔案（_asset-library-meta.json、asset-"
+"listing.json、blender_assets.cats.txt）已就位並可載入"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1772
 msgid "Inform the asset system that new content"
-msgstr ""
+msgstr "通知資產系統有新內容"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1780
 msgid ""
 "Inform the asset system that a new preview is available and ready for "
 "display"
-msgstr ""
+msgstr "通知資產系統有新預覽可供顯示"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1785
 msgid ""
 "The full path (not URL!) pointing to the asset preview that should be "
 "available now"
-msgstr ""
+msgstr "指向當前應已可用的資產預覽的完整路徑（非 URL!）"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1791
 msgid "Inform the asset system about the current progress of an asset file."
-msgstr ""
+msgstr "通知資產系統某個資產檔案的當前進度。"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1795
 #: source/blender/makesrna/intern/rna_wm_api.cc:1827
 #: source/blender/makesrna/intern/rna_wm_api.cc:1847
 msgid "The absolute URL this file was downloaded from"
-msgstr ""
+msgstr "此檔案下載來源的絕對 URL"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1799
 msgid ""
 "The high 31 bits of the number of bytes written to disk (after uncompressing"
 " the download data, if needed)"
-msgstr ""
+msgstr "寫入磁碟的位元組數（下載資料按需解壓後）的高 31 位"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1807
 msgid ""
 "The low 31 bits of the number of bytes written to disk (after uncompressing "
 "the download data, if needed)"
-msgstr ""
+msgstr "寫入磁碟的位元組數（下載資料按需解壓後）的低 31 位"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1816
 msgid ""
 "Inform the asset system that a single asset file download has finished "
 "successfully."
-msgstr ""
+msgstr "通知資產系統單個資產檔案已成功下載完成。"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1831
 msgid "The absolute path this file was downloaded to"
-msgstr ""
+msgstr "此檔案下載到的絕對路徑"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1836
 msgid ""
 "Inform the asset system that a single asset file download has stopped "
 "because of some failure."
-msgstr ""
+msgstr "通知資產系統單個資產檔案下載因故障中止。"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1851
 msgid "The absolute path this file was supposed to be downloaded to"
-msgstr ""
+msgstr "此檔案本應下載到的絕對路徑"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1856
 msgid ""
 "Inform the asset system that there are no more pending asset file downloads "
 "for any asset library."
-msgstr ""
+msgstr "通知資產系統所有資產庫均無待下載的檔案。"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1864
 msgid ""
 "Inform the asset system that the asset library at the given URL has "
 "successfully finished loading."
-msgstr ""
+msgstr "通知資產系統給定 URL 的資產庫已成功完成載入。"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1875
 msgid ""
 "Inform the asset system that the asset library at the given URL failed "
 "loading, and should be aborted."
-msgstr ""
+msgstr "通知資產系統給定 URL 的資產庫載入失敗，應中止。"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1883
 msgid "An error message to show to users"
-msgstr ""
+msgstr "向使用者顯示的錯誤訊息"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1886
 msgid ""
 "Trigger manual re-registration of node group operators. Useful in background"
 " mode where this doesn't happen automatically."
-msgstr ""
+msgstr "手動觸發節點組運算子的重新註冊。適用於不會自動執行的後臺模式。"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:591
 msgid "GizmoType '%s' not known"
@@ -225015,54 +224933,54 @@ msgstr "%s 區域型別不支援操控器"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:985
 msgid "Add gizmo"
-msgstr ""
+msgstr "新增操控器"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:988
 msgid "Gizmo identifier"
-msgstr ""
+msgstr "操控器識別符號"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:994
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:1003
 msgid "New gizmo"
-msgstr ""
+msgstr "新操控器"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:999
 msgid "Delete gizmo"
-msgstr ""
+msgstr "刪除操控器"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:1008
 msgid "Delete all gizmos"
-msgstr ""
+msgstr "刪除所有操控器"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:1069
 msgid "Use -1 to skip this gizmo"
-msgstr ""
+msgstr "用 -1 跳過此操控器"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:1419
 msgid "Test if the gizmo group can be called or not"
-msgstr ""
+msgstr "測試操控器組是否可呼叫"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:1427
 msgid ""
 "Initialize keymaps for this gizmo group, use fallback keymap when not "
 "present"
-msgstr ""
+msgstr "初始化此操控器組的鍵位對映，不存在時使用回退鍵位對映"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:1436
 msgid "Create gizmos function for the gizmo group"
-msgstr ""
+msgstr "為操控器組建立操控器的函式"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:1441
 msgid "Refresh data (called on common state changes such as selection)"
-msgstr ""
+msgstr "重新整理資料（在選中等常見狀態變化時呼叫）"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:1446
 msgid "Run before each redraw"
-msgstr ""
+msgstr "每次重繪前執行"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:1450
 msgid "Run before invoke"
-msgstr ""
+msgstr "呼叫前執行"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.cc:157
 msgid "Operator missing srna"
@@ -225105,29 +225023,28 @@ msgstr "%s '%s'"
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.cc:223
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.cc:239
 msgid "Draw a box"
-msgstr ""
+msgstr "繪製方框"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.cc:230
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.cc:246
-#, fuzzy
 msgid "Arrow Orientation"
-msgstr "方向"
+msgstr "箭頭方向"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.cc:264
 msgid "Target property"
-msgstr ""
+msgstr "目標屬性"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.cc:277
 msgid "Operator to run when activating the gizmo (overrides property targets)"
-msgstr ""
+msgstr "啟用操控器時要執行的運算子（覆蓋屬性目標）"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.cc:280
 msgid "Target operator"
-msgstr ""
+msgstr "目標運算子"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.cc:297
 msgid "Property identifier"
-msgstr ""
+msgstr "屬性識別符號"
 
 #: source/blender/makesrna/intern/rna_workspace.cc:81
 msgid "wmOwnerID '%s' not in workspace '%s'"
@@ -225135,38 +225052,35 @@ msgstr "wmOwnerID '%s' 不位於工作區 '%s'"
 
 #: source/blender/makesrna/intern/rna_workspace.cc:278
 msgid "Add ui tag"
-msgstr ""
+msgstr "新增 UI 標籤"
 
 #: source/blender/makesrna/intern/rna_workspace.cc:281
 msgid "New name for the tag"
-msgstr ""
+msgstr "標籤的新名稱"
 
 #: source/blender/makesrna/intern/rna_workspace.cc:289
-#, fuzzy
 msgid "Remove ui tag"
-msgstr "移除複合片段"
+msgstr "移除 UI 標籤"
 
 #: source/blender/makesrna/intern/rna_workspace.cc:294
 msgid "Tag to remove"
-msgstr ""
+msgstr "要移除的標籤"
 
 #: source/blender/makesrna/intern/rna_workspace.cc:301
 msgid "Remove all tags"
-msgstr ""
+msgstr "移除所有標籤"
 
 #: source/blender/makesrna/intern/rna_workspace.cc:377
-#, fuzzy
 msgid "Object mode"
 msgstr "物體模式"
 
 #: source/blender/makesrna/intern/rna_workspace.cc:388
 msgid "Image space mode"
-msgstr ""
+msgstr "影象空間模式"
 
 #: source/blender/makesrna/intern/rna_workspace.cc:405
-#, fuzzy
 msgid "Sequencer view type"
-msgstr "序列編輯器效果型別"
+msgstr "序列編輯器檢視型別"
 
 #: source/blender/makesrna/intern/rna_workspace_api.cc:88
 msgid "Operator '%s' not found!"
@@ -225178,19 +225092,19 @@ msgstr "未找到操控器組 '%s'!"
 
 #: source/blender/makesrna/intern/rna_workspace_api.cc:117
 msgid "Set the status bar text, typically key shortcuts for modal operators"
-msgstr ""
+msgstr "設定狀態列文字，通常為模態運算子的快捷鍵"
 
 #: source/blender/makesrna/intern/rna_workspace_api.cc:121
 msgid "New string for the status bar, None clears the text"
-msgstr ""
+msgstr "狀態列的新字串，None 則清空文字"
 
 #: source/blender/makesrna/intern/rna_workspace_api.cc:138
 msgid "Set the tool settings"
-msgstr ""
+msgstr "配置工具設定"
 
 #: source/blender/makesrna/intern/rna_workspace_api.cc:151
 msgid "Limit this tool to a specific type of brush"
-msgstr ""
+msgstr "將此工具限定為特定型別的筆刷"
 
 #: source/blender/makesrna/intern/rna_xr.cc:124
 msgid "ActionMapBinding '%s' cannot be removed from '%s'"
@@ -225205,222 +225119,213 @@ msgid "ActionMap '%s' cannot be removed"
 msgstr "無法移除動作對映 '%s'"
 
 #: source/blender/makesrna/intern/rna_xr.cc:1788
-#, fuzzy
 msgid "Added component path"
-msgstr "OpenXR 元件路徑"
+msgstr "已新增的元件路徑"
 
 #: source/blender/makesrna/intern/rna_xr.cc:1809
 msgid "The component path with the given path"
-msgstr ""
+msgstr "給定路徑的元件路徑"
 
 #: source/blender/makesrna/intern/rna_xr.cc:1825
 msgid "Replace any existing binding with the same name"
-msgstr ""
+msgstr "替換任何同名的現有繫結"
 
 #: source/blender/makesrna/intern/rna_xr.cc:1831
 #: source/blender/makesrna/intern/rna_xr.cc:1845
 msgid "Added action map binding"
-msgstr ""
+msgstr "已新增的動作對映繫結"
 
 #: source/blender/makesrna/intern/rna_xr.cc:1839
 msgid "Binding to use as a reference"
-msgstr ""
+msgstr "用作參考的繫結"
 
 #: source/blender/makesrna/intern/rna_xr.cc:1863
 msgid "The action map binding with the given name"
-msgstr ""
+msgstr "給定名稱的動作對映繫結"
 
 #: source/blender/makesrna/intern/rna_xr.cc:1884
 msgid "Added user path"
-msgstr ""
+msgstr "已新增的使用者路徑"
 
 #: source/blender/makesrna/intern/rna_xr.cc:1905
 msgid "The user path with the given path"
-msgstr ""
+msgstr "給定路徑的使用者路徑"
 
 #: source/blender/makesrna/intern/rna_xr.cc:1921
 msgid "Replace any existing item with the same name"
-msgstr ""
+msgstr "替換任何同名的現有條目"
 
 #: source/blender/makesrna/intern/rna_xr.cc:1927
 #: source/blender/makesrna/intern/rna_xr.cc:1941
 msgid "Added action map item"
-msgstr ""
+msgstr "已新增的動作對映項"
 
 #: source/blender/makesrna/intern/rna_xr.cc:1959
 msgid "The action map item with the given name"
-msgstr ""
+msgstr "給定名稱的動作對映項"
 
 #: source/blender/makesrna/intern/rna_xr.cc:1980
 msgid "Replace any existing actionmap with the same name"
-msgstr ""
+msgstr "替換任何同名的現有動作對映"
 
 #: source/blender/makesrna/intern/rna_xr.cc:1986
 #: source/blender/makesrna/intern/rna_xr.cc:2007
 msgid "Added action map"
-msgstr ""
+msgstr "已新增的動作對映"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2001
 msgid "Action map to use as a reference"
-msgstr ""
+msgstr "用作參考的動作對映"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2022
 msgid "Removed action map"
-msgstr ""
+msgstr "已移除的動作對映"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2039
 msgid "The action map with the given name"
-msgstr ""
+msgstr "給定名稱的動作對映"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2530
 msgid "Query if the VR session is currently running"
-msgstr ""
+msgstr "查詢 VR 會話當前是否正在執行"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2541
 msgid "Force resetting of position and rotation deltas"
-msgstr ""
+msgstr "強制重置位置和旋轉增量"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2545
-#, fuzzy
 msgid "Create a VR action set"
-msgstr "建立新的動作"
+msgstr "建立 VR 動作集"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2551
-#, fuzzy
 msgid "Create a VR action"
-msgstr "建立新的動作"
+msgstr "建立 VR 動作"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2562
 msgid "Create a VR action binding"
-msgstr ""
+msgstr "建立 VR 動作繫結"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2578
-#, fuzzy
 msgid "Set the active VR action set"
-msgstr "改換所使用的活動動作"
+msgstr "設定活動 VR 動作集"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2582
 #: source/blender/makesrna/intern/rna_xr.cc:2594
 #: source/blender/makesrna/intern/rna_xr.cc:2617
 #: source/blender/makesrna/intern/rna_xr.cc:2647
 #: source/blender/makesrna/intern/rna_xr.cc:2692
-#, fuzzy
 msgid "Action set name"
-msgstr "XR 動作集名稱"
+msgstr "動作集名稱"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2590
 msgid "Set the actions that determine the VR controller poses"
-msgstr ""
+msgstr "設定決定 VR 控制器姿勢的動作"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2600
 msgid "Name of the action representing the controller grips"
-msgstr ""
+msgstr "表示控制器握柄的動作名稱"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2606
 msgid "Name of the action representing the controller aims"
-msgstr ""
+msgstr "表示控制器瞄準的動作名稱"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2613
 msgid "Get the current state of a VR action"
-msgstr ""
+msgstr "獲取 VR 動作的當前狀態"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2623
 #: source/blender/makesrna/intern/rna_xr.cc:2653
 #: source/blender/makesrna/intern/rna_xr.cc:2698
-#, fuzzy
 msgid "Action name"
-msgstr "動作的最後一幀"
+msgstr "動作名稱"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2635
 msgid ""
 "Current state of the VR action. Second float value is only set for 2D vector"
 " type actions."
-msgstr ""
+msgstr "VR 動作的當前狀態。第二個浮點值僅對 2D 向量型別的動作設定。"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2643
 msgid "Apply a VR haptic action"
-msgstr ""
+msgstr "應用 VR 觸覺動作"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2659
 msgid ""
 "Optional OpenXR user path. If not set, the action will be applied to all "
 "paths."
-msgstr ""
+msgstr "可選的 OpenXR 使用者路徑。若未設定，動作將應用於所有路徑。"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2680
 msgid "Haptic amplitude, ranging from 0.0 to 1.0"
-msgstr ""
+msgstr "觸覺振幅，範圍 0.0 至 1.0"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2688
 msgid "Stop a VR haptic action"
-msgstr ""
+msgstr "停止 VR 觸覺動作"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2704
 msgid ""
 "Optional OpenXR user path. If not set, the action will be stopped for all "
 "paths."
-msgstr ""
+msgstr "可選的 OpenXR 使用者路徑。若未設定，將對所有路徑停止該動作。"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2712
 msgid "Get the last known controller grip location in world space"
-msgstr ""
+msgstr "獲取世界空間中最後已知的控制器握柄位置"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2714
 #: source/blender/makesrna/intern/rna_xr.cc:2728
 #: source/blender/makesrna/intern/rna_xr.cc:2743
 #: source/blender/makesrna/intern/rna_xr.cc:2757
-#, fuzzy
 msgid "Controller index"
-msgstr "控制器樣式"
+msgstr "控制器索引"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2717
-#, fuzzy
 msgid "Controller grip location"
-msgstr "控制器位置"
+msgstr "控制器握柄位置"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2725
 msgid ""
 "Get the last known controller grip rotation (quaternion) in world space"
-msgstr ""
+msgstr "獲取世界空間中最後已知的控制器握柄旋轉（四元數）"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2731
 msgid "Controller grip quaternion rotation"
-msgstr ""
+msgstr "控制器握柄的四元數旋轉"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2741
 msgid "Get the last known controller aim location in world space"
-msgstr ""
+msgstr "獲取世界空間中最後已知的控制器瞄準位置"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2746
-#, fuzzy
 msgid "Controller aim location"
-msgstr "控制器位置"
+msgstr "控制器瞄準位置"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2754
 msgid "Get the last known controller aim rotation (quaternion) in world space"
-msgstr ""
+msgstr "獲取世界空間中最後已知的控制器瞄準旋轉（四元數）"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2760
 msgid "Controller aim quaternion rotation"
-msgstr ""
+msgstr "控制器瞄準的四元數旋轉"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2892
 msgid "Trigger the Viewfinder flash to indicate a shot was captured"
-msgstr ""
+msgstr "觸發取景器閃光以指示已拍攝"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2896
 msgid ""
 "Blink the Viewfinder crosshair to indicate whether a focus action hit a "
 "target"
-msgstr ""
+msgstr "閃爍取景器十字線以指示對焦動作是否命中目標"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2901
 msgid "True to blink the success color, False to blink the miss color"
-msgstr ""
+msgstr "為 True 時閃爍成功色，為 False 時閃爍未命中色"
 
 #: source/blender/makesrna/intern/rna_xr.cc:2906
 msgid "Reset the Viewfinder continuous view smoothing"
-msgstr ""
+msgstr "重置取景器的連續檢視平滑"
 
 #: source/blender/modifiers/intern/MOD_armature.cc:221
 #: source/blender/modifiers/intern/MOD_grease_pencil_armature.cc:313
@@ -232589,16 +232494,15 @@ msgstr "一個場或值列表，用於確定排序順序"
 
 #: source/blender/nodes/geometry/nodes/node_geo_sound_info.cc:14
 msgid "Sound file to collect information from"
-msgstr ""
+msgstr "要從中收集資訊的聲音檔案"
 
 #: source/blender/nodes/geometry/nodes/node_geo_sound_info.cc:17
-#, fuzzy
 msgid "The duration of the sound file in seconds"
-msgstr "淡化的持續時間 (以秒為單位)"
+msgstr "聲音檔案的持續時間，單位秒"
 
 #: source/blender/nodes/geometry/nodes/node_geo_sound_info.cc:18
 msgid "The sample rate of the sound file"
-msgstr ""
+msgstr "聲音檔案的取樣率"
 
 #: source/blender/nodes/geometry/nodes/node_geo_split_to_instances.cc:31
 msgid "Geometry to split into instances"
@@ -233112,7 +233016,7 @@ msgstr "杆拉伸/剪下約束需要 \"rotation\" 屬性"
 
 #: source/blender/nodes/geometry/nodes/node_geo_xpbd_solver.cc:713
 msgid "Expected a single geometry at \"{}\""
-msgstr ""
+msgstr "\"{}\" 處應為單個幾何體"
 
 #: source/blender/nodes/geometry/nodes/node_geo_xpbd_solver.cc:3413
 msgctxt "NodeTree"
@@ -233239,40 +233143,39 @@ msgstr "檢查編號超出範圍"
 
 #: source/blender/nodes/intern/geometry_nodes_srna.cc:249
 msgid "Settings for output sockets"
-msgstr ""
+msgstr "輸出介面的設定"
 
 #: source/blender/nodes/intern/geometry_nodes_viewer_bundles.cc:19
 msgid "Meshes whose faces are drawn"
-msgstr ""
+msgstr "要繪製其面的網格"
 
 #: source/blender/nodes/intern/geometry_nodes_viewer_bundles.cc:23
 msgid "Color of the faces, evaluated on the meshes"
-msgstr ""
+msgstr "面的顏色，在網格上求值"
 
 #: source/blender/nodes/intern/geometry_nodes_viewer_bundles.cc:35
 msgid "Mesh edges and curves drawn as lines"
-msgstr ""
+msgstr "以線繪製的網格邊和曲線"
 
 #: source/blender/nodes/intern/geometry_nodes_viewer_bundles.cc:39
 msgid "Color of the lines, evaluated on the meshes and curves"
-msgstr ""
+msgstr "線的顏色，在網格和曲線上求值"
 
 #: source/blender/nodes/intern/geometry_nodes_viewer_bundles.cc:45
-#, fuzzy
 msgid "Width of the lines in pixels"
-msgstr "顏色片段的寬度，單位為畫素"
+msgstr "線的寬度，單位畫素"
 
 #: source/blender/nodes/intern/geometry_nodes_viewer_bundles.cc:58
 msgid "Meshes, curves and point clouds whose points are drawn"
-msgstr ""
+msgstr "要繪製其點的網格、曲線和點雲"
 
 #: source/blender/nodes/intern/geometry_nodes_viewer_bundles.cc:62
 msgid "Color of the points, evaluated on the point domain"
-msgstr ""
+msgstr "點的顏色，在點域上求值"
 
 #: source/blender/nodes/intern/geometry_nodes_viewer_bundles.cc:68
 msgid "Radius of the points in pixels, evaluated on the point domain"
-msgstr ""
+msgstr "點的半徑，單位畫素，在點域上求值"
 
 #: source/blender/nodes/intern/node_common.cc:96
 msgid "Missing Data-Block"
@@ -233348,7 +233251,7 @@ msgstr "{} 的層"
 
 #: source/blender/nodes/intern/node_socket.cc:1480
 msgid "Show the full editor for this input"
-msgstr ""
+msgstr "為此輸入顯示完整編輯器"
 
 #: source/blender/nodes/intern/node_util.cc:123
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:140
@@ -237219,7 +237122,7 @@ msgstr "網路"
 
 #. :src: Languages’ labels from _bl_i18n_utils/settings.py
 msgid "Uzbek - Özbek"
-msgstr ""
+msgstr "烏茲別克語 - Özbek"
 
 #. :src: Display name from OCIO config
 #. :src: Colorspace name from OCIO config
@@ -240384,14 +240287,13 @@ msgid "Substeps <1 means the process is not executed"
 msgstr "子步驟 <1 表示程序未執行"
 
 #. :src: Asset name from file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Face 3D View Overlay"
-msgstr "檢視疊加層"
+msgstr "面 3D 檢視疊加"
 
 #. :src: Asset description from file geometry_nodes_essentials.blend
 msgid ""
 "Create viewer data for a flat shaded overlay, to be used by the viewer node"
-msgstr ""
+msgstr "為平直著色疊加建立預覽器資料，供預覽器節點使用"
 
 #. :src: Socket description from node group Face 3D View Overlay, file
 #. geometry_nodes_essentials.blend
@@ -240400,12 +240302,12 @@ msgstr ""
 #. :src: Socket description from node group Point 3D View Overlay, file
 #. geometry_nodes_essentials.blend
 msgid "Color for the overlay's flat shading, including opacity"
-msgstr ""
+msgstr "疊加層平直著色的顏色，含不透明度"
 
 #. :src: Socket description from node group Face 3D View Overlay, file
 #. geometry_nodes_essentials.blend
 msgid "The faces to display"
-msgstr ""
+msgstr "要顯示的面"
 
 #. :src: Asset name from file geometry_nodes_essentials.blend
 msgid "Face Corner Angle"
@@ -240754,21 +240656,20 @@ msgid ""
 msgstr "用於比較邊線上相鄰面拐角之間差異的向量。（支援三維向量。）"
 
 #. :src: Asset name from file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Line 3D View Overlay"
-msgstr "檢視疊加層"
+msgstr "線 3D 檢視疊加"
 
 #. :src: Socket description from node group Line 3D View Overlay, file
 #. geometry_nodes_essentials.blend
 #. :src: Socket description from node group Point 3D View Overlay, file
 #. geometry_nodes_essentials.blend
 msgid "Width for loose edges and curves"
-msgstr ""
+msgstr "鬆散邊和曲線的寬度"
 
 #. :src: Socket description from node group Line 3D View Overlay, file
 #. geometry_nodes_essentials.blend
 msgid "The lines to display"
-msgstr ""
+msgstr "要顯示的線"
 
 #. :src: Asset name from file geometry_nodes_essentials.blend
 msgid "Normal Selection"
@@ -240797,12 +240698,12 @@ msgstr "選擇時可包含的法線與目標的最大角度"
 
 #. :src: Asset name from file geometry_nodes_essentials.blend
 msgid "Point 3D View Overlay"
-msgstr ""
+msgstr "點 3D 檢視疊加"
 
 #. :src: Socket description from node group Point 3D View Overlay, file
 #. geometry_nodes_essentials.blend
 msgid "The points to display"
-msgstr ""
+msgstr "要顯示的點"
 
 #. :src: Asset description from file geometry_nodes_essentials.blend
 msgid "Returns a uniformly distributed random rotation"
