@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6bf655861a99')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 00:00+0000\n"
-"PO-Revision-Date: 2026-12-22 19:30+0000\n"
+"PO-Revision-Date: 2026-12-23 03:10+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -175674,7 +175674,7 @@ msgstr "曲線雕刻"
 
 #. :src: bpy.types.ToolSettings.custom_bevel_profile_preset
 msgid "Curve Profile Widget"
-msgstr "曲線輪廓小部件"
+msgstr "曲線輪廓部件"
 
 #. :src: bpy.types.ToolSettings.custom_bevel_profile_preset
 #: source/blender/makesrna/intern/rna_scene.cc:4645
@@ -186889,7 +186889,7 @@ msgstr "編碼範例為 Python"
 #: scripts/addons_core/rigify/ui.py:970
 msgctxt "Operator"
 msgid "Encode Mesh Widget to Python"
-msgstr "編碼網格小部件為 Python"
+msgstr "編碼網格部件為 Python"
 
 #: scripts/addons_core/rigify/ui.py:1019
 msgctxt "Operator"
@@ -220249,7 +220249,7 @@ msgstr "高度縮放係數"
 msgid ""
 "Compute the coordinate (and scale for ortho cameras) given object should be "
 "to 'see' all given coordinates"
-msgstr "計算給定物體要「看到」所有給定座標時應處的位置（以及正交攝像機的縮放）"
+msgstr "計算給定物體要 “看到” 所有給定座標時應處的位置（以及正交攝像機的縮放）"
 
 #: source/blender/makesrna/intern/rna_object_api.cc:1025
 msgid "Coordinates to fit in"
@@ -222232,7 +222232,7 @@ msgstr "清除文字塊"
 #: source/blender/makesrna/intern/rna_text_api.cc:75
 msgid ""
 "write text at the cursor location and advance to the end of the text block"
-msgstr "在遊標位置寫入文字並前進到文字塊末尾"
+msgstr "在游標位置寫入文字並將游標推至文字塊末尾"
 
 #: source/blender/makesrna/intern/rna_text_api.cc:78
 msgid "New text for this data-block"
@@ -222252,11 +222252,11 @@ msgstr "按行與字元編號設定選區範圍"
 
 #: source/blender/makesrna/intern/rna_text_api.cc:105
 msgid "Set cursor by line and (optionally) character index"
-msgstr "按行與（可選）字元編號設定遊標"
+msgstr "按行與（可選）字元編號設定游標"
 
 #: source/blender/makesrna/intern/rna_text_api.cc:108
 msgid "Select when moving the cursor"
-msgstr "移動遊標時選中"
+msgstr "移動游標時選中"
 
 #: source/blender/makesrna/intern/rna_texture_api.cc:49
 msgid "Evaluate the texture at the given coordinate and returns the result"
@@ -222577,7 +222577,7 @@ msgstr "擁有面板中所顯示資料的 ID（如有）"
 msgid ""
 "The context in which the panel belongs to. (TODO: explain the possible "
 "combinations bl_context/bl_region_type/bl_space_type)"
-msgstr "面板所屬的上下文。（TODO：說明 bl_context/bl_region_type/bl_space_type 的可能組合）"
+msgstr "面板所屬的上下文。（待完成：說明 bl_context/bl_region_type/bl_space_type 的可能組合）"
 
 #: source/blender/makesrna/intern/rna_ui.cc:1990
 msgid "Options for this panel type"
@@ -223167,7 +223167,7 @@ msgstr "條目。在佈局中放置按鈕以呼叫運算子。"
 #: source/blender/makesrna/intern/rna_ui_api.cc:1898
 #: source/blender/makesrna/intern/rna_ui_api.cc:1908
 msgid "Identifier of property in operator"
-msgstr "operator 中屬性的識別符號"
+msgstr "運算子中屬性的識別符號"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1920
 msgid "Item. Displays text and/or icon in the layout."
@@ -223329,7 +223329,7 @@ msgid ""
 "Define a file or directory path text widget, with a button to its right to "
 "open a filebrowser. Only for String properties with a Filepath or Dirpath "
 "subtype."
-msgstr "定義檔案或目錄路徑的文字小部件，其右側帶有開啟檔案瀏覽器的按鈕。僅適用於 Filepath 或 Dirpath 子型別的字串屬性。"
+msgstr "定義檔案或目錄路徑的文字部件，其右側帶有開啟檔案瀏覽器的按鈕。僅適用於 Filepath 或 Dirpath 子型別的字串屬性。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2181
 msgid ""
@@ -223345,13 +223345,13 @@ msgstr "設定後控制檔案瀏覽器中顯示哪些副檔名，僅適用於 Fi
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2194
 msgid "Placeholder text to display in the text widget when no path is set"
-msgstr "未設定路徑時在文字小部件中顯示的佔位文字"
+msgstr "未設定路徑時在文字部件中顯示的佔位文字"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2198
 msgid ""
 "Edit the parent directory and the file or directory name in separate text "
 "widgets"
-msgstr "在獨立的文字小部件中編輯父目錄與檔案或目錄名稱"
+msgstr "在獨立的文字部件中編輯父目錄與檔案或目錄名稱"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2214
 msgid "ID-block from which path is evaluated from"
@@ -223418,11 +223418,11 @@ msgstr "紋理槽"
 msgid ""
 "Identifier of this preview widget, if not set the ID type will be used (i.e."
 " all previews of materials without explicit ID will have the same size...)."
-msgstr "此預覽小部件的識別符號，未設定時使用 ID 型別（即所有未顯式指定 ID 的材質預覽都具有相同尺寸……）。"
+msgstr "此預覽部件的識別符號，未設定時使用 ID 型別（即所有未顯式指定 ID 的材質預覽都具有相同尺寸……）。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2286
 msgid "Item. A curve mapping widget used for e.g falloff curves for lights."
-msgstr "條目。用於燈光衰減曲線等的曲線對映小部件。"
+msgstr "條目。用於燈光衰減曲線等的曲線對映部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2290
 msgid "Type of curves to display"
@@ -223454,7 +223454,7 @@ msgstr "用於自定義輪廓的輪廓路徑編輯器"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2303
 msgid "Item. A color ramp widget."
-msgstr "條目。顏色漸變小部件。"
+msgstr "條目。顏色漸變部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2308
 msgid "Display a large icon"
@@ -223482,19 +223482,19 @@ msgstr "按按鈕尺寸縮放彈窗圖示大小"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2335
 msgid "Item. A histogram widget to analyze image data."
-msgstr "條目。用於分析影象資料的直方圖小部件。"
+msgstr "條目。用於分析影象資料的直方圖部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2339
 msgid "Item. A waveform widget to analyze image data."
-msgstr "條目。用於分析影象資料的波形小部件。"
+msgstr "條目。用於分析影象資料的波形部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2343
 msgid "Item. A vectorscope widget to analyze image data."
-msgstr "條目。用於分析影象資料的向量示波器小部件。"
+msgstr "條目。用於分析影象資料的向量示波器部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2361
 msgid "Item. A color wheel widget to pick colors."
-msgstr "條目。用於拾取顏色的色輪小部件。"
+msgstr "條目。用於拾取顏色的色輪部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2365
 msgid "Display the value slider to the right of the color wheel"
@@ -223566,11 +223566,11 @@ msgstr "條目。用於選擇影片剪輯及其源路徑的使用者介面。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2443
 msgid "Item. A movie-track widget to preview tracking image."
-msgstr "條目。用於預覽追蹤影象的影片軌跡小部件。"
+msgstr "條目。用於預覽追蹤影象的影片軌跡部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2447
 msgid "Item. A widget to control single marker settings."
-msgstr "條目。用於控制單個標記設定的小部件。"
+msgstr "條目。用於控制單個標記設定的部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2464
 msgid "Item. Movie clip information data."
@@ -223578,7 +223578,7 @@ msgstr "條目。影片剪輯資訊資料。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2474
 msgid "Item. A list widget to display data, e.g. vertexgroups."
-msgstr "條目。用於顯示資料的列表小部件，例如頂點組。"
+msgstr "條目。用於顯示資料的列表部件，例如頂點組。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2477
 msgid "Identifier of the list type to use"
@@ -223593,7 +223593,7 @@ msgid ""
 "\"OBJECT_UL_vgroups\", and list_id is not set by the script, then bl_idname "
 "= \"OBJECT_UL_vgroups\")"
 msgstr ""
-"此列表小部件的識別符號。用於區分不同的列表小部件。使用預設 \"\" 類時必填。若此項不是空字串，uilist 將獲得自定義 ID；否則採用定義該 "
+"此列表部件的識別符號。用於區分不同的列表部件。使用預設 \"\" 類時必填。若此項不是空字串，uilist 將獲得自定義 ID；否則採用定義該 "
 "uilist 的類名（例如類名為 \"OBJECT_UL_vgroups\"，且指令碼未設定 list_id 時，則 bl_idname = "
 "\"OBJECT_UL_vgroups\"）"
 
@@ -223638,7 +223638,7 @@ msgstr "要使用的佈局型別"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2536
 msgid "Number of items to display per row, for GRID layout"
-msgstr "GRID 佈局下每行顯示的條目數"
+msgstr "柵格佈局下每行顯示的條目數"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2544
 msgid "Display items in reverse order by default"
@@ -223684,15 +223684,15 @@ msgstr "條目。在彈出選單中顯示展開的屬性"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2654
 msgid "Item. A widget to control input color space settings."
-msgstr "條目。用於控制輸入色彩空間設定的小部件。"
+msgstr "條目。用於控制輸入色彩空間設定的部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2659
 msgid "Item. A widget to control color managed view settings."
-msgstr "條目。用於控制色彩管理檢視設定的小部件。"
+msgstr "條目。用於控制色彩管理檢視設定的部件。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2664
 msgid "Show widgets to control global color management settings"
-msgstr "顯示用於控制全域性色彩管理設定的小部件"
+msgstr "顯示用於控制全域性色彩管理設定的部件"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2669
 msgid "Node Socket Icon"
@@ -223923,7 +223923,7 @@ msgid ""
 "Check if this asset library can be used, this matches \"enabled\" except "
 "asset libraries defined by extensions also require their repository to be "
 "enabled"
-msgstr "檢查此資產庫是否可用；此值與「已啟用」一致，但由擴充套件定義的資產庫還要求其儲存庫也已啟用"
+msgstr "檢查此資產庫是否可用；此值與 “已啟用” 一致，但由擴充套件定義的資產庫還要求其儲存庫也已啟用"
 
 #: source/blender/makesrna/intern/rna_userdef.cc:6976
 msgid "Add a new Python script directory"
