@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6bf655861a99')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 00:00+0000\n"
-"PO-Revision-Date: 2026-12-23 03:10+0000\n"
+"PO-Revision-Date: 2026-12-23 18:20+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -221266,13 +221266,13 @@ msgstr "硬最大值，賦值高於此值時會靜默改為該最大值"
 msgid ""
 "Soft minimum (>= hard_min), user cannot drag widgets below this value in the"
 " UI"
-msgstr "軟最小值（>= hard_min），使用者無法在介面中將控制元件拖至低於此值"
+msgstr "軟最小值（>= hard_min），使用者無法在介面中將部件拖至低於此值"
 
 #: source/blender/makesrna/intern/rna_rna.cc:3732
 msgid ""
 "Soft maximum (<= hard_max), user cannot drag widgets above this value in the"
 " UI"
-msgstr "軟最大值（<= hard_max），使用者無法在介面中將控制元件拖至高於此值"
+msgstr "軟最大值（<= hard_max），使用者無法在介面中將部件拖至高於此值"
 
 #: source/blender/makesrna/intern/rna_rna.cc:3742
 msgid "Step size used by number buttons, for floats 1/100th of the step size"
@@ -223023,7 +223023,7 @@ msgid ""
 "Exposes an RNA string property in the layout using a text-box widget with "
 "multi-line support. Text-box state will be stored in the current context "
 "region."
-msgstr "在佈局中使用支援多行的文字框控制元件展示 RNA 字串屬性。文字框狀態將儲存在當前上下文區塊中。"
+msgstr "在佈局中使用支援多行的文字框部件展示 RNA 字串屬性。文字框狀態將儲存在當前上下文區塊中。"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1711
 #: source/blender/makesrna/intern/rna_ui_api.cc:1729
@@ -223035,7 +223035,7 @@ msgstr "為空時描述預期值的提示"
 msgid ""
 "Exposes an RNA string property in the layout using a text-box widget with "
 "multi-line support"
-msgstr "在佈局中使用支援多行的文字框控制元件展示 RNA 字串屬性"
+msgstr "在佈局中使用支援多行的文字框部件展示 RNA 字串屬性"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1723
 msgid "Pointer to a pre-allocated text-box state storage (builtin)"
@@ -223052,13 +223052,13 @@ msgstr "展開按鈕以顯示更多細節"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1741
 msgid "Use slider widget for numeric values"
-msgstr "對數值使用滑塊控制元件"
+msgstr "對數值使用滑塊部件"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1744
 msgid ""
 "Use toggle widget for boolean values, or a checkbox when disabled (the "
 "default is -1 which uses toggle only when an icon is displayed)"
-msgstr "對布林值使用切換控制元件，禁用時使用核取方塊（預設 -1，僅當顯示圖示時使用切換控制元件）"
+msgstr "對布林值使用切換部件，禁用時使用核取方塊（預設 -1，僅當顯示圖示時使用切換控制元件）"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:1750
 #: source/blender/makesrna/intern/rna_ui_api.cc:1900
@@ -224845,7 +224845,7 @@ msgstr "通知資產系統有新預覽可供顯示"
 msgid ""
 "The full path (not URL!) pointing to the asset preview that should be "
 "available now"
-msgstr "指向當前應已可用的資產預覽的完整路徑（非 URL!）"
+msgstr "指向當前應已可用的資產預覽的完整路徑（非 URL！）"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:1791
 msgid "Inform the asset system about the current progress of an asset file."
