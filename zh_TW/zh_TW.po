@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6bf655861a99')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 00:00+0000\n"
-"PO-Revision-Date: 2026-12-23 18:20+0000\n"
+"PO-Revision-Date: 2026-12-24 09:33+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -58150,7 +58150,7 @@ msgstr "聲音檔案已被解碼並載入記憶體"
 msgid ""
 "If the file contains multiple audio channels they are rendered to a single "
 "one"
-msgstr "如果檔案包含多條音軌, 將算繪為單一整體"
+msgstr "如果檔案包含多個聲道, 將算繪為單一整體"
 
 #. :src: bpy.types.Speaker
 #: source/blender/makesrna/intern/rna_speaker.cc:48
@@ -61547,12 +61547,12 @@ msgstr "通道 ID"
 #. :src: bpy.types.ImagePass.channel_ids
 #: source/blender/makesrna/intern/rna_image.cc:1260
 msgid "Per-channel identifiers of the pass"
-msgstr "該通道各通道的識別符號"
+msgstr "該算繪通道各通道的識別符號"
 
 #. :src: bpy.types.ImagePass.channels
 #: source/blender/makesrna/intern/rna_image.cc:1254
 msgid "Number of channels in the pass"
-msgstr "該通道的通道數"
+msgstr "該算繪通道的通道數"
 
 #. :src: bpy.types.ImagePass.name
 #: source/blender/makesrna/intern/rna_image.cc:1247
@@ -81905,7 +81905,7 @@ msgstr "用於追蹤的鏡頭追蹤軌跡資料"
 #. :src: bpy.types.MovieTrackingPlaneTrack.image
 #: source/blender/makesrna/intern/rna_tracking.cc:1954
 msgid "Image displayed in the track during editing in clip editor"
-msgstr "在剪輯編輯器中編輯時顯示在軌道中的影象"
+msgstr "在剪輯編輯器中編輯時顯示在軌跡中的影象"
 
 #. :src: bpy.types.MovieTrackingPlaneTrack.image_opacity
 msgid "Image Opacity"
@@ -105668,7 +105668,7 @@ msgstr "擴充套件選擇而不是清除現有的選擇"
 #. :src: bpy.types.CLIP_OT_dopesheet_select_channel.location
 #: source/blender/editors/space_clip/clip_dopesheet_ops.cc:138
 msgid "Mouse location to select channel"
-msgstr "用於選擇軌跡的滑鼠指標位置"
+msgstr "用於選擇通道的滑鼠指標位置"
 
 #. :src: bpy.types.CLIP_OT_filter_tracks.track_threshold
 msgid "Track Threshold"
@@ -110262,7 +110262,7 @@ msgstr "匯出動畫的模式"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_animation_mode:'ACTIONS'
 msgid "Export actions (actives and on NLA tracks) as separate animations"
-msgstr "將動作（活動的和NLA軌跡上的動作）匯出為單獨的動畫"
+msgstr "將動作（活動的和NLA軌道上的動作）匯出為單獨的動畫"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_animation_mode:'ACTIVE_ACTIONS'
 msgid "Active actions merged"
@@ -122938,7 +122938,7 @@ msgstr "下移片段"
 
 #. :src: bpy.types.NLA_OT_move_down
 msgid "Move selected strips down a track if there's room"
-msgstr "若空間允許, 則將所選片段下移"
+msgstr "若空間允許, 將所選片段下移一個軌道"
 
 #. :src: bpy.types.NLA_OT_move_up
 msgctxt "Operator"
@@ -122947,7 +122947,7 @@ msgstr "上移片段"
 
 #. :src: bpy.types.NLA_OT_move_up
 msgid "Move selected strips up a track if there's room"
-msgstr "若空間允許, 則將所選片段上移"
+msgstr "若空間允許, 將所選片段上移一個軌道"
 
 #. :src: bpy.types.NLA_OT_mute_toggle
 msgctxt "Operator"
@@ -123022,7 +123022,7 @@ msgstr "交換片段"
 
 #. :src: bpy.types.NLA_OT_swap
 msgid "Swap order of selected strips within tracks"
-msgstr "交換選擇片段的通道順序"
+msgstr "交換所選片段的軌道順序"
 
 #. :src: bpy.types.NLA_OT_tracks_add
 msgctxt "Operator"
@@ -128911,7 +128911,7 @@ msgstr "建立追蹤"
 #. :src: bpy.types.OBJECT_OT_track_set
 msgid ""
 "Make the object track another object, using various methods/constraints"
-msgstr "使物體跟隨另外一個物體，使用各種方法/約束"
+msgstr "使物體追蹤另外一個物體，使用各種方法/約束"
 
 #. :src: bpy.types.OBJECT_OT_track_set.type:'TRACKTO'
 msgid "Track to Constraint"
@@ -139295,12 +139295,12 @@ msgstr "取樣率, 單位為樣本/秒"
 
 #. :src: bpy.types.SOUND_OT_mixdown.split_channels
 msgid "Split channels"
-msgstr "分離音軌"
+msgstr "分離聲道"
 
 #. :src: bpy.types.SOUND_OT_mixdown.split_channels
 #: source/blender/editors/sound/sound_ops.cc:875
 msgid "Each channel will be rendered into a mono file"
-msgstr "各條音軌將被算繪為單聲道檔案"
+msgstr "每個聲道將被算繪為單聲道檔案"
 
 #. :src: bpy.types.SOUND_OT_open
 msgctxt "Operator"
@@ -155960,13 +155960,13 @@ msgstr "場景算繪將沒有任何抗鋸齒"
 #. :src: bpy.types.SceneDisplay.render_aa:'FXAA'
 #. :src: bpy.types.SceneDisplay.viewport_aa:'FXAA'
 msgid "Single Pass Anti-Aliasing"
-msgstr "單通道抗鋸齒"
+msgstr "單遍抗鋸齒"
 
 #. :src: bpy.types.PreferencesSystem.viewport_aa:'FXAA'
 #. :src: bpy.types.SceneDisplay.render_aa:'FXAA'
 #. :src: bpy.types.SceneDisplay.viewport_aa:'FXAA'
 msgid "Scene will be rendered using a single pass anti-aliasing method (FXAA)"
-msgstr "場景將使用單通道抗鋸齒方法 (FXAA) 算繪"
+msgstr "場景將使用單遍抗鋸齒方法 (FXAA) 算繪"
 
 #. :src: bpy.types.PreferencesSystem.viewport_aa:'5'
 #. :src: bpy.types.SceneDisplay.render_aa:'5'
@@ -176333,7 +176333,7 @@ msgstr "分層"
 msgid ""
 "Add a new NLA Track + Strip for every loop/pass made over the animation to "
 "allow non-destructive tweaking"
-msgstr "新增一個新的NLA片段 + 允許每一個迴圈和通道執行非破壞性微調"
+msgstr "動畫每迴圈一遍，就新建一條 NLA 軌道與片段，以便進行非破壞性微調"
 
 #. :src: bpy.types.ToolSettings.use_snap
 #: source/blender/makesrna/intern/rna_scene.cc:3913
@@ -198064,7 +198064,7 @@ msgstr "未寫入，無法載入通道 \"%s\""
 
 #: source/blender/blenkernel/intern/image_save.cc:1377
 msgid "Skipped pass \"%s\" with mismatched size or channels"
-msgstr "跳過尺寸或通道數不匹配的通道 \"%s\""
+msgstr "跳過尺寸或通道數不匹配的算繪通道 \"%s\""
 
 #: source/blender/blenkernel/intern/image_save.cc:1552
 msgid "Render error (%s) cannot save: '%s'"
@@ -220881,7 +220881,7 @@ msgstr "向算繪層新增通道"
 
 #: source/blender/makesrna/intern/rna_render.cc:772
 msgid "Name of the Pass, without view or channel tag"
-msgstr "通道的名稱，不含檢視或通道標記"
+msgstr "算繪通道的名稱，不含檢視或通道標記"
 
 #: source/blender/makesrna/intern/rna_render.cc:777
 msgid "Channel names, one character per channel"
@@ -235331,11 +235331,11 @@ msgstr "讀取算繪結果：預期的通道 \"%s.%s\" 未找到"
 
 #: source/blender/render/intern/render_result.cc:969
 msgid "Reading render result: pass \"%s.%s\" has no buffer, skipping"
-msgstr "讀取算繪結果：通道 \"%s.%s\" 沒有緩衝區，跳過"
+msgstr "讀取算繪結果：算繪通道 \"%s.%s\" 沒有緩衝區，跳過"
 
 #: source/blender/render/intern/render_result.cc:980
 msgid "Reading render result: pass \"%s.%s\" has %d channels, expected %d"
-msgstr "讀取算繪結果：通道 \"%s.%s\" 有 %d 個通道，預期為 %d 個"
+msgstr "讀取算繪結果：算繪通道 \"%s.%s\" 有 %d 個通道，預期為 %d 個"
 
 #: source/blender/sequencer/intern/cache/thumbnail_cache.cc:426
 msgid "Generating strip thumbnails..."
