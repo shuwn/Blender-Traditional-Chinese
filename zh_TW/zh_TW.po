@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6bf655861a99')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 00:00+0000\n"
-"PO-Revision-Date: 2026-12-25 11:30+0000\n"
+"PO-Revision-Date: 2026-12-26 17:29+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -55723,7 +55723,7 @@ msgstr "隨機程度，不穩定的粒子移動"
 #. :src: bpy.types.ParticleSettings.child_length
 #: source/blender/makesrna/intern/rna_particle.cc:3242
 msgid "Length of child paths"
-msgstr "子粒子軌跡長度"
+msgstr "子粒子路徑長度"
 
 #. :src: bpy.types.ParticleSettings.child_length_threshold
 #: source/blender/makesrna/intern/rna_particle.cc:3249
@@ -57026,7 +57026,7 @@ msgstr "適配算繪"
 #. :src: bpy.types.ParticleSettings.use_render_adaptive
 #: source/blender/makesrna/intern/rna_particle.cc:2540
 msgid "Display steps of the particle path"
-msgstr "顯示粒子軌跡的步長"
+msgstr "顯示粒子路徑的步長"
 
 #. :src: bpy.types.ParticleSettings.use_rotation_instance
 #: source/blender/makesrna/intern/rna_particle.cc:2526
@@ -166901,7 +166901,7 @@ msgstr "路徑長度"
 #. :src: bpy.types.SpaceClipEditor.path_length
 #: source/blender/makesrna/intern/rna_space.cc:9294
 msgid "Length of displaying path, in frames"
-msgstr "逐幀顯示軌跡長度"
+msgstr "逐幀顯示路徑長度"
 
 #. :src: bpy.types.SpaceClipEditor.pivot_point
 #. :src: bpy.types.SpaceGraphEditor.pivot_point
@@ -168100,7 +168100,7 @@ msgstr "顯示自身標記"
 msgid ""
 "Show action-local markers on the strips, useful when synchronizing timing "
 "across strips"
-msgstr "在片段上顯示動作區域性標記，在跨軌道同步時間時非常有用"
+msgstr "在片段上顯示動作區域性標記，在跨片段同步時間時非常有用"
 
 #. :src: bpy.types.SpaceNLA.show_strip_curves
 msgid "Show Control F-Curves"
@@ -210426,7 +210426,7 @@ msgid ""
 "Cannot unlink object '%s'. It's not clear which collection or scene it "
 "should be unlinked from, there's no collection or scene as parent in the "
 "Outliner tree"
-msgstr "無法取消關聯物體 '%s'。無法確定應將其從哪個集合或場景中解除關聯，因為大綱樹中沒有作為其父節點的集合或場景"
+msgstr "無法取消關聯物體 '%s'。無法確定應將其從哪個集合或場景中解除關聯，因為大綱樹中沒有作為其父級的集合或場景"
 
 #: source/blender/editors/space_outliner/outliner_tools.cc:466
 msgid "Cannot unlink object '%s' parented to another linked object '%s'"
