@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6bf655861a99')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 00:00+0000\n"
-"PO-Revision-Date: 2026-12-27 03:29+0000\n"
+"PO-Revision-Date: 2026-12-27 11:29+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -100159,7 +100159,7 @@ msgstr "將所選關鍵影格吸附到當前幀位置"
 #. :src: bpy.types.GRAPH_OT_snap.type:'NEAREST_FRAME'
 #. :src: bpy.types.NLA_OT_snap.type:'NEAREST_FRAME'
 msgid "Selection to Nearest Frame"
-msgstr "選中項 -> 最近幀"
+msgstr "選中項 -> 最近的幀"
 
 #. :src: bpy.types.ACTION_OT_snap.type:'NEAREST_FRAME'
 #. :src: bpy.types.GRAPH_OT_snap.type:'NEAREST_FRAME'
@@ -183676,12 +183676,12 @@ msgstr "手勢動作 - 區域縮放"
 #. :src: KM_HIERARCHY.EMPTY:'IN'
 msgctxt "WindowManager"
 msgid "In"
-msgstr "入"
+msgstr "放大"
 
 #. :src: KM_HIERARCHY.EMPTY:'OUT'
 msgctxt "WindowManager"
 msgid "Out"
-msgstr "出"
+msgstr "縮小"
 
 #. :src: KM_HIERARCHY.EMPTY
 msgctxt "WindowManager"
