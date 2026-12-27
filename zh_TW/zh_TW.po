@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6bf655861a99')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 00:00+0000\n"
-"PO-Revision-Date: 2026-12-26 17:29+0000\n"
+"PO-Revision-Date: 2026-12-27 03:29+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -25653,7 +25653,7 @@ msgstr "追蹤"
 #. :src: bpy.types.FollowTrackConstraint.track
 #: source/blender/makesrna/intern/rna_constraint.cc:3562
 msgid "Movie tracking track to follow"
-msgstr "用於跟隨影片追蹤軌"
+msgstr "用於跟隨影片追蹤軌跡"
 
 #. :src: bpy.types.FollowTrackConstraint.use_3d_position
 msgid "3D Position"
@@ -81759,7 +81759,7 @@ msgstr "影片追蹤標記"
 #. :src: bpy.types.MovieTrackingMarkers
 #: source/blender/makesrna/intern/rna_tracking.cc:1501
 msgid "Collection of markers for movie tracking track"
-msgstr "用於影片追蹤路徑的標記集合"
+msgstr "用於影片追蹤軌跡的標記集合"
 
 #. :src: bpy.types.MovieTrackingObject
 msgid "Movie tracking object data"
@@ -165227,7 +165227,7 @@ msgstr "YCbCr (JPEG)"
 msgid ""
 "Alternate script path, matching the default layout with sub-directories: "
 "startup, add-ons, modules, and presets (requires restart)"
-msgstr "備用指令碼路徑，匹配預設佈局與子路徑：`startup`、`addons`、`modules` 和 `presets` (需要重新啟動)"
+msgstr "備用指令碼路徑，匹配預設佈局與子目錄：`startup`、`addons`、`modules` 和 `presets` (需要重新啟動)"
 
 #. :src: bpy.types.ScriptDirectory.name
 #: source/blender/makesrna/intern/rna_userdef.cc:6938
@@ -165236,7 +165236,7 @@ msgstr "Python指令碼目錄的識別符號"
 
 #. :src: bpy.types.ScriptDirectoryCollection
 msgid "Python Scripts Directories"
-msgstr "Python 指令碼路徑"
+msgstr "Python 指令碼目錄"
 
 #. :src: bpy.types.SequenceEditor
 #: source/blender/makesrna/intern/rna_sequencer.cc:3051
