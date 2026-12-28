@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6bf655861a99')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 00:00+0000\n"
-"PO-Revision-Date: 2026-12-27 11:29+0000\n"
+"PO-Revision-Date: 2026-12-28 10:29+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -63363,7 +63363,7 @@ msgstr "TmrReport"
 #. :src: bpy.types.KeyMapItem.type:'TIMERREGION'
 msgctxt "UI_Events_KeyMaps"
 msgid "Timer Region"
-msgstr "計時器區域"
+msgstr "計時器區塊"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'TIMERREGION'
 #. :src: bpy.types.KeyMapItem.type:'TIMERREGION'
