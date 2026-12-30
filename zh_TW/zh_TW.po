@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6bf655861a99')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 00:00+0000\n"
-"PO-Revision-Date: 2026-12-28 10:29+0000\n"
+"PO-Revision-Date: 2026-12-30 07:08+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -15859,7 +15859,7 @@ msgstr "用於閉合間隙的筆畫延伸型別"
 #. :src: bpy.types.BrushGpencilSettings.fill_extend_mode:'EXTEND'
 msgctxt "GPencil"
 msgid "Extend"
-msgstr "擴充套件"
+msgstr "延伸"
 
 #. :src: bpy.types.BrushGpencilSettings.fill_extend_mode:'EXTEND'
 msgid "Extend strokes in straight lines"
