@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6bf655861a99')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 00:00+0000\n"
-"PO-Revision-Date: 2026-12-30 07:08+0000\n"
+"PO-Revision-Date: 2026-12-31 07:42+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -18658,7 +18658,7 @@ msgstr "布料模型使用線性彎曲彈性 (原有模式)"
 #. :src: bpy.types.SoftBodySettings.bend
 #: source/blender/makesrna/intern/rna_object_force.cc:2117
 msgid "Bending Stiffness"
-msgstr "抗彎剛性"
+msgstr "抗彎剛度"
 
 #. :src: bpy.types.ClothSettings.bending_stiffness
 #: source/blender/makesrna/intern/rna_cloth.cc:848
@@ -18667,12 +18667,12 @@ msgstr "材料抵擋彎曲的程度"
 
 #. :src: bpy.types.ClothSettings.bending_stiffness_max
 msgid "Bending Stiffness Maximum"
-msgstr "抗彎剛性最大值"
+msgstr "抗彎剛度最大值"
 
 #. :src: bpy.types.ClothSettings.bending_stiffness_max
 #: source/blender/makesrna/intern/rna_cloth.cc:856
 msgid "Maximum bending stiffness value"
-msgstr "抗彎剛性的最大值"
+msgstr "抗彎剛度的最大值"
 
 #. :src: bpy.types.ClothSettings.collider_friction
 msgid "Collider Friction"
@@ -18796,14 +18796,14 @@ msgstr "最小目標, 頂點組權重縮小到此範圍"
 #. :src: bpy.types.ClothSettings.goal_spring
 #. :src: bpy.types.SoftBodySettings.goal_spring
 msgid "Goal Stiffness"
-msgstr "目標硬度"
+msgstr "目標剛度"
 
 #. :src: bpy.types.ClothSettings.goal_spring
 #. :src: bpy.types.SoftBodySettings.goal_spring
 #: source/blender/makesrna/intern/rna_cloth.cc:618
 #: source/blender/makesrna/intern/rna_object_force.cc:2059
 msgid "Goal (vertex target position) spring stiffness"
-msgstr "目標 (頂點目標位置) 彈簧硬度"
+msgstr "目標 (頂點目標位置) 彈簧剛度"
 
 #. :src: bpy.types.ClothSettings.gravity
 #. :src: bpy.types.EffectorWeights.gravity
@@ -18871,7 +18871,7 @@ msgstr "要求內部彈簧連線的點具有相反的法線方向"
 #. :src: bpy.types.ClothSettings.internal_tension_stiffness
 #. :src: bpy.types.ClothSettings.tension_stiffness
 msgid "Tension Stiffness"
-msgstr "緊繃硬度"
+msgstr "緊繃剛度"
 
 #. :src: bpy.types.ClothSettings.internal_tension_stiffness
 #. :src: bpy.types.ClothSettings.tension_stiffness
@@ -18883,14 +18883,14 @@ msgstr "材料抵擋張力的程度"
 #. :src: bpy.types.ClothSettings.internal_tension_stiffness_max
 #. :src: bpy.types.ClothSettings.tension_stiffness_max
 msgid "Tension Stiffness Maximum"
-msgstr "緊繃硬度最大值"
+msgstr "緊繃剛度最大值"
 
 #. :src: bpy.types.ClothSettings.internal_tension_stiffness_max
 #. :src: bpy.types.ClothSettings.tension_stiffness_max
 #: source/blender/makesrna/intern/rna_cloth.cc:782
 #: source/blender/makesrna/intern/rna_cloth.cc:969
 msgid "Maximum tension stiffness value"
-msgstr "最大的緊繃硬度的值"
+msgstr "最大的緊繃剛度的值"
 
 #. :src: bpy.types.ClothSettings.mass
 #: scripts/startup/bl_ui/properties_physics_cloth.py:87
@@ -18904,7 +18904,7 @@ msgstr "布料上每個頂點的質量"
 
 #. :src: bpy.types.ClothSettings.pin_stiffness
 msgid "Pin Stiffness"
-msgstr "釘硬度"
+msgstr "釘固剛度"
 
 #. :src: bpy.types.ClothSettings.pin_stiffness
 #: source/blender/makesrna/intern/rna_cloth.cc:691
@@ -19106,7 +19106,7 @@ msgstr "將鬆散邊線拉到一起"
 
 #. :src: bpy.types.ClothSettings.vertex_group_bending
 msgid "Bending Stiffness Vertex Group"
-msgstr "抗彎剛性的頂點組"
+msgstr "抗彎剛度的頂點組"
 
 #. :src: bpy.types.ClothSettings.vertex_group_bending
 #: source/blender/makesrna/intern/rna_cloth.cc:879
@@ -55699,12 +55699,12 @@ msgstr "為子粒子應用效果器"
 
 #. :src: bpy.types.ParticleSettings.bending_random
 msgid "Random Bending Stiffness"
-msgstr "隨機抗彎剛性"
+msgstr "隨機抗彎剛度"
 
 #. :src: bpy.types.ParticleSettings.bending_random
 #: source/blender/makesrna/intern/rna_particle.cc:2629
 msgid "Random stiffness of hairs"
-msgstr "隨機毛髮剛性"
+msgstr "隨機毛髮剛度"
 
 #. :src: bpy.types.ParticleSettings.branch_threshold
 #: source/blender/makesrna/intern/rna_particle.cc:3279
@@ -56061,12 +56061,12 @@ msgstr "空氣阻力量"
 #: scripts/startup/bl_ui/properties_physics_softbody.py:198
 #: scripts/startup/bl_ui/properties_physics_softbody.py:349
 msgid "Stiffness"
-msgstr "硬度"
+msgstr "剛度"
 
 #. :src: bpy.types.ParticleSettings.effect_hair
 #: source/blender/makesrna/intern/rna_particle.cc:2784
 msgid "Hair stiffness for effectors"
-msgstr "用於效果器的毛髮硬度"
+msgstr "用於效果器的毛髮剛度"
 
 #. :src: bpy.types.ParticleSettings.effector_amount
 msgid "Effector Number"
@@ -153100,30 +153100,30 @@ msgstr "IK 的旋轉約束權重"
 
 #. :src: bpy.types.PoseBone.ik_stiffness_x
 msgid "IK X Stiffness"
-msgstr "IK X 硬度"
+msgstr "IK X 剛度"
 
 #. :src: bpy.types.PoseBone.ik_stiffness_x
 #: source/blender/makesrna/intern/rna_pose.cc:1247
 msgid "IK stiffness around the X axis"
-msgstr "X 軸向的 IK 硬度"
+msgstr "X 軸向的 IK 剛度"
 
 #. :src: bpy.types.PoseBone.ik_stiffness_y
 msgid "IK Y Stiffness"
-msgstr "IK Y 硬度"
+msgstr "IK Y 剛度"
 
 #. :src: bpy.types.PoseBone.ik_stiffness_y
 #: source/blender/makesrna/intern/rna_pose.cc:1255
 msgid "IK stiffness around the Y axis"
-msgstr "Y 軸向的 IK 硬度"
+msgstr "Y 軸向的 IK 剛度"
 
 #. :src: bpy.types.PoseBone.ik_stiffness_z
 msgid "IK Z Stiffness"
-msgstr "IK Z 硬度"
+msgstr "IK Z 剛度"
 
 #. :src: bpy.types.PoseBone.ik_stiffness_z
 #: source/blender/makesrna/intern/rna_pose.cc:1263
 msgid "IK stiffness around the Z axis"
-msgstr "Z 軸向的 IK 硬度"
+msgstr "Z 軸向的 IK 剛度"
 
 #. :src: bpy.types.PoseBone.ik_stretch
 msgid "IK Stretch"
@@ -163665,57 +163665,57 @@ msgstr "Z軸方向的阻尼"
 
 #. :src: bpy.types.RigidBodyConstraint.spring_stiffness_ang_x
 msgid "X Angle Stiffness"
-msgstr "X轉角硬度"
+msgstr "X轉角剛度"
 
 #. :src: bpy.types.RigidBodyConstraint.spring_stiffness_ang_x
 #: source/blender/makesrna/intern/rna_rigidbody.cc:1525
 msgid "Stiffness on the X rotational axis"
-msgstr "X轉動軸方向的硬度"
+msgstr "X轉動軸方向的剛度"
 
 #. :src: bpy.types.RigidBodyConstraint.spring_stiffness_ang_y
 msgid "Y Angle Stiffness"
-msgstr "Y轉角硬度"
+msgstr "Y轉角剛度"
 
 #. :src: bpy.types.RigidBodyConstraint.spring_stiffness_ang_y
 #: source/blender/makesrna/intern/rna_rigidbody.cc:1536
 msgid "Stiffness on the Y rotational axis"
-msgstr "Y轉動軸方向的硬度"
+msgstr "Y轉動軸方向的剛度"
 
 #. :src: bpy.types.RigidBodyConstraint.spring_stiffness_ang_z
 msgid "Z Angle Stiffness"
-msgstr "Z轉角硬度"
+msgstr "Z轉角剛度"
 
 #. :src: bpy.types.RigidBodyConstraint.spring_stiffness_ang_z
 #: source/blender/makesrna/intern/rna_rigidbody.cc:1547
 msgid "Stiffness on the Z rotational axis"
-msgstr "Z轉動軸方向的硬度"
+msgstr "Z轉動軸方向的剛度"
 
 #. :src: bpy.types.RigidBodyConstraint.spring_stiffness_x
 msgid "X Axis Stiffness"
-msgstr "X 軸硬度"
+msgstr "X 軸剛度"
 
 #. :src: bpy.types.RigidBodyConstraint.spring_stiffness_x
 #: source/blender/makesrna/intern/rna_rigidbody.cc:1492
 msgid "Stiffness on the X axis"
-msgstr "X軸方向的硬度"
+msgstr "X軸方向的剛度"
 
 #. :src: bpy.types.RigidBodyConstraint.spring_stiffness_y
 msgid "Y Axis Stiffness"
-msgstr "Y 軸硬度"
+msgstr "Y 軸剛度"
 
 #. :src: bpy.types.RigidBodyConstraint.spring_stiffness_y
 #: source/blender/makesrna/intern/rna_rigidbody.cc:1503
 msgid "Stiffness on the Y axis"
-msgstr "Y軸方向的硬度"
+msgstr "Y軸方向的剛度"
 
 #. :src: bpy.types.RigidBodyConstraint.spring_stiffness_z
 msgid "Z Axis Stiffness"
-msgstr "Z 軸硬度"
+msgstr "Z 軸剛度"
 
 #. :src: bpy.types.RigidBodyConstraint.spring_stiffness_z
 #: source/blender/makesrna/intern/rna_rigidbody.cc:1514
 msgid "Stiffness on the Z axis"
-msgstr "Z軸方向的硬度"
+msgstr "Z軸方向的剛度"
 
 #. :src: bpy.types.RigidBodyConstraint.spring_type
 msgid "Spring Type"
@@ -164165,7 +164165,7 @@ msgstr "斥力系數"
 #: source/blender/makesrna/intern/rna_particle.cc:1821
 msgid ""
 "How strongly the fluid tries to keep from clustering (factor of stiffness)"
-msgstr "流體試圖避免群集的強勢度 (硬度係數)"
+msgstr "流體試圖避免聚集的強度 (剛度的係數)"
 
 #. :src: bpy.types.SPHFluidSettings.rest_density
 msgid "Rest Density"
@@ -166549,7 +166549,7 @@ msgstr "拉"
 #. :src: bpy.types.SoftBodySettings.pull
 #: source/blender/makesrna/intern/rna_object_force.cc:2075
 msgid "Edge spring stiffness when longer than rest length"
-msgstr "當長於靜止長度時的邊線彈簧硬度"
+msgstr "當長於靜止長度時的邊線彈簧剛度"
 
 #. :src: bpy.types.SoftBodySettings.push
 msgid "Push"
@@ -166558,7 +166558,7 @@ msgstr "推"
 #. :src: bpy.types.SoftBodySettings.push
 #: source/blender/makesrna/intern/rna_object_force.cc:2082
 msgid "Edge spring stiffness when shorter than rest length"
-msgstr "當短於靜止長度時的邊線彈簧硬度"
+msgstr "當短於靜止長度時的邊線彈簧剛度"
 
 #. :src: bpy.types.SoftBodySettings.rotation_estimate
 msgid "Rotation Matrix"
@@ -166668,7 +166668,7 @@ msgstr "啟用天然頂點球形自碰撞"
 
 #. :src: bpy.types.SoftBodySettings.use_stiff_quads
 msgid "Stiff Quads"
-msgstr "四邊形硬度"
+msgstr "剛性四邊形"
 
 #. :src: bpy.types.SoftBodySettings.use_stiff_quads
 #: source/blender/makesrna/intern/rna_object_force.cc:2267
@@ -188891,7 +188891,7 @@ msgstr "鎖定IK X"
 
 #: scripts/startup/bl_ui/properties_data_bone.py:470
 msgid "Stiffness X"
-msgstr "硬度 X"
+msgstr "剛度 X"
 
 #: scripts/startup/bl_ui/properties_data_bone.py:553
 #: source/blender/nodes/geometry/nodes/node_geo_bone_info.cc:96
@@ -190665,15 +190665,15 @@ msgstr "第二"
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:460
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:514
 msgid "X Stiffness"
-msgstr "X 硬度"
+msgstr "X 剛度"
 
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:468
 msgid "Y Stiffness"
-msgstr "Y 硬度"
+msgstr "Y 剛度"
 
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:476
 msgid "Z Stiffness"
-msgstr "Z 硬度"
+msgstr "Z 剛度"
 
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:186
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:195
