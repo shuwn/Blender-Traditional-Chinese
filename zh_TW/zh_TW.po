@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6bf655861a99')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 00:00+0000\n"
-"PO-Revision-Date: 2026-12-31 07:42+0000\n"
+"PO-Revision-Date: 2026-12-31 14:29+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -19032,7 +19032,7 @@ msgstr "內/外壓力相同時的網格體積。如果設定為零，則體積�
 
 #. :src: bpy.types.ClothSettings.tension_damping
 msgid "Tension Spring Damping"
-msgstr "繃緊彈性阻尼"
+msgstr "緊繃彈性阻尼"
 
 #. :src: bpy.types.ClothSettings.tension_damping
 #: source/blender/makesrna/intern/rna_cloth.cc:752
