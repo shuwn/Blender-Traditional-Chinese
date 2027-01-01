@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6bf655861a99')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 00:00+0000\n"
-"PO-Revision-Date: 2026-12-31 14:29+0000\n"
+"PO-Revision-Date: 2027-01-01 16:29+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -18545,7 +18545,7 @@ msgstr "空氣會讓薄物體降緩速度"
 
 #. :src: bpy.types.ClothSettings.bending_damping
 msgid "Bending Spring Damping"
-msgstr "彎曲彈性阻尼"
+msgstr "彎曲彈簧阻尼"
 
 #. :src: bpy.types.ClothSettings.bending_damping
 #: source/blender/makesrna/intern/rna_cloth.cc:863
@@ -18574,7 +18574,7 @@ msgstr "角度"
 
 #. :src: bpy.types.ClothSettings.bending_model:'ANGULAR'
 msgid "Cloth model with angular bending springs"
-msgstr "布料模型使用稜角彎曲彈性"
+msgstr "帶角度彎曲彈簧的布料模型"
 
 #. :src: bpy.types.ClothSettings.bending_model:'LINEAR'
 #. :src: bpy.types.ColorRamp.interpolation:'LINEAR'
@@ -18652,7 +18652,7 @@ msgstr "線性"
 
 #. :src: bpy.types.ClothSettings.bending_model:'LINEAR'
 msgid "Cloth model with linear bending springs (legacy)"
-msgstr "布料模型使用線性彎曲彈性 (原有模式)"
+msgstr "帶線性彎曲彈簧的布料模型 (舊版)"
 
 #. :src: bpy.types.ClothSettings.bending_stiffness
 #. :src: bpy.types.SoftBodySettings.bend
@@ -18663,7 +18663,7 @@ msgstr "抗彎剛度"
 #. :src: bpy.types.ClothSettings.bending_stiffness
 #: source/blender/makesrna/intern/rna_cloth.cc:848
 msgid "How much the material resists bending"
-msgstr "材料抵擋彎曲的程度"
+msgstr "材料抵抗彎曲的程度"
 
 #. :src: bpy.types.ClothSettings.bending_stiffness_max
 msgid "Bending Stiffness Maximum"
@@ -18680,7 +18680,7 @@ msgstr "碰撞的摩擦力"
 
 #. :src: bpy.types.ClothSettings.compression_damping
 msgid "Compression Spring Damping"
-msgstr "彈簧壓縮阻尼"
+msgstr "壓縮彈簧阻尼"
 
 #. :src: bpy.types.ClothSettings.compression_damping
 #: source/blender/makesrna/intern/rna_cloth.cc:759
@@ -18697,7 +18697,7 @@ msgstr "壓縮剛度"
 #: source/blender/makesrna/intern/rna_cloth.cc:790
 #: source/blender/makesrna/intern/rna_cloth.cc:978
 msgid "How much the material resists compression"
-msgstr "材料抵擋壓縮的程度"
+msgstr "材料抵抗壓縮的程度"
 
 #. :src: bpy.types.ClothSettings.compression_stiffness_max
 #. :src: bpy.types.ClothSettings.internal_compression_stiffness_max
@@ -18871,26 +18871,26 @@ msgstr "要求內部彈簧連線的點具有相反的法線方向"
 #. :src: bpy.types.ClothSettings.internal_tension_stiffness
 #. :src: bpy.types.ClothSettings.tension_stiffness
 msgid "Tension Stiffness"
-msgstr "緊繃剛度"
+msgstr "拉伸剛度"
 
 #. :src: bpy.types.ClothSettings.internal_tension_stiffness
 #. :src: bpy.types.ClothSettings.tension_stiffness
 #: source/blender/makesrna/intern/rna_cloth.cc:774
 #: source/blender/makesrna/intern/rna_cloth.cc:960
 msgid "How much the material resists stretching"
-msgstr "材料抵擋張力的程度"
+msgstr "材料抵抗拉伸的程度"
 
 #. :src: bpy.types.ClothSettings.internal_tension_stiffness_max
 #. :src: bpy.types.ClothSettings.tension_stiffness_max
 msgid "Tension Stiffness Maximum"
-msgstr "緊繃剛度最大值"
+msgstr "拉伸剛度最大值"
 
 #. :src: bpy.types.ClothSettings.internal_tension_stiffness_max
 #. :src: bpy.types.ClothSettings.tension_stiffness_max
 #: source/blender/makesrna/intern/rna_cloth.cc:782
 #: source/blender/makesrna/intern/rna_cloth.cc:969
 msgid "Maximum tension stiffness value"
-msgstr "最大的緊繃剛度的值"
+msgstr "最大的拉伸剛度值"
 
 #. :src: bpy.types.ClothSettings.mass
 #: scripts/startup/bl_ui/properties_physics_cloth.py:87
@@ -18974,7 +18974,7 @@ msgstr "縫合力的最大值"
 
 #. :src: bpy.types.ClothSettings.shear_damping
 msgid "Shear Spring Damping"
-msgstr "彈簧剪下阻尼"
+msgstr "剪下彈簧阻尼"
 
 #. :src: bpy.types.ClothSettings.shear_damping
 #: source/blender/makesrna/intern/rna_cloth.cc:766
@@ -18990,7 +18990,7 @@ msgstr "剪下剛度"
 #. :src: bpy.types.ClothSettings.shear_stiffness
 #: source/blender/makesrna/intern/rna_cloth.cc:806
 msgid "How much the material resists shearing"
-msgstr "材料抵擋切變的程度"
+msgstr "材料抵抗剪下的程度"
 
 #. :src: bpy.types.ClothSettings.shear_stiffness_max
 msgid "Shear Stiffness Maximum"
@@ -19032,12 +19032,12 @@ msgstr "內/外壓力相同時的網格體積。如果設定為零，則體積�
 
 #. :src: bpy.types.ClothSettings.tension_damping
 msgid "Tension Spring Damping"
-msgstr "緊繃彈性阻尼"
+msgstr "拉伸彈簧阻尼"
 
 #. :src: bpy.types.ClothSettings.tension_damping
 #: source/blender/makesrna/intern/rna_cloth.cc:752
 msgid "Amount of damping in stretching behavior"
-msgstr "對張力的阻尼值"
+msgstr "拉伸行為中的阻尼量"
 
 #. :src: bpy.types.ClothSettings.time_scale
 #: source/blender/makesrna/intern/rna_cloth.cc:708
@@ -25261,7 +25261,7 @@ msgstr "乘方"
 #. :src: bpy.types.CopyScaleConstraint.power
 #: source/blender/makesrna/intern/rna_constraint.cc:1668
 msgid "Raise the target's scale to the specified power"
-msgstr "將目標的比例提高到指定的乘方"
+msgstr "將目標的縮放提升到指定的冪次"
 
 #. :src: bpy.types.CopyScaleConstraint.use_add
 msgctxt "Constraint"
@@ -34171,7 +34171,7 @@ msgstr "場衰減的最小距離"
 
 #. :src: bpy.types.FieldSettings.falloff_power
 msgid "Falloff Power"
-msgstr "衰減力度"
+msgstr "衰減指數"
 
 #. :src: bpy.types.FieldSettings.falloff_power
 #: source/blender/makesrna/intern/rna_object_force.cc:1708
@@ -34577,12 +34577,12 @@ msgstr "與速率的平方值成比例的拖拽分量"
 
 #. :src: bpy.types.FieldSettings.radial_falloff
 msgid "Radial Falloff Power"
-msgstr "徑向上的衰減能量"
+msgstr "徑向上的衰減指數"
 
 #. :src: bpy.types.FieldSettings.radial_falloff
 #: source/blender/makesrna/intern/rna_object_force.cc:1745
 msgid "Radial falloff power (real gravitational falloff = 2)"
-msgstr "徑向上的衰減能量 (真實重力的衰減 = 2)"
+msgstr "徑向上的衰減指數 (真實重力的衰減 = 2)"
 
 #. :src: bpy.types.FieldSettings.radial_max
 msgid "Maximum Radial Distance"
@@ -37984,7 +37984,7 @@ msgstr "初始點"
 #: scripts/startup/bl_ui/properties_physics_cloth.py:117
 #: scripts/startup/bl_ui/properties_physics_cloth.py:152
 msgid "Tension"
-msgstr "張力"
+msgstr "拉伸"
 
 #. :src: bpy.types.FluidDomainSettings.surface_tension
 #: source/blender/makesrna/intern/rna_fluid.cc:1938
@@ -38377,7 +38377,7 @@ msgstr "粘度基數"
 msgid ""
 "Viscosity setting: value that is multiplied by 10 to the power of "
 "(exponent*-1)"
-msgstr "粘度設定: 以10的 (指數*-1) 次方相乘"
+msgstr "粘度設定: 該值乘以 10 的 (指數*-1) 次方"
 
 #. :src: bpy.types.FluidDomainSettings.viscosity_exponent
 msgid "Viscosity Exponent"
@@ -85530,7 +85530,7 @@ msgstr "乘方"
 
 #. :src: bpy.types.FunctionNodeIntegerMath.operation:'POWER'
 msgid "A power B, pow(A,B)"
-msgstr "A 乘方 B, pow(A,B)"
+msgstr "A 的 B 次冪, pow(A,B)"
 
 #. :src: bpy.types.FunctionNodeIntegerMath.operation:'MINIMUM'
 #. :src: bpy.types.ShaderNodeMath.operation:'MINIMUM'
@@ -150480,12 +150480,12 @@ msgstr "流體互動"
 #. :src: bpy.types.PHYSICS_PT_rigid_body_constraint_springs
 #: scripts/startup/bl_ui/properties_physics_softbody.py:233
 msgid "Springs"
-msgstr "彈性"
+msgstr "彈簧"
 
 #. :src: bpy.types.PARTICLE_PT_physics_fluid_springs_viscoelastic
 #. :src: bpy.types.SPHFluidSettings.use_viscoelastic_springs
 msgid "Viscoelastic Springs"
-msgstr "粘帶彈性"
+msgstr "粘彈性彈簧"
 
 #. :src: bpy.types.PARTICLE_PT_physics_forces
 msgid "Forces"
@@ -158368,7 +158368,7 @@ msgstr "將曲線算繪為圓形3D幾何體，在控制點之間採用線性插�
 #. :src: bpy.types.CyclesCurveRenderSettings.subdivisions
 msgid ""
 "Number of subdivisions used in Cardinal curve intersection (power of 2)"
-msgstr "用於基數曲線互動的細分級數 (冪值翻倍)"
+msgstr "用於基數曲線求交的細分級數 (2 的冪)"
 
 #. :src: bpy.types.CyclesDeviceSettings.id
 msgid "Unique identifier of the device"
@@ -163830,57 +163830,57 @@ msgstr "為此約束器覆寫解算器的迭代次數"
 
 #. :src: bpy.types.RigidBodyConstraint.use_spring_ang_x
 msgid "X Angle Spring"
-msgstr "X 轉角彈性"
+msgstr "X 軸角彈簧"
 
 #. :src: bpy.types.RigidBodyConstraint.use_spring_ang_x
 #: source/blender/makesrna/intern/rna_rigidbody.cc:1365
 msgid "Enable spring on X rotational axis"
-msgstr "在 X 轉軸上開啟彈性"
+msgstr "在 X 轉軸上啟用彈簧"
 
 #. :src: bpy.types.RigidBodyConstraint.use_spring_ang_y
 msgid "Y Angle Spring"
-msgstr "Y 轉角彈性"
+msgstr "Y 軸角彈簧"
 
 #. :src: bpy.types.RigidBodyConstraint.use_spring_ang_y
 #: source/blender/makesrna/intern/rna_rigidbody.cc:1371
 msgid "Enable spring on Y rotational axis"
-msgstr "在 Y 轉軸上開啟彈性"
+msgstr "在 Y 轉軸上啟用彈簧"
 
 #. :src: bpy.types.RigidBodyConstraint.use_spring_ang_z
 msgid "Z Angle Spring"
-msgstr "Z 轉角彈性"
+msgstr "Z 軸角彈簧"
 
 #. :src: bpy.types.RigidBodyConstraint.use_spring_ang_z
 #: source/blender/makesrna/intern/rna_rigidbody.cc:1377
 msgid "Enable spring on Z rotational axis"
-msgstr "在 Z 轉軸上開啟彈性"
+msgstr "在 Z 轉軸上啟用彈簧"
 
 #. :src: bpy.types.RigidBodyConstraint.use_spring_x
 msgid "X Spring"
-msgstr "X 向彈性"
+msgstr "X 軸彈簧"
 
 #. :src: bpy.types.RigidBodyConstraint.use_spring_x
 #: source/blender/makesrna/intern/rna_rigidbody.cc:1347
 msgid "Enable spring on X axis"
-msgstr "在 X 軸上開啟彈性"
+msgstr "在 X 軸上啟用彈簧"
 
 #. :src: bpy.types.RigidBodyConstraint.use_spring_y
 msgid "Y Spring"
-msgstr "Y 向彈性"
+msgstr "Y 軸彈簧"
 
 #. :src: bpy.types.RigidBodyConstraint.use_spring_y
 #: source/blender/makesrna/intern/rna_rigidbody.cc:1353
 msgid "Enable spring on Y axis"
-msgstr "在 Y 軸上開啟彈性"
+msgstr "在 Y 軸上啟用彈簧"
 
 #. :src: bpy.types.RigidBodyConstraint.use_spring_z
 msgid "Z Spring"
-msgstr "Z 向彈性"
+msgstr "Z 軸彈簧"
 
 #. :src: bpy.types.RigidBodyConstraint.use_spring_z
 #: source/blender/makesrna/intern/rna_rigidbody.cc:1359
 msgid "Enable spring on Z axis"
-msgstr "在 Z 軸上開啟彈性"
+msgstr "在 Z 軸上啟用彈簧"
 
 #. :src: bpy.types.RigidBodyObject
 msgid "Rigid Body Object"
@@ -164223,7 +164223,7 @@ msgstr "彈力幀"
 #: source/blender/makesrna/intern/rna_particle.cc:1783
 msgid ""
 "Create springs for this number of frames since particles birth (0 is always)"
-msgstr "為此數量的幀建立彈力，從粒子的初始產生幀計 (0代表始終建立)"
+msgstr "為此數量的幀建立彈簧，從粒子的初始產生幀計 (0代表始終建立)"
 
 #. :src: bpy.types.SPHFluidSettings.stiff_viscosity
 msgid "Stiff Viscosity"
@@ -164299,7 +164299,7 @@ msgstr "將初始長度用作彈簧的靜止長度, 而不是2倍粒子大小"
 #. :src: bpy.types.SPHFluidSettings.use_viscoelastic_springs
 #: source/blender/makesrna/intern/rna_particle.cc:1756
 msgid "Use viscoelastic springs instead of Hooke's springs"
-msgstr "使用粘帶彈性代替胡克彈性"
+msgstr "使用粘彈性彈簧代替胡克彈簧"
 
 #. :src: bpy.types.SPHFluidSettings.yield_ratio
 msgid "Elastic Limit"
@@ -166695,12 +166695,12 @@ msgstr "控制點質量的值"
 
 #. :src: bpy.types.SoftBodySettings.vertex_group_spring
 msgid "Spring Vertex Group"
-msgstr "彈性頂點組"
+msgstr "彈簧頂點組"
 
 #. :src: bpy.types.SoftBodySettings.vertex_group_spring
 #: source/blender/makesrna/intern/rna_object_force.cc:2129
 msgid "Control point spring strength values"
-msgstr "控制點的彈力強度值"
+msgstr "控制點彈簧強度值"
 
 #. :src: bpy.types.Space
 #: source/blender/makesrna/intern/rna_space.cc:4441
@@ -172145,12 +172145,12 @@ msgstr "色彩平衡伽瑪值 (中間調)"
 
 #. :src: bpy.types.StripColorBalanceData.invert_gain
 msgid "Inverse Gain"
-msgstr "反向增益"
+msgstr "反轉增益"
 
 #. :src: bpy.types.StripColorBalanceData.invert_gain
 #: source/blender/makesrna/intern/rna_sequencer.cc:2532
 msgid "Invert the gain color"
-msgstr "反轉色彩增益"
+msgstr "反轉增益顏色"
 
 #. :src: bpy.types.StripColorBalanceData.invert_gamma
 msgid "Inverse Gamma"
@@ -172159,16 +172159,16 @@ msgstr "反轉伽瑪"
 #. :src: bpy.types.StripColorBalanceData.invert_gamma
 #: source/blender/makesrna/intern/rna_sequencer.cc:2526
 msgid "Invert the gamma color"
-msgstr "反轉色彩伽瑪"
+msgstr "反轉伽瑪顏色"
 
 #. :src: bpy.types.StripColorBalanceData.invert_lift
 msgid "Inverse Lift"
-msgstr "反向提升"
+msgstr "反轉提升"
 
 #. :src: bpy.types.StripColorBalanceData.invert_lift
 #: source/blender/makesrna/intern/rna_sequencer.cc:2520
 msgid "Invert the lift color"
-msgstr "反轉色彩提升值"
+msgstr "反轉提升顏色"
 
 #. :src: bpy.types.StripColorBalanceData.invert_offset
 msgid "Inverse Offset"
@@ -172181,21 +172181,21 @@ msgstr "反相偏移顏色"
 
 #. :src: bpy.types.StripColorBalanceData.invert_power
 msgid "Inverse Power"
-msgstr "反轉能量"
+msgstr "反轉指數"
 
 #. :src: bpy.types.StripColorBalanceData.invert_power
 #: source/blender/makesrna/intern/rna_sequencer.cc:2550
 msgid "Invert the power color"
-msgstr "反相能量顏色"
+msgstr "反轉指數顏色"
 
 #. :src: bpy.types.StripColorBalanceData.invert_slope
 msgid "Inverse Slope"
-msgstr "反轉坡度"
+msgstr "反轉斜率"
 
 #. :src: bpy.types.StripColorBalanceData.invert_slope
 #: source/blender/makesrna/intern/rna_sequencer.cc:2538
 msgid "Invert the slope color"
-msgstr "反相坡度顏色"
+msgstr "反轉斜率顏色"
 
 #. :src: bpy.types.StripColorBalanceData.lift
 #: source/blender/nodes/composite/nodes/node_composite_color_balance.cc:65
@@ -172212,7 +172212,7 @@ msgstr "色彩平衡提升值 (暗調)"
 #. :src: bpy.types.StripColorBalanceData.offset
 #: source/blender/makesrna/intern/rna_sequencer.cc:2504
 msgid "Correction for entire tonal range"
-msgstr "對整個色調範圍的修正"
+msgstr "對整個色調範圍的校正"
 
 #. :src: bpy.types.StripColorBalanceData.power
 msgctxt "MovieClip"
@@ -184122,7 +184122,7 @@ msgstr "警告！在解鎖之前，請確保 Blender 沒有另一個例項在執
 #: scripts/addons_core/bl_pkg/bl_extension_ops.py:2260
 msgid ""
 "Force unlocking may be necessary in the case of a crash or power failure,"
-msgstr "強制解鎖中可能會崩潰或者卡機，"
+msgstr "在系統崩潰或斷電的情況下，可能需要強制解鎖，"
 
 #: scripts/addons_core/bl_pkg/bl_extension_ops.py:2261
 msgid "otherwise it should be avoided."
@@ -190172,7 +190172,7 @@ msgstr "檢查表面法向"
 #: scripts/startup/bl_ui/properties_physics_cloth.py:205
 #: scripts/startup/bl_ui/properties_physics_cloth.py:458
 msgid "Max Tension"
-msgstr "最大張力"
+msgstr "最大拉伸"
 
 #: scripts/startup/bl_ui/properties_physics_cloth.py:207
 #: scripts/startup/bl_ui/properties_physics_cloth.py:459
@@ -190247,7 +190247,7 @@ msgstr "噪波振幅"
 #: scripts/startup/bl_ui/properties_physics_field.py:311
 msgctxt "ParticleSettings"
 msgid "Power"
-msgstr "乘方"
+msgstr "指數"
 
 #: scripts/startup/bl_ui/properties_physics_common.py:331
 #: scripts/startup/bl_ui/properties_physics_field.py:318
@@ -196843,11 +196843,11 @@ msgstr "頂點蠟筆"
 #: scripts/startup/bl_ui/space_view3d.py:3229
 msgctxt "Operator"
 msgid "Adjust Light Power"
-msgstr "調整燈光能量"
+msgstr "調整燈光功率"
 
 #: scripts/startup/bl_ui/space_view3d.py:3233
 msgid "Light Power: %.3f"
-msgstr "燈光能量: %.3f"
+msgstr "燈光功率: %.3f"
 
 #: scripts/startup/bl_ui/space_view3d.py:3267
 msgctxt "Operator"
@@ -197647,7 +197647,7 @@ msgstr "分配布料物體時記憶體不足"
 
 #: source/blender/blenkernel/intern/cloth.cc:814
 msgid "Cannot build springs"
-msgstr "無法建立彈力"
+msgstr "無法建立彈簧"
 
 #: source/blender/blenkernel/intern/cloth.cc:850
 msgid "Out of memory on allocating vertices"
@@ -215559,7 +215559,7 @@ msgstr "用於計算寬高比的場景，省略時使用 1:1 寬高比"
 
 #: source/blender/makesrna/intern/rna_cloth.cc:487
 msgid "Only available with angular bending springs."
-msgstr "僅在使用角度彎曲彈性時適用。"
+msgstr "僅在使用角度彎曲彈簧時適用。"
 
 #: source/blender/makesrna/intern/rna_cloth.cc:1100
 msgid "Maximum extension before spring gets cut"
@@ -227060,7 +227060,7 @@ msgid ""
 "smoother the result, but at the expense of more compute time. The actual "
 "number of samples is two to the power of this input, so it increases "
 "exponentially"
-msgstr "用於計算模糊的取樣數量。取樣越多，結果越平滑，但代價是計算時間更長。實際取樣數是該輸入的二次方，因此呈指數級增長"
+msgstr "用於計算模糊的取樣數量。取樣越多，結果越平滑，但代價是計算時間更長。實際取樣數是該輸入的 2 的冪，因此呈指數級增長"
 
 #: source/blender/nodes/composite/nodes/node_composite_directional_blur.cc:43
 msgid ""
@@ -237864,7 +237864,7 @@ msgid ""
 "The number of samples used to compute the blur. The more samples the "
 "smoother the result, at the expense of more compute time. The actual number "
 "of samples is two to the power of this input, so it increases exponentially."
-msgstr "用於計算模糊的取樣數量。取樣數越多，結果越平滑，但計算時間也相應增加。實際的取樣數為該輸入值的二次方，因此會呈指數級增長。"
+msgstr "用於計算模糊的取樣數量。取樣數越多，結果越平滑，但計算時間也相應增加。實際的取樣數為該輸入值的 2 的冪，因此會呈指數級增長。"
 
 #. :src: Socket description from node group Chromatic Aberration, file
 #. compositing_nodes_essentials.blend
