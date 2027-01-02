@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6bf655861a99')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 00:00+0000\n"
-"PO-Revision-Date: 2027-01-02 04:22+0000\n"
+"PO-Revision-Date: 2027-01-02 11:55+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -12418,7 +12418,7 @@ msgstr "在空中"
 #. :src: bpy.types.BoidRule.use_in_air
 #: source/blender/makesrna/intern/rna_boid.cc:467
 msgid "Use rule when boid is flying"
-msgstr "當群體飛行時使用規則"
+msgstr "當群體飛行時使用此規則"
 
 #. :src: bpy.types.BoidRule.use_on_land
 msgid "On Land"
@@ -12427,7 +12427,7 @@ msgstr "在地上"
 #. :src: bpy.types.BoidRule.use_on_land
 #: source/blender/makesrna/intern/rna_boid.cc:473
 msgid "Use rule when boid is on land"
-msgstr "群體在地上時使用規則"
+msgstr "群體在地上時使用此規則"
 
 #. :src: bpy.types.BoidRuleAverageSpeed.level
 #. :src: bpy.types.GreasePencilSubdivModifier.level
@@ -13194,7 +13194,7 @@ msgstr "作為柔性骨骼曲線起始點控制柄的骨骼"
 #: scripts/startup/bl_ui/properties_data_bone.py:167
 msgctxt "Armature"
 msgid "Ease In"
-msgstr "淡入"
+msgstr "緩入"
 
 #. :src: bpy.types.Bone.bbone_easein
 #. :src: bpy.types.EditBone.bbone_easein
@@ -13208,7 +13208,7 @@ msgstr "第一個貝塞爾控制柄的長度 (僅用於柔性骨骼)"
 #. :src: bpy.types.PoseBone.bbone_easeout
 msgctxt "Armature"
 msgid "Ease Out"
-msgstr "淡出"
+msgstr "緩出"
 
 #. :src: bpy.types.Bone.bbone_easeout
 #. :src: bpy.types.EditBone.bbone_easeout
@@ -13357,7 +13357,7 @@ msgstr "結束控制柄緩動"
 msgid ""
 "Multiply the B-Bone Ease Out channel by the local Y scale value of the end "
 "handle. This is done after the Scale Easing option and isn't affected by it."
-msgstr "將柔性骨骼淡出通道乘以結束控制柄的區域性Y向縮放值。這是在縮放緩動選項後執行的，且不受其影響。"
+msgstr "將柔性骨骼緩出通道乘以結束控制柄的區域性Y向縮放值。這是在縮放緩動選項後執行的，且不受其影響。"
 
 #. :src: bpy.types.Bone.bbone_handle_use_ease_start
 #. :src: bpy.types.EditBone.bbone_handle_use_ease_start
@@ -13370,7 +13370,7 @@ msgstr "起始控制柄緩動"
 msgid ""
 "Multiply the B-Bone Ease In channel by the local Y scale value of the start "
 "handle. This is done after the Scale Easing option and isn't affected by it."
-msgstr "將柔性骨骼淡入通道乘以起始控制柄的區域性Y向縮放值。這是在縮放緩動選項後執行的，且不受其影響。"
+msgstr "將柔性骨骼緩入通道乘以起始控制柄的區域性Y向縮放值。這是在縮放緩動選項後執行的，且不受其影響。"
 
 #. :src: bpy.types.Bone.bbone_handle_use_scale_end
 #. :src: bpy.types.EditBone.bbone_handle_use_scale_end
@@ -13677,7 +13677,7 @@ msgstr "柔性骨骼"
 #. :src: bpy.types.EditBone.display_type:'BBONE'
 #. :src: bpy.types.Armature.display_type:'BBONE'
 msgid "Display bones as boxes, showing subdivision and B-Splines"
-msgstr "以方條樣式顯示骨骼, 顯示插值樣條的細分效果"
+msgstr "以方條樣式顯示骨骼, 顯示B樣條的細分效果"
 
 #. :src: bpy.types.Bone.display_type:'ENVELOPE'
 #. :src: bpy.types.EditBone.display_type:'ENVELOPE'
@@ -13711,7 +13711,7 @@ msgstr "線框"
 #. :src: bpy.types.EditBone.display_type:'WIRE'
 #. :src: bpy.types.Armature.display_type:'WIRE'
 msgid "Display bones as thin wires, showing subdivision and B-Splines"
-msgstr "以細線樣式顯示骨骼, 可顯示插值樣條的細分效果"
+msgstr "以細線樣式顯示骨骼, 可顯示B樣條的細分效果"
 
 #. :src: bpy.types.Bone.envelope_distance
 #. :src: bpy.types.EditBone.envelope_distance
@@ -32036,7 +32036,7 @@ msgstr "波形傳播速率"
 
 #. :src: bpy.types.DynamicPaintSurface.wave_spring
 msgid "Spring"
-msgstr "彈性"
+msgstr "彈力"
 
 #. :src: bpy.types.DynamicPaintSurface.wave_spring
 #: source/blender/makesrna/intern/rna_dynamicpaint.cc:729
@@ -33436,7 +33436,7 @@ msgstr "內建函式"
 #. :src: bpy.types.GRAPH_OT_fmodifier_delete.type:'FNGENERATOR'
 #. :src: bpy.types.NLA_OT_fmodifier_add.type:'FNGENERATOR'
 msgid "Generate a curve using standard math functions such as sin and cos"
-msgstr "使用標準數學函式生成一條曲線 (如 sin、cos 等)"
+msgstr "使用標準數學函式生成一條曲線, 如 sin, cos 等"
 
 #. :src: bpy.types.FModifier.type:'ENVELOPE'
 #. :src: bpy.types.GRAPH_OT_fmodifier_add.type:'ENVELOPE'
@@ -35039,7 +35039,7 @@ msgstr "場衰減的最小距離"
 
 #. :src: bpy.types.FieldSettings.use_multiple_springs
 msgid "Multiple Springs"
-msgstr "多重彈性"
+msgstr "多重彈力"
 
 #. :src: bpy.types.FieldSettings.use_multiple_springs
 #: source/blender/makesrna/intern/rna_object_force.cc:1841
@@ -51001,7 +51001,7 @@ msgstr "Catmull-Rom"
 #. :src: bpy.types.Spline.radius_interpolation:'BSPLINE'
 #. :src: bpy.types.Spline.tilt_interpolation:'BSPLINE'
 msgid "BSpline"
-msgstr "插值樣條"
+msgstr "B樣條"
 
 # rblc
 #. :src: bpy.types.Lattice.interpolation_type_v
@@ -56960,7 +56960,7 @@ msgstr "將物體的全域性座標用於複製操作"
 #. :src: bpy.types.ParticleSettings.use_hair_bspline
 #: source/blender/makesrna/intern/rna_particle.cc:2358
 msgid "Interpolate hair using B-Splines"
-msgstr "使用插值樣條插補毛髮"
+msgstr "使用B樣條插補毛髮"
 
 #. :src: bpy.types.ParticleSettings.use_modifier_stack
 msgid "Use Modifier Stack"
@@ -58658,7 +58658,7 @@ msgstr "緩動"
 #. :src: bpy.types.BlendTexture.progression:'EASING'
 #. :src: bpy.types.ShaderNodeTexGradient.gradient_type:'EASING'
 msgid "Create a progression easing from one step to the next"
-msgstr "建立一種逐階過渡型級進樣式"
+msgstr "建立一種逐階緩和過渡型級進樣式"
 
 #. :src: bpy.types.BlendTexture.progression:'DIAGONAL'
 #. :src:
@@ -64084,7 +64084,7 @@ msgstr "基於插值使用的型別自動選擇緩動型別 (例如 '緩入' 為
 #. :src: bpy.types.ACTION_OT_easing_type.type:'EASE_IN'
 #. :src: bpy.types.GRAPH_OT_easing_type.type:'EASE_IN'
 msgid "Ease In"
-msgstr "淡入"
+msgstr "緩入"
 
 #. :src: bpy.types.Keyframe.easing:'EASE_IN'
 #. :src: bpy.types.ACTION_OT_easing_type.type:'EASE_IN'
@@ -64097,7 +64097,7 @@ msgstr "僅在最靠近下一個關鍵影格的末尾"
 #. :src: bpy.types.ACTION_OT_easing_type.type:'EASE_OUT'
 #. :src: bpy.types.GRAPH_OT_easing_type.type:'EASE_OUT'
 msgid "Ease Out"
-msgstr "淡出"
+msgstr "緩出"
 
 #. :src: bpy.types.Keyframe.easing:'EASE_OUT'
 #. :src: bpy.types.ACTION_OT_easing_type.type:'EASE_OUT'
@@ -64110,7 +64110,7 @@ msgstr "僅在最靠近第一個關鍵影格的末尾"
 #. :src: bpy.types.ACTION_OT_easing_type.type:'EASE_IN_OUT'
 #. :src: bpy.types.GRAPH_OT_easing_type.type:'EASE_IN_OUT'
 msgid "Ease In and Out"
-msgstr "淡入淡出"
+msgstr "緩入緩出"
 
 #. :src: bpy.types.Keyframe.easing:'EASE_IN_OUT'
 #. :src: bpy.types.ACTION_OT_easing_type.type:'EASE_IN_OUT'
@@ -64246,7 +64246,7 @@ msgstr "線性"
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate_sequence.type:'LINEAR'
 #. :src: bpy.types.PreferencesEdit.keyframe_new_interpolation_type:'LINEAR'
 msgid "Straight-line interpolation between A and B (i.e. no ease in/out)"
-msgstr "在A與B之間進行直線內插 (即, 無漸入/漸出)"
+msgstr "在A與B之間進行直線內插 (即, 無緩入/緩出)"
 
 #. :src: bpy.types.Keyframe.interpolation:'BEZIER'
 #. :src: bpy.types.ACTION_OT_interpolation_type.type:'BEZIER'
@@ -112955,12 +112955,12 @@ msgstr "混合到緩動關鍵影格"
 
 #. :src: bpy.types.GRAPH_OT_blend_to_ease
 msgid "Blends keyframes from current state to an ease-in or ease-out curve"
-msgstr "將關鍵影格從當前狀態混合到漸入或者漸出曲線"
+msgstr "將關鍵影格從當前狀態混合到緩入或者緩出曲線"
 
 #. :src: bpy.types.GRAPH_OT_blend_to_ease.factor
 #: source/blender/editors/space_graph/graph_slider_ops.cc:1261
 msgid "Favor either original data or ease curve"
-msgstr "支援原始資料或緩動曲線"
+msgstr "偏向原始資料或緩動曲線"
 
 #. :src: bpy.types.GRAPH_OT_blend_to_neighbor
 #. :src: bpy.types.POSE_OT_blend_to_neighbor
@@ -113175,7 +113175,7 @@ msgstr "緩動關鍵影格"
 
 #. :src: bpy.types.GRAPH_OT_ease
 msgid "Align keyframes on a ease-in or ease-out curve"
-msgstr "在漸入或漸出曲線上對齊關鍵影格"
+msgstr "在緩入或緩出曲線上對齊關鍵影格"
 
 #. :src: bpy.types.GRAPH_OT_ease.factor
 msgid "Curve Bend"
@@ -113184,7 +113184,7 @@ msgstr "曲線彎曲"
 #. :src: bpy.types.GRAPH_OT_ease.factor
 #: source/blender/editors/space_graph/graph_slider_ops.cc:1070
 msgid "Defines if the keys should be aligned on an ease-in or ease-out curve"
-msgstr "定義關鍵影格是否在淡入或者淡出曲線上對齊"
+msgstr "定義關鍵影格是否在緩入或者緩出曲線上對齊"
 
 #. :src: bpy.types.GRAPH_OT_ease.sharpness
 #: source/blender/editors/space_graph/graph_slider_ops.cc:1077
@@ -114744,17 +114744,17 @@ msgstr "自動緩動"
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate_sequence.easing:'EASE_IN'
 msgctxt "GPencil"
 msgid "Ease In"
-msgstr "淡入"
+msgstr "緩入"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate_sequence.easing:'EASE_OUT'
 msgctxt "GPencil"
 msgid "Ease Out"
-msgstr "淡出"
+msgstr "緩出"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate_sequence.easing:'EASE_IN_OUT'
 msgctxt "GPencil"
 msgid "Ease In and Out"
-msgstr "淡入淡出"
+msgstr "緩入緩出"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate_sequence.step
 #: source/blender/editors/sculpt_paint/grease_pencil/interpolate.cc:1397
@@ -117619,7 +117619,7 @@ msgid ""
 "Might look better than Temperance, but also might have errors. A bone with "
 "one child has its tip placed at its child's root. Non-uniform scalings may "
 "get messed up though, so beware"
-msgstr "可能比剋制 (平均) 更好，但也可能有錯誤。子骨骼的頭部放置在它的根級骨骼上。注意，非均勻的縮放可能會導致糟糕的結果"
+msgstr "可能比剋制更好，但也可能有錯誤。子骨骼的頭部放置在它的根級骨骼上。注意，非均勻的縮放可能會導致糟糕的結果"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_gltf.bone_shape_scale_factor
 msgid "Bone Shape Scale"
@@ -119069,7 +119069,7 @@ msgstr "用於插值的演算法"
 #. :src: bpy.types.MESH_OT_relax_edge_loops.interpolation:'CUBIC'
 #. :src: bpy.types.MESH_OT_space_edge_loops_evenly.interpolation:'CUBIC'
 msgid "Natural cubic spline, smooth results"
-msgstr "自然立方樣條，結果平滑"
+msgstr "自然三次樣條，結果平滑"
 
 #. :src:
 #. bpy.types.MESH_OT_curve_edge_loops_between_selected.interpolation:'LINEAR'
@@ -159281,7 +159281,7 @@ msgstr "光澤反彈"
 
 #. :src: bpy.types.CyclesRenderSettings.glossy_bounces
 msgid "Maximum number of glossy reflection bounces, bounded by total maximum"
-msgstr "最大高光反射反彈次數, 按最大總數執行反彈"
+msgstr "光澤反射的最大反彈次數, 受總最大值限制"
 
 #. :src: bpy.types.CyclesRenderSettings.guiding_directional_sampling_type
 #: scripts/addons_core/cycles/ui.py:439
@@ -159829,7 +159829,7 @@ msgstr "確定性"
 msgid ""
 "Makes path guiding deterministic which means renderings will be reproducible"
 " with the same pixel values every time. This feature slows down training"
-msgstr "使路徑引導確定，這意味著每次都可以使用相同的畫素值再現算繪。此功能會減慢訓練速度"
+msgstr "使路徑引導具有確定性，即每次算繪都能以相同畫素值復現。此功能會拖慢訓練速度"
 
 #. :src: bpy.types.CyclesRenderSettings.use_distance_cull
 msgid "Allow objects to be culled based on the distance from camera"
@@ -191910,7 +191910,7 @@ msgstr "混合偏移"
 #: scripts/startup/bl_ui/space_graph.py:415
 msgctxt "Operator"
 msgid "Blend to Ease"
-msgstr "混合淡出"
+msgstr "混合到緩動"
 
 #: scripts/startup/bl_ui/space_graph.py:417
 msgctxt "Operator"
@@ -200824,7 +200824,7 @@ msgstr "沒有用於建立已找到的資產的資料塊 (或不支援用作資�
 msgid ""
 "No asset data-blocks from the current file selected (assets must be stored "
 "in the current file to be able to edit or clear them)"
-msgstr "從所選當前檔案中選取的資產資料塊 (資產必須儲存在當前檔案中才能編輯或清除)"
+msgstr "當前選定的檔案中沒有資產資料塊 (資產必須儲存在當前檔案中才能編輯或清除)"
 
 #: source/blender/editors/asset/intern/asset_ops.cc:313
 msgid "No asset data-blocks selected/focused"
@@ -204667,7 +204667,7 @@ msgstr "物體 '%s' 沒有已解算曲線資料"
 
 #: source/blender/editors/object/object_add.cc:4841
 msgid "None of the objects are compatible with a conversion to \"%s\""
-msgstr "沒有任何物體可以相容轉換為 \"%s\""
+msgstr "沒有任何物體支援轉換為 \"%s\""
 
 #: source/blender/editors/object/object_add.cc:4847
 msgid ""
@@ -219317,7 +219317,7 @@ msgstr "使用雙線性插值"
 
 #: source/blender/makesrna/intern/rna_nodetree.cc:388
 msgid "Use Cubic B-Spline interpolation"
-msgstr "使用立方B樣條插值"
+msgstr "使用三次型B樣條插值"
 
 #: source/blender/makesrna/intern/rna_nodetree.cc:393
 msgid "Use Anisotropic interpolation"
@@ -223510,7 +223510,7 @@ msgstr "保持顏色為原始向量長度"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2371
 msgid "Cubic saturation for picking values close to white"
-msgstr "拾取接近白色的數值時啟用立方飽和度"
+msgstr "三次飽和度，便於選取接近白色的值"
 
 #: source/blender/makesrna/intern/rna_ui_api.cc:2375
 msgid "Item. A palette used to pick colors."
@@ -227563,14 +227563,14 @@ msgid ""
 "Dilate or erode the computed matte using a circular structuring element of "
 "the specified size. Negative sizes means erosion while positive means "
 "dilation"
-msgstr "使用指定大小的圓形結構元素膨脹或收縮計算出的蒙版。負數大小表示收縮，正數表示膨脹"
+msgstr "以給定大小的圓形結構元素膨脹或收縮計算出的蒙版。負值收縮，正值膨脹"
 
 #: source/blender/nodes/composite/nodes/node_composite_keying.cc:137
 msgid ""
 "Dilate or erode the computed matte using an inverse distance operation "
 "evaluated at the given falloff of the specified size. Negative sizes means "
 "erosion while positive means dilation"
-msgstr "使用在指定大小給定衰減處的反距離操作來膨脹或收縮計算出的邊緣蒙版。負值表示收縮，正值表示膨脹"
+msgstr "以給定大小的衰減範圍做反距離運算，對算出的蒙版進行膨脹或收縮。負值收縮，正值膨脹"
 
 #: source/blender/nodes/composite/nodes/node_composite_keying.cc:153
 msgid "Specifies the strength of the despill"
@@ -230358,7 +230358,7 @@ msgstr "將非活動體素和分塊轉換為非活動的背景分塊"
 msgid ""
 "Turn regions where all voxels have the same value and active state (within a"
 " tolerance threshold) into inactive background tiles"
-msgstr "將所有體素具有相同數值和活動狀態（在容差閾值內）的區域轉換為非活動的背景分塊"
+msgstr "將體素數值與活動狀態相同（在容差閾值內）的區域轉為非活動背景塊"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_prune.cc:57
 msgid ""
