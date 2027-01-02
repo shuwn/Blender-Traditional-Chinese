@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6bf655861a99')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 00:00+0000\n"
-"PO-Revision-Date: 2027-01-01 16:29+0000\n"
+"PO-Revision-Date: 2027-01-02 04:22+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
 "Language-Team: Traditional Chinese (Taiwan)\n"
 "Language: zh_TW\n"
@@ -22679,7 +22679,7 @@ msgstr "緩動"
 #. :src: bpy.types.Spline.radius_interpolation:'CARDINAL'
 #. :src: bpy.types.Spline.tilt_interpolation:'CARDINAL'
 msgid "Cardinal"
-msgstr "原始"
+msgstr "基數"
 
 # rblc
 #. :src: bpy.types.ColorRamp.interpolation:'B_SPLINE'
@@ -116217,7 +116217,7 @@ msgstr "頂點繪製反相"
 #. :src: bpy.types.GREASE_PENCIL_OT_vertex_color_invert
 #. :src: bpy.types.PAINT_OT_vertex_color_invert
 msgid "Invert RGB values"
-msgstr "RGB值反相"
+msgstr "反轉RGB值"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_vertex_color_levels
 #. :src: bpy.types.PAINT_OT_vertex_color_levels
@@ -172125,7 +172125,7 @@ msgstr "提升/伽瑪/增益"
 #. bpy.types.StripColorBalanceData.correction_method:'OFFSET_POWER_SLOPE'
 #: source/blender/nodes/composite/nodes/node_composite_color_balance.cc:36
 msgid "Offset/Power/Slope (ASC-CDL)"
-msgstr "偏移/能量/斜率 (ASC-CDL)"
+msgstr "偏移/指數/斜率 (ASC-CDL)"
 
 #. :src:
 #. bpy.types.StripColorBalanceData.correction_method:'OFFSET_POWER_SLOPE'
@@ -172177,7 +172177,7 @@ msgstr "反轉偏移"
 #. :src: bpy.types.StripColorBalanceData.invert_offset
 #: source/blender/makesrna/intern/rna_sequencer.cc:2544
 msgid "Invert the offset color"
-msgstr "反相偏移顏色"
+msgstr "反轉偏移顏色"
 
 #. :src: bpy.types.StripColorBalanceData.invert_power
 msgid "Inverse Power"
